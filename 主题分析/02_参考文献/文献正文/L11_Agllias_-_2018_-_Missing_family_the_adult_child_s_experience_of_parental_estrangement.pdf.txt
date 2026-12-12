@@ -1,0 +1,625 @@
+Full Terms & Conditions of access and use can be found at
+http://www.tandfonline.com/action/journalInformation?journalCode=cjsw20
+Download by: [The UC San Diego Library] Date: 27 May 2017, At: 05:05
+Journal of Social Work Practice
+Psychotherapeutic Approaches in Health, Welfare and the Community
+ISSN: 0265-0533 (Print) 1465-3885 (Online) Journal homepage: http://www.tandfonline.com/loi/cjsw20
+Missing Family: The Adult Child’s Experience of
+Parental Estrangement
+Kylie Agllias
+To cite this article: Kylie Agllias (2017): Missing Family: The Adult Child’s Experience of Parental
+Estrangement, Journal of Social Work Practice, DOI: 10.1080/02650533.2017.1326471
+To link to this article: http://dx.doi.org/10.1080/02650533.2017.1326471
+Published online: 11 May 2017.
+Submit your article to this journal 
+Article views: 1
+View related articles 
+View Crossmark dataJournal of Social Work Practice, 2017
+https://doi.org/10.1080/02650533.2017.1326471
+© 2017 GAPS
+Kylie Agllias
+MISSING FAMILY: THE ADULT CHILD’S 
+EXPERIENCE OF PARENTAL ESTRANGEMENT
+This qualitative study examined the experiences of 25 adult children who initiated or 
+maintained estrangement from one or both parents. Participants often stated that they 
+initiated or maintained estrangement to provide relief and space to heal from a difficult 
+relationship, but it was also experienced as a considerable loss that impacted them across 
+the lifespan. They missed having a family and the benefits of such a relationship, including 
+emotional, financial and physical support. However, the majority stated that they did not 
+miss ‘their own family’ or the person they were estranged from, often taking active measures 
+to keep the estrangement status intact. Estrangement also appeared to affect participant’s 
+experiences of other relationships with non-estranged family members, work colleagues, and 
+potential partners and friends. These findings suggest social work practice that is focused 
+on understanding and addressing grief reactions, a critical examination of family, stress 
+reduction, and reconnection to safe and trusting relationships.
+Keywords family estrangement; adult children; grief and loss; parenting; 
+interpretive phenomenological analysis
+Family estrangement has been long recognised by social workers as a phenomenon 
+intricately entwined with issues of divorce, child custody, homelessness, addiction 
+and end of life decision-making. Interestingly, it appears to be a newly acknowledged 
+social phenomenon evidenced by the increasing emergence of estrangement websites, 
+organisations and support groups. Media have also indicated a keen interest in exploring 
+the issue, although reports often distort the complexity of estrangement, and it is 
+possible that clients are actually disenfranchised by stigmatising ideologies and media 
+portrayals associated with family estrangement.
+The small amount of published research about family estrangement tends to focus 
+on prevalence, causation, risk factors and participant explanations for relationship 
+breakdown (e.g. Agllias, 2015, 2016a; Carr, Holman, Stephenson-Abetz, Koenig Kellas, 
+& Vagnoni, 2015; Conti, 2015; Gilligan, Suitor, & Pillemer, 2015; Kim, 2006; Scharp, 
+Paxman, & Thomas, 2015; Sims & Rofail, 2013). This is interesting when clinicians 
+and commentators have consistently claimed that the experience of estrangement is 
+one of devastating immediate and ongoing loss and trauma, and one likely to affect 
+the individual, their relationships and possibility their health across time (LeBey, 2 JOURNAL OF SOCIAL WORK PRACTICE
+2001; Sichel, 2004; Sucov, 2006). Recent evidence confirms that parents who have 
+been estranged from an adult child (referred to as estrangees henceforth) are likely to 
+experience significant loss and grief responses, as well as a vulnerability to longer 
+term social disconnection (Agllias, 2011a, 2013). However, evidence about the lived 
+experience of the person who decides to estrange from family (the estranger) is largely 
+absent. The exception is Scharp’s (2014) research that focused on adult children who 
+chose to estrange from a parent. Even psychological literature tends to focus more on 
+the interpersonal experience of being rejected, ostracised or excluded, than initiating 
+such an action (e.g. Bastian & Haslam, 2010; Chernyak & Zayas, 2010; Hess & Pickett, 
+2010). Given this knowledge gap, and the author’s previous research with estranged 
+parents over 60 years of age, this study aimed to illuminate a different side of an under 
+investigated and complex phenomenon. It sought to capture the nuanced perspective 
+of adult children who decided to estrange or maintain estrangement from one or both 
+biological or adoptive parents.
+Defining family estrangement
+In this article family estrangement refers to:
+the condition of being physically and or emotionally distanced from one or more 
+family members, either by choice or at the request or decision of the other. It is 
+generally enacted to reduce implicit or explicit conflict, anxiety or tension between 
+the parties. It is characterised by a lack of trust and emotional intimacy, disparate 
+values, and a belief that resolution is highly unlikely, unnecessary or impossible. It 
+involves some level of dissatisfaction by at least one party. However, it is important 
+to note that dissatisfaction does not necessarily mean that the dissatisfied party wants 
+to reconcile. Rather dissatisfaction usually relates to unmet relational expectations 
+that elicit some level of negative emotion (Agllias, 2016b, pp. 4–5).
+Estrangement might be primarily physical, where there is little or no contact between 
+two or more family members, or primarily emotional, where one or more family 
+members have limited, uncomfortable and emotionally absent or strained contact.
+The experience of family estrangement: a brief review
+Research directly pertaining to the lived experience of family estrangement is limited, 
+so this review also draws from clinical and self-help commentary on estrangement, 
+social psychological examinations of interpersonal rejection, ostracism and exclusion, 
+and literature written by Bowen Family Systems researchers and theorists. Theories and 
+findings documented in this review relate to the generalised experience of estrangement 
+unless otherwise specified (e.g. the estranger or estrangee experience).
+Bowen Family System Theory suggested that estrangement (or cutoff) was a 
+mechanism to diffuse emotional intensity in the familial system, so that estranged 
+individuals were likely to experience relief from conflict and anxiety after its inception MISSING FAMILY 3
+(Bowen, 1982). However, there is increasing research evidence that even minor incidences 
+of interpersonal rejection or exclusion can trigger physiological changes in the brain that 
+are similar to those experienced by a physical threat (Eisenberger & Lieberman, 2005; 
+Friesen, 2003; MacDonald, Kingsbury, & Shaw, 2005). Significant loss, grief and trauma 
+reactions have been reported in clinical and research populations, where people often 
+experienced shock, hurt, sadness, preoccupation, rumination, and disbelief immediately 
+after estrangement (Agllias, 2011a, 2013; Robinson, 2011; Sichel, 2004). Conti’s 
+(2005) study examined estranged participant’s self-rated levels of distress using a Likert 
+Scale (0 = none and 4 = significant). Results showed a mean distress level of 2.36 for 
+participants (n = 60) who were estranged from a parent, child or sibling.
+One study of older parents (estrangees), found that they rarely anticipated 
+estrangement from their adult child, even when interpersonal difficulties were 
+ongoing and significant (Agllias, 2011a). Indeed, a number of authors suggested 
+that estrangement-related trauma was intensified because it directly contradicted 
+internalised expectations regarding the safety and stability of familial relationships 
+(Agllias, 2016b; LeBey, 2001; Sichel, 2004). Agllias’s (2011a) research suggested that 
+the ambiguous nature of the estrangee parent’s experience – primarily where their 
+child’s absent status was uncertain – also potentially prolonged the loss experience. The 
+often contradictory and changing status of the estranger, who was most often physically 
+absent but psychologically present, made it difficult for the parent to recognise their 
+loss, make meaning of it, or establish a new life without their adult child.
+Research has increasingly conceptualised estrangement as an ongoing relational 
+process that must be negotiated in a variety of contexts across time (Agllias, 2011a; 
+Jerrome, 1994; Robinson, 2011; Scharp, 2014; Scharp & Thomas, 2016; Scharp 
+et al., 2015). Scharp and Thomas’ (2016) study highlighted the estranged adult child’s 
+negotiation and reframing of dominant family ideologies (such as shared biology, family 
+webs and history), where the relationship became contingent upon role performances 
+(pertaining to relational maintenance, care/support, love and individualism). Robinson’s 
+(2011) study also found that estrangement was ‘a complex process of personal transition 
+and continual adjusting’ (p.15), which involved negotiating intrapersonal, interpersonal, 
+social and symbol distance. Sharp’s (2014) research highlighted the considerable amount of 
+time that adult children (estrangers) dedicated to communicative practices that maintained 
+distance and estrangement from their parents. Research with older parents highlighted 
+the disenfranchised nature of estrangement, and the strategies many estrangees used to 
+minimise, hide or deny their estranged status within the extended family, social situations, 
+and in more formal contexts such as interactions with healthcare professionals (Agllias, 
+2011a; Jerrome, 1994). Disenfranchisement could contribute to estrangement-related 
+isolation for some older – and particularly female – estrangees (Agllias, 2011a, 2013).
+Research also suggested that family estrangement affected the quality of other 
+familial relationships and contributed to secondary and inherited estrangements (Agllias, 
+2011a; Scharp, 2014). Bowen’s (1982) theory suggested that unresolved issues in one 
+relationship would be transposed to other relationships which created similar relational 
+patterns. Klever (2003) theorised that dating and marriage might provide an outlet for 
+an adult child to escape difficult familial relationships, but the pair would most likely 
+have less support and fewer emotional outlets for anxiety, thus creating a greater focus 
+and intensified dependence on each other. Sims and Rofail’s (2013) study suggested that 
+the high value placed on the nuclear family made some grandparents – and particularly 4 JOURNAL OF SOCIAL WORK PRACTICE
+those in the paternal line – vulnerable to estrangement from their grandchildren after 
+parental divorce. Inherited estrangements might also have implications for health and 
+wellbeing. For example, qualitative research reported that a number of grandparents 
+who were estranged from a grandchild, suggested that this affected their relationships 
+with peers, their sense of life satisfaction and role fulfilment (Agllias, 2011a; Jerrome, 
+1994). Finally, some studies have shown that relationship dissolution effectively reduced 
+the physical, financial and emotional resources available to the estranged person, which 
+increased generalised vulnerability and the risks associated with stressful or crisis 
+periods (Agllias, 2011a; Jerrome, 1994; Short, 1996).
+Methodology
+Study design
+The primary research question was: How do adult children define, explain and 
+experience estrangement from a parent. Therefore, it was important to employ an 
+exploratory qualitative design, grounded in the interpretive constructivist paradigm 
+to capture the various feelings, thoughts, values, and ideologies associated with the 
+day to day experience of estrangement, rather than searching for ‘universal truths’. 
+Ethics clearance was granted from the University of Newcastle Ethics Committee in 
+February 2012, which operates in accordance with the Australian National Statement on 
+Ethical Conduct in Human Research, 2007. Ethical considerations included the potential 
+of participants to have adverse reactions while telling their estrangement story, and 
+measures were employed to identify vulnerability, reduce re-traumatisation and ensure 
+adequate referral pathways were available if required (see Agllias, 2011b for detail). 
+Possible study limitations included the retrospective collection of data which made 
+it susceptible to participants’ lapses of memory and pro-social reporting of personal 
+choices and actions.
+Sampling and recruitment
+Radio and print media had proved a successful medium to recruit participants in the 
+initial study of estranged parents, so this was used a second time. Participants, aged 
+over 30 who were estranged from at least one parent, were invited to participate. They 
+were informed that they would be asked to detail their history and daily experience of 
+estrangement to advance understandings of this phenomenon. Twenty-six participants, 
+who were estranged from 40 parents were recruited from NSW and Victoria. This 
+number was similar to the data saturation point reached in the first study (although 
+saturation was reached earlier in this study). There were 20 women and 6 men, 
+including one couple (who were estranged from both sets of parents, respectively). The 
+gender ratio in this study was similar to the initial study, with significantly more women 
+responding to recruitment call. Participants were aged between 30 and 55 years with 
+a mean age of 44. (It is important to note that one participant who was interviewed 
+for this research, did not initiate or maintain the estrangement, so these data have been 
+excluded from the remainder of the demographic descriptors and findings reported in 
+this paper).MISSING FAMILY 5
+Data collection
+In-depth interviews commenced with a grand-tour question, and participants were 
+encouraged to guide the interview in the direction most useful to them, with primarily 
+clarifying and probing questions used throughout. A preliminary data analysis report 
+was forwarded to each participant approximately six months later. At this time 
+participants were invited to participate in a second in-depth interview, which consisted 
+of member checking the findings in the report and a discussion of the estrangement 
+experience at that point in time. A second in-depth interview was conducted with 6 
+participants (5 females and 1 male). Of the participants who did not participate in 
+the second interview, 11 replied to the invitation and stated that they were satisfied 
+with the preliminary findings but nothing had changed and they had nothing further 
+to add. Free-text diaries were offered to participants who wished to record additional 
+data between interviews and two participants used the diaries. All data were collected 
+between March and December 2012.
+Data analysis
+Interviews were transcribed verbatim and analysed alongside diary entries, using the 
+NVivo software package. Interpretive phenomenological analysis was employed to 
+engage with participants’ detailed interpretations of the estrangement experience 
+and the meanings they associated with it. Smith, Flowers and Larkin’s (2009) 
+guidelines for interpretative phenomenological analysis were adapted to the larger sample 
+size by incorporating some of van Manen’s (1990) suggestions for hermeneutic 
+phenomenological inquiry. This provided a reflective frame where the focus of reading, 
+rereading, note-taking and rewriting occurred throughout the entire project, and 
+emergent themes were analysed in relation to new data and researcher reflections. The 
+impact of the researcher’s background, assumptions, and presence was countered by a 
+commitment to reflexive practice, including the ongoing use of a journal for recording 
+methodological and theoretical processes and decisions. Credibility and confirmability 
+were increased through extended engagement with participants, debriefing with peers, 
+and member checking.
+Findings
+The data reported on in this paper were collected from 25 participants (20 women 
+and 5 men) who reported 39 current estrangements from parents (22 mothers and 17 
+fathers) at the time of the first interview. Fourteen participants were estranged from 
+both parents. The majority of participants stated that they initiated the estrangement 
+from their parent/s (totalling 23 estrangements from 13 mothers and 10 fathers). 
+Eight estrangements (from 5 mothers and 3 fathers) occurred after a mutual lessening 
+of contact between the parties and participants did not wish to change this status. 
+Another eight estrangements were initiated by the parent (4 mothers and 4 fathers), but 
+participants did not wish to change this status. There were 35 physical estrangements 
+ranging from 1 month to 39 years – at the time of first interview – with the average 6 JOURNAL OF SOCIAL WORK PRACTICE
+estrangement lasting c. 9 years. Four participants were emotionally but not physically 
+estranged from their parents.
+Participants reported three core reasons for estrangement; (i) abuse, (ii) poor 
+parenting and (iii) betrayal. However, most viewed long-term perceived or actual 
+disconnection from the parent as a significant precursor and contributor to the 
+estrangement. They reported cycles of estrangement and reunification across the 
+lifespan, often using distance to manage the relationship when it became too difficult. 
+Physical estrangement generally occurred in response to a relatively minor incident or 
+a significant act of betrayal that occurred during a period of reunification. It was at this 
+time that the participant ultimately concluded that the negative or destructive elements 
+of the relationship – primarily parental characteristics, behaviours and disconnection 
+– were immovable, and that they would be happier and healthier estranging. When 
+estrangement was initiated by the parent, participants usually took some time before 
+deciding that they wished to maintain the relational status. (The findings related to 
+the core reasons for estrangement are provided here as background, and detailed in 
+Agllias, 2016a). Five core themes emerged in relation to the experience of estrangement, 
+as follows: (i) Estrangement as relief, healing and growth; (ii) Living with a significant loss; (iii) 
+Missing a family; (iv) Estrangement affects trust; (v) Protecting gains.
+Estrangement as relief, healing and growth
+Participants believed that initiating or maintaining estrangement was the only avenue to 
+personal growth, healing and happiness. Mary described estrangement as: ‘protective, 
+it keeps the poison, the toxin, away’. Estrangement was never considered as an easy 
+option. Rather, it was viewed as essential to becoming a healthy, happy and contributing 
+member of society: ‘[I didn’t] break off all contact to hurt her, I did it to protect myself 
+and to become a person’ (Tina). Healing often involved acceptance of the immovable 
+and the creation of new expectations and rituals:
+I’ve realised now that I can’t change [my mother] or make her any different. … I’m 
+sad that I don’t have the loyalty, the mum-daughter relationship that I want but I’ve 
+accepted it and I’m making a new family tradition for my kids (Donna).
+While it is beyond this paper to detail the array of strategies that participants used to 
+minimise estrangement losses and maximise their personal growth, it should be noted 
+that participants were far from passive in this long term transformative pursuit. Many 
+actively engaged in pursuits to increase their personal and interpersonal understanding 
+and competence, including health and well-being activities, formal education in 
+psychology, counselling, and reading self-help literature.
+Living with a significant loss: estrangement hurts
+Participants described typical grief, loss and trauma responses to the estrangement, 
+regardless of who initiated it or the relief it potentially provided. Many estrangers 
+experienced shock at the reality of their decision to estrange a family member, even 
+when the declaration was planned, symbolic or enacted through text. While many 
+participants reported an initial sense of relief, most said this was quickly overridden MISSING FAMILY 7
+by – or experienced alongside – overwhelming and unanticipated grief responses. 
+Shock and disbelief were primary in the initial stages including bodily symptoms such 
+as shaking, anxiety and crying: ‘After that disconnection in July I really grieved … I was 
+shaking. I was anxious all the time’ (Donna). Many reported disbelief at the magnitude 
+of the decision that they had enacted (or the other person had enacted). Anger, hurt 
+and a sense of real injustice were not only spoken about, but were often palpable in 
+some of the research interviews with raised voices, tears and expletives throughout the 
+narrative. Over time the most acute emotions and bodily responses seemed to decrease 
+in intensity or frequency for many: ‘It’s not that bad anymore, as in the beginning. I 
+couldn’t sleep two years ago, but it doesn’t keep me awake anymore’ (Cindy).
+However, a number of responses, including anger, disappointment and rumination, 
+continued to be disruptive for longer periods. Anger featured prominently in stories of 
+recent estrangement and particularly for participants who initiated the estrangement. 
+They often felt anger towards the estrangee, not only for the behaviour that contributed 
+the estrangement, but because this behaviour had situated them in what they perceived 
+to be an unwinnable – and somewhat stigmatised – position. Participants often felt it 
+unjust that they had to make the final decision, and take the actions to change the relationship 
+status. Participants might ruminate about what had happened, why it had happened, and 
+why the parent had rejected them, betrayed them, not wanted them or treated them 
+differently: ‘What did I do wrong? Why couldn’t you pick me? Why couldn’t you just 
+love me?’ (Rita). Some questioned whether they had done the right thing in estranging 
+or not attempting reconciliation after their parent initiated estrangement, and 
+sometimes guilt and shame was entwined with this questioning. Overall, participants 
+described some days as harder than others. They described emotions fluctuating and 
+changing across time: ‘Over the time it’s less guilt. It’s less guilt on my behalf and more 
+sorrow…’ (Mark).
+However, they also described triggers that reinvigorated pain and hurt at unexpected 
+times and events such as birthdays and Christmases. Visiting the area, state or country 
+that an estranged parent resided in often caused stress prior to entering the relevant 
+zone. The estrangee’s attempts at contact were often perceived as a trigger for pain 
+and sometimes deemed too little or inappropriate to acknowledge, let alone mend the 
+estrangement. Gifts or letters often brought mixed emotions; a combination of relief 
+that the parent had thought about the participant (and their family) and a feeling that 
+the contact was inadequate or too little too late: ‘To send a little note is one thing but to 
+actually address years and years and years and years of issues and problems is another’ 
+(Debbie). Others perceived any contact as an affront.
+Missing a family: estrangement creates vulnerability
+A few participants said that they did not miss their family and that they did not miss out on 
+anything because of the estrangement, however, these claims were mostly contradicted 
+in some way later in the interview. Sometimes the participant focused on the effect 
+absence had on others (e.g. children or grandchildren): ‘I don’t feel like I’m missing 
+anything. Isn’t that horrible? I feel sad for my kids. I feel sad for my granddaughter … 
+But there’s nothing I’m missing out on’ (Margaret). The vast majority of participants 
+said that they missed having ‘a family’. They were often quite adamant that they did not 
+miss ‘their family’, and particularly the issues that led to the estrangement, but they 8 JOURNAL OF SOCIAL WORK PRACTICE
+missed the emotional, educational, financial and physical support that family can afford: 
+‘I would like to have a family that was a family that actually supported, like everybody 
+else I know has a family that supports’ (Mary).
+Participants reported missing family activities and the comfort that they imagined 
+resulted from them. Several mentioned having someone else to make dinner, or 
+being able to spend time together. Familiarity also featured in some narratives, i.e. 
+the importance of having someone who ‘knows’ you: ‘[It] would be lovely to sit down 
+with a group of people that have known me all my life and have a home cooked meal’ 
+(Brenda). Losing historical information about family was also a source of considerable 
+pain for many participants.
+Practical issues, problem solving and decision-making were also associated 
+with estrangement from family, and participants often said that this developed their 
+independence, resourcefulness and capability. This was particularly so for single 
+participants. Many expressed that they had not been prepared – or could not have 
+been prepared – for a life without family support. Despite pride in their capacity to be 
+independent, many were still a little envious of peers with family assistance:
+It’s like being born again. It’s also scary because as a newborn you can’t make all the 
+decisions because you’re not used to it. So lots of my peers already could do things 
+and know things and have a place to fall back on. I never had that and I think that is 
+the hardest (Tina).
+Some felt estrangement isolated them or made them particularly vulnerable: ‘I have 
+nobody I can ring in an emergency … So in that context I miss having a family’ (Cynthia).
+Estrangement affects trust: relational consequences
+Participants tended not to share their estrangement status with others unless a direct 
+inquiry was made or the conversation was with a trusted person. They seemed open 
+and matter of fact about disclosing that they were estranged, if it was required, but 
+they managed the selective release of information. However, participants generally 
+maintained their privacy about many of the factors – such as poor parenting, betrayal 
+and abuse – that they reported as contributing to the estrangement. They rarely spoke 
+to anyone outside of their very close adult relationships (e.g. partner and best friend) 
+about such matters, and some felt that holding tightly to such secrets had affected their 
+full engagement with others.
+A number of female participants clearly stated that they believed their initial 
+relationships with men were affected by their detached relationships with the estranged 
+parent/s. Some said emotional estrangement from their parents – usually experienced 
+before physical estrangement – contributed to their premature choice of partner or 
+partners: ‘I was single for seven years because no one could come near me but this good 
+guy [came along] so I thought I’d better marry him so he didn’t go away’ (Laura). These 
+partners were often described as having similar characteristics to the estranged parent 
+(e.g. dismissive, controlling or abusive). Sometimes participants said they had stayed in 
+unhealthy relationships because their desire for love or family was so great.
+Some participants stated that their childhood and subsequent estrangement had, 
+at times, set them up to tolerate abusive or one-sided relationships with friends and MISSING FAMILY 9
+acquaintances. They attributed this to personal characteristics and behaviours including 
+lack of boundary setting, a need to be needed and liked, issues with low self-esteem 
+and an incapacity to be assertive: ‘I have a real problem with approval seeking which 
+gets me into all sorts of trouble as a boss in terms of wanting everyone to like me’ 
+(Rita). Some also stated that their inability to trust affected other relationships with 
+friends, colleagues and acquaintances, and their capacity to let others in: ‘I get on really 
+well with everybody who’s an ancillary friend or on the outside, but close relationships 
+[are] never going to work … I don’t think I could trust anybody’ (Dale). A generalised 
+interpersonal and social vulnerability was attributed to the estrangement itself in some 
+cases:
+[Previously] I would trust anybody you know, anybody. I’d see a stranger come to 
+the door as a friend. That has definitely changed. …I notice it in relationships and 
+friendships and how incredibly tender and vulnerable and unsure I can be in a way 
+I just was not before (Debbie).
+Others felt unsupported by friends, relatives and acquaintances who judged their 
+estrangement status: ‘People still say to me, and it’s coming up for 20 years now … 
+People say to me, but that is your mother ‘(Margaret). As a result of all these issues, 
+most participants reported a very small circle of family and friends, which put a lot 
+of pressure on the individual, couple, or nuclear family to provide emotional, physical 
+and financial stability: ‘We’ve always had this isolation … Look, we have no extended 
+network’ (Michael).
+Protecting gains: the hidden cost of estrangement
+Initially, estrangement was often maintained by a deep hurt that appeared to immobilise:
+I mean the amount of times I’ve wanted to contact – I couldn’t even count for you, 
+like hundreds, hundreds of times. But something in me just prevents, I cannot, my 
+fingers will not dial that phone … Like the hurt is just, it’s so deep, I can’t bring 
+myself (Debbie).
+However, as time progressed, participants spoke about actively or passively maintaining 
+the estrangement, because reconciliation – in any form – would undo all the hard work 
+they had done on self: ‘But it’s taken me literally, since I’ve been a mother, 15 years 
+to get to this point so that’s why I’m very protective of undoing everything I’ve done’ 
+(Donna).
+Although the majority of participants had some experience of parental interaction 
+after physical estrangement, such as a letter, an email, an incidental meeting or seeing a 
+parent at a formal gathering, most stated that they needed to maintain estrangement as 
+much as possible in order to protect themselves and make a space for healing. For some 
+this meant no contact or engagement whatsoever, while for others – and particularly 
+those who were emotionally estranged – it meant minimising or avoiding contact 
+wherever possible. However, maintaining the estrangement required considerable 
+emotional and physical energy and often resulted in additional losses.10 JOURNAL OF SOCIAL WORK PRACTICE
+Participants used a number of physical strategies to maintain the estrangement and 
+manage situations where they had to face the estranged parent, or the larger family. Many 
+spoke about not answering the phone and not sending or receiving cards or gifts, but this 
+often required management, angst and consideration, or involvement, of others: ‘The 
+phone’s ringing and sometimes I’m tempted to answer it and then I just think, I can’t, I 
+can’t deal with it … “Don’t answer the phone kids”. Anxious’ (Karen). Some were very 
+careful about the way they used social media, and what they posted publicly, with one 
+participant suggesting that she had lost business because of her decision not to become 
+internationally visible and traceable. Others ‘stage managed’ family gatherings where 
+the parent might be present, such as getting there early and securing seating, aligning 
+with people who were perceived as neutral, or taking an active role in proceedings to 
+minimise their availability to the estrangee. Most did not attend, possibly losing family 
+traditions and interactions as a result.
+Participants also suggested that estranging other relatives was often a sad but 
+necessary aspect of maintaining parental estrangement. In some cases they estranged 
+other relatives because they were over-involved in making judgements and giving advice 
+about the situation, but mostly they were perceived as siding with the parent or passing 
+on information about the participant: ‘I knew I had to quit contact with [my stepbrother] because I knew how desperate he was [to please my mother]. I didn’t want her 
+to know anything about me’ (Tina). Symbolic boundaries were also created to maintain 
+the estrangement, such as name changes and the development of new traditions and 
+rituals that would potentially offend or annoy the estranged person (e.g. having a civil 
+ceremony instead of a church wedding).
+While maintaining estrangement was important to participants, this was not 
+achieved without angst and anxiety, and emotional energy was often dedicated to 
+anticipating future scenarios and maintaining estrangement. For example, mortalityrelated events would often remind participants that their parent would not live forever. 
+Pending parental illness and death weighed heavily on a number of participants, who 
+were unsure how they would react to such events and whether they would be able to 
+maintain estrangement under these circumstances. Visiting the unwell or dying parent 
+was often viewed as a step backwards from personal growth, as well as a threat to 
+maintaining the estrangement: ‘Now I fear the times in the near future when she’ll be 
+becoming ill and she’ll be needing extra care, and I just don’t know how that’s going to 
+happen. That’s worries me’ (Mark). However, some participants were very firm about 
+their decision to keep and maintain the estrangement. They viewed the estrangement as 
+final, saying they would not go back to a dying parent or funeral, but they continued to 
+think about this event and anticipate the losses associated with it.
+Discussion and conclusion
+Findings from this study add weight to current conceptualisations of estrangement as 
+a complex relational process, rather than a one-off event (Agllias, 2011a; Robinson, 
+2011; Scharp & Thomas, 2016; Scharp et al., 2015). Attending to estrangement-related 
+emotions and maintaining estrangement appears to require considerable work and 
+management across time. Estrangers appear to engage in an ongoing non-lineal process MISSING FAMILY 11
+of experiencing loss events and attending to grief responses, learning to differentiate and 
+develop a new sense of self despite reduced support, and actively maintaining emotional 
+and physical distance from the estrangee. Importantly, findings suggest that people who 
+choose estrangement generally experience similar personal and interpersonal losses to 
+the estrangee (see Agllias, 2011a, 2013). This contradicts common assumptions that 
+estrangers will experience fewer loss and grief responses due to their choice in the final 
+decision, and their capacity to prepare for the ending. Rather it aligns with theory and 
+research suggesting that anticipatory grief does not always take the place of post-loss 
+grief, nor does it lessen the associated effects (Rando, 1986; Reynolds & Botha, 2006). 
+Knowing, or suspecting that an estrangement is inevitable does not necessarily ensure 
+emotional processing, so the loss of the other person, and the estranger’s personal 
+reaction to this, may be experienced as a considerable shock.
+This research also highlights that the estrangement experience is enacted and 
+managed in a social and relational context. Ideologies about the family as essential, 
+inevitable and everlasting, and constructs illuminating obligation and duty, are likely to 
+contribute to estrangers’ beliefs that others blame them in some way for the relationship 
+breakdown. This may result in the internalisation of the self-conscious emotions, such 
+as guilt and shame. These emotions are often influenced by ‘an individual’s knowledge 
+and internalization of moral norms and conventions’, and particularly when ‘behaviors 
+[are] likely to have negative consequences for the well-being of others’ (Price Tangney, 
+Stuewig, & Mashek, 2007, p. 345). When adult children choose to estrange or maintain 
+an estrangement from a parent their emotions may be influenced variably depending 
+on the potential vulnerability of the parent and the number of non-estranged siblings 
+available to provide parental care (Agllias, 2016b).
+Interestingly, participants in this study tended to be more open about their 
+estrangement in social situations when compared to the parents in the author’s first study 
+(see Agllias, 2011a). This seems to suggest that adult children perceive less stigmatisation 
+(a phenomenon which is likely to vary in cultures where filial obligation may be higher). 
+It might reflect shifting ideologies, where the older generation’s perceptions of filial 
+obligation and stigmatisation may not align with the younger generations’ acceptance 
+of individualism. It might reflect the explanations that estrangers and estrangees offer 
+about the relational status, where estrangers may be more likely to explain the cause of 
+the relationship breakdown with more clarity and less defensiveness.
+Findings also suggest that the estrangement process has the potential to erode 
+relational trust which has implications for the quality of existing relationships, social 
+engagement, and healing from a traumatic experience. This phenomenon may be 
+connected to the actual estrangement, the stigmatised consciousness discussed above, and 
+the precursors to relationship dissolution. Recent research suggested ‘that when a sense 
+of disconnection and rejection develops during childhood and adolescence, individuals 
+show a relatively stable tendency to either avoid or overvalue interpersonal relationships’ 
+(Yoo, Park, & Jun, 2014, p. 1377). Defensive posturing or emotional withdrawal might 
+serve against public exposure and embarrassment, but it might also be interpreted as 
+coldness or disinterest to potential friends. Intense and superficial engagement may lead 
+to further experiences that confirm the untrustworthiness of others.
+It has been theorised that a reduced relational network will place a greater reliance 
+– as well as emotional and physical burden – on established relationships (Bowen, 1982; 
+Murphy, 2003; Smith, 2003). Findings from this study confirm that estrangement often 12 JOURNAL OF SOCIAL WORK PRACTICE
+contributes to physical and emotional deficits – at least in the early stages. While it 
+might be assumed that these resources can be obtained from elsewhere over time, one 
+element that emerged strongly from this study was the loss of historic information 
+and familiarity. This is important because a genealogical understanding provides a 
+‘geographical and temporal “place to stand”’ (Kramer in Bottero, 2015, p. 538), often 
+fulfilling a need ‘to create a larger narrative, connect with others in the past and in 
+the present, and to find coherence in one’s own life’ (Yakel in Bottero, 2015, p. 539). 
+Research has demonstrated that a sense of belonging to the family can be a protective 
+factor against a number of negative external influences (Robinson, Power, & Allan, 2011; 
+Stephens Leake, 2007). However, the sense of place, belonging and shared identity is 
+something that may not be easily recreated after estrangement.
+Findings also align with Scharp’s (2014) research that showed the maintenance of 
+estrangement requires ongoing negotiation and significant communicative work on the 
+part of the estranger. While this work might lessen across time, it appears to continue 
+at some level for many. As Harvey, Weber, Yarkin, and Stewart (1982) suggest: ‘close 
+relationships do not end – they merely change. Insofar as the relationship exists in the 
+mind(s) of the participant(s), it continues to exist cognitively. …Relationships are as 
+much symbolic events and images’ (p. 119). Indeed, symbolic gestures and practical 
+strategies aimed at preventing the estrangee(s) from making contact, or breaching 
+boundaries, appear to indicate the ongoing presence of the other despite levels of contact.
+Maintaining estrangement often involves managing a number of issues simultaneously 
+including; personal triggers, the reunification expectations of others, self-healing and 
+growth, and anticipating and managing situations where boundaries might be breached. 
+Stress and anxiety are likely to be by-products of the estrangement loss, a reduced 
+support system and the vigilance required to maintain the estrangement. While there is 
+some debate about how chronic stress and anxiety develop into problematic symptoms 
+there is sound evidence that chronic stress – and particularly from interpersonal 
+sources – can lead to serious health conditions and illnesses (McEwen, 2007; Sheets & 
+Craighead, 2014).
+Together these findings suggest social work practice that is focused on understanding 
+and addressing the range of possibly cumulative loss experiences estranged clients 
+are exposed to. This often includes historic losses borne of an eroding relationship, 
+the loss reality of an estrangement announcement or realisation, and losses that are 
+anticipated well into the future. Examining estrangement from a critical perspective 
+– including socio-political ideologies and conditions – might help people to distance 
+from internalised guilt and excessive blaming of the other, through a more contextual 
+understanding of intergenerational dynamics. The erosion of trust associated with 
+estrangement also suggests the importance of developing a strong therapeutic alliance 
+that works towards self-understanding and a trusting reconnection to others. Connecting 
+with other people who have experienced estrangement might also be useful in reducing 
+stigma and isolation. Finally, intervention needs to focus on client vulnerabilities borne 
+of reduced family support and the increased likelihood of vigilance-related stress and 
+anxiety.MISSING FAMILY 13
+Acknowledgements
+The author would like to thank the participants for their thoughtfulness and commitment to advancing our understandings of family estrangement.
+Disclosure statement
+No potential conflict of interest was reported by the author.
+Funding
+This work was supported by the University of Newcastle, Early Career Researcher 
+Grant.
+References
+Agllias, K. (2011a). Every family: Intergenerational estrangement between older parents and their 
+adult children (PhD Social Work). University of Newcastle, Newcastle, Australia.
+Agllias, K. (2011b). Utilizing participants’ strengths to reduce risk of harm in a study of 
+family estrangement. Qualitative Health Research, 21, 1136–1146.
+Agllias, K. (2013). The gendered experience of family estrangement in later life. Affilia: 
+Journal of Women and Social Work, 28, 309–321.
+Agllias, K. (2015). Difference, choice, and punishment: Parental beliefs and understandings 
+about adult child estrangement. Australian Social Work, 68, 115–129.
+Agllias, K. (2016). Disconnection and decision-making: Adult children explain their reasons 
+for estranging from parents. Australian Social Work, 69, 92–104.
+Agllias, K. (2016). Family estrangement: A matter of perspective. London: Routledge.
+Bastian, B., & Haslam, N. (2010). Excluded from humanity: The dehumanizing effects of 
+social ostracism. Journal of Experimental Social Psychology, 46, 107–113.
+Bottero, W. (2015). Practising family history: ‘Identity’ as a category of social practice. The 
+British Journal of Sociology, 66, 534–556.
+Bowen, M. (1982). Family therapy in clinical practice (2nd ed.). New York, NY: Jason Aronson.
+Carr, K., Holman, A., Stephenson-Abetz, J. J., Koenig Kellas, J., & Vagnoni, E. (2015). 
+Giving voice to the silence of family estrangement: Comparing reasons of estranged 
+parents and adult children in a non-matched sample. Journal of Family Communication,
+15, 130–140.
+Chernyak, N., & Zayas, V. (2010). Being excluded by one means being excluded by all: 
+Perceiving exclusion from inclusive others during one-person social exclusion. 
+Journal of Experimental Social Psychology, 46, 582–585.
+Conti, R. P. (2015). Family estrangement: Establishing a prevalence rate. Journal of Psychology 
+and Behavioral Science, 3, 28–35.
+Eisenberger, N. I., & Lieberman, M. D. (2005). Why it hurts to be left out: The neuocognitive 
+overlap between physical and social pain. In K. D. Williams, J. P. Forgas, & W. Von 
+Hippel (Eds.), The social outcast: Ostracism, social exclusion, rejection and bullying (p. 130). 
+New York, NY: Psychology Press.14 JOURNAL OF SOCIAL WORK PRACTICE
+Friesen, P. J. (2003). Emotional cutoff and the brain. In P. Titelman (Ed.), Emotional cutoff: 
+Bowen family systems theory perspectives (pp. 83–107). New York, NY: The Haworth 
+Clinical Practice Press.
+Gilligan, M., Suitor, J., & Pillemer, K. (2015). Estrangement between mothers and adult 
+children: The role of norms and values. Journal of Marriage and Family, 77, 908–920.
+Harvey, J. H., Weber, A. L., Yarkin, K. L., & Stewart, B. E. (1982). An attributional approach 
+to relationship breakdown and dissolution. In S. Duck (Ed.), Personal relationships. 4: 
+Dissolving personal relationships (pp. 107–126). London: Academic Press.
+Hess, Y. D., & Pickett, C. L. (2010). Social rejection and self – versus other– awareness. 
+Journal of Experimental Social Psychology, 46, 453–456.
+Jerrome, D. (1994). Family estrangement: Parents and children who ‘lose touch’. Journal of 
+Family Therapy, 16, 241–258.
+Kim, K. J. (2006). Parent–adolescent conflict, negative emotion, and estrangement from 
+the family of origin. Research in Human Development, 3, 45–58.
+Klever, P. (2003). Marital functioning and multigenerational fusion and cutoff. In P. Titelman 
+(Ed.), Emotional cutoff: Bowen family systems theory perspectives (pp. 219–242). New York, 
+NY: The Haworth Clinical Practice Press.
+LeBey, B. (2001). Family estrangements: How they begin, how to mend them, how to cope with them. 
+Atlanta, GA: Longstreet Press.
+MacDonald, G., Kingsbury, R., & Shaw, S. (2005). Adding insult to injury: Social 
+pain theory and response to social exclusion. In K. D. Williams, J. P. Forgas, & 
+W. Von Hippel (Eds.), The social outcast: Ostracism, social exclusion, rejection and bullying
+(pp. 77–90). New York, NY: Psychology Press.
+McEwen, B. S. (2007). Physiology and neurobiology of stress and adaptation: Central role 
+of the brain. Physiological Reviews, 87, 873–904.
+Murphy, D. C. (2003). Emotional cutoff and domestic violence. In P. Titelman (Ed.), 
+Emotional cutoff: Bowen family systems theory perspectives (pp. 337–350). New York, NY: 
+The Haworth Clinical Practice Press.
+Price Tangney, J., Stuewig, J., & Mashek, D. J. (2007). Moral emotions and moral behavior. 
+Annual Review of Psychology, 58, 345–372.
+Rando, T. A. (1986). Loss and anticipatory grief. Lexington, KY: Lexington Books.
+Reynolds, L., & Botha, D. (2006). Anticipatory grief: Its nature, impact, and reasons for 
+contradictory findings. Counselling, Psychotherapy, and Health, 2, 15–26.
+Robinson, J. L. (2011). ‘Everything in motion, motion in everything’: The experience and process 
+of negotiating developmental transitions (Unpublished doctor of psychology). City 
+University, London. 
+Robinson, E., Power, L., & Allan, D. (2011). What works with adolescents? Family 
+connections and involvement in interventions for adolescent problem behaviours. 
+Family Matters, 88, 57–64.
+Scharp, K. M. (2014). (De)constructing family: Exploring communicative practices in accomplishing 
+and maintaining estrangement between adult children and their parents (PhD communication 
+studies). The University of Iowa, Ann Arbor, MI. 
+Scharp, K. M., Paxman, C. G., & Thomas, L. J. (2015). ‘It was the straw that broke the 
+camel’s back’: The estrangement backstories adult children tell about distancing 
+themselves from their parents. Journal of Family Communication, 15, 330–348.
+Scharp, K. M., & Thomas, L. J. (2016). Family ‘bonds’: Making meaning of parent–child 
+relationships in estrangement narratives. Journal of Family Communication, 16, 32–50.MISSING FAMILY 15
+Sheets, E. S., & Craighead, W. E. (2014). Comparing chronic interpersonal and 
+noninterpersonal stress domains as predictors of depression recurrence in emerging 
+adults. Behaviour Research and Therapy, 63, 36–42.
+Short, P. (1996, November 26–29). No-one to turn to: Estrangement and need in kinship 
+economies. Paper presented at the 5th Australian Family Research Conference, 
+Brisbane, Australia. 
+Sichel, M. (2004). Healing from family rifts: Ten steps to finding peace after being cut off from a 
+family member. New York, NY: McGraw Hill.
+Sims, M., & Rofail, M. (2013). The experiences of grandparents who have limited or no 
+contact with their grandchildren. Journal of Aging Studies, 27, 377–386.
+Smith, W. H. (2003). Emotional cutoff and family stability: Child abuse in family emotional 
+process. In P. Titelman (Ed.), Emotional cutoff: Bowen family systems theory perspectives
+(pp. 351–378). New York, NY: The Haworth Clinical Practice Press.
+Stephens Leake, V. (2007). Personal, familial, and systemic factors associated with family 
+belonging for stepfamily adolescents. Journal of Divorce & Remarriage, 47(1–2), 135–155.
+Sucov, E. B. (2006). Fragmented families: Patterns of estrangement and reconciliation. Jerusalem: 
+Southern Hills Press.
+Yoo, G., Park, G. H., & Jun, H. J. (2014). Early maladaptive schemas as predictors of 
+interpersonal orientation and peer connectedness in University students. Social 
+Behaviour and Personality, 42, 1377–1394.
+Kylie Agllias is a conjoint lecturer, School Humanities and Social Science, University of 
+Newcastle, University Drive, Callaghan, 2308 Australia. [email: Kylie.Agllias@newcastle.
+edu.au]

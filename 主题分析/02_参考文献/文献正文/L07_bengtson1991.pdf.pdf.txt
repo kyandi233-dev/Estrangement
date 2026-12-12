@@ -1,0 +1,1011 @@
+Intergenerational Solidarity in Aging Families: An Example of Formal Theory Construction
+Author(s): Vern L. Bengtson and Robert E. L. Roberts
+Source: Journal of Marriage and Family, Vol. 53, No. 4 (Nov., 1991), pp. 856-870
+Published by: National Council on Family Relations
+Stable URL: http://www.jstor.org/stable/352993 .
+Accessed: 26/11/2013 22:54
+Your use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at .
+http://www.jstor.org/page/info/about/policies/terms.jsp
+ .
+JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide range of
+content in a trusted digital archive. We use information technology and tools to increase productivity and facilitate new forms
+of scholarship. For more information about JSTOR, please contact support@jstor.org.
+ .
+National Council on Family Relations is collaborating with JSTOR to digitize, preserve and extend access to
+Journal of Marriage and Family.
+http://www.jstor.org 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsVERN L. BENGTSON AND ROBERT E. L. ROBERTS University of Southern California 
+Intergenerational Solidarity in Aging Families: 
+An Example of Formal Theory Construction 
+This article describes development of a theory of 
+solidarity among parents and children during the 
+adult family life course. Four stages in the 
+theory's development are reported here. Presented first is a taxonomy of six dimensions of intergenerational family cohesion-association, affection, consensus, resource sharing, the strength 
+of familism norms, and the opportunity structure 
+for interaction-reflecting conceptual contributions from classical social theory, social psychology, and family sociology. An initialformal theoretical specification of interrelationships among a 
+subset of the six elements is reviewed, as well as 
+two independent tests of that model. Second, a revision of the theory informed by results of the two 
+empirical tests is presented. Third, elements of the 
+revised theory are translated into a structural 
+equation model, which is tested with data collected from 363 pairs of elderly parents and middle-aged adult children. These data provided support for seven of nine propositions derived from 
+the reformulated theory. The major finding concerns interrelationships among normative integration, affection, and association. Greater endorsements of familial primacy norms by parents and 
+children were associated with higher ratings of 
+intergenerational affection. Greater affection 
+was, in turn, related to more frequent association 
+when opportunity for interaction was controlled. 
+The fourth stage in theory development reported 
+here includes discussion of the new results and 
+suggestions for future conceptual and empirical 
+work. 
+The past decade has seen a rapid expansion of research on parent-child relationships in later life, 
+as is suggested by the reviews of Mancini and 
+Blieszner (1989), Bengtson, Rosenthal, and Burton (1990), and Brubaker (1990). Despite the 
+growing volume of descriptive findings accruing 
+from studies of intergenerational relationships, 
+theory in this area remains underdeveloped. Few 
+theoretical models have been presented that consolidate knowledge concerning intergenerational 
+family behavior, explain variations in such behavior, and point to new directions for research. 
+The purpose of this article is to report the logical and empirical development of one theory that 
+attempts to account for patterns of solidarity 
+among parents and children during the adult family life course-that is, intergenerational cohesion 
+after children reach adulthood and establish careers and families of their own. We conceptualize 
+intergenerational family solidarity as a multifaceted, multidimensional construct reflected in six 
+distinct elements of parent-child interacton: affection, association, consensus, resource sharing, the 
+strength of familism norms, and the opportunity 
+structure for parent-child interaction. The aim of 
+the theory is to specify interrelationships among 
+these elements of intergenerational solidarity. 
+First, we present the taxonomy of intergenerational solidarity elements, derived from classical 
+Department of Sociology and Gerontology Research Institute, 
+University of Southern California, Los Angeles, CA 90089-0191. 
+856 Journal of Marriage and the Family 53 (November 1991): 856-870 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsIntergenerational Solidarity Theory 857 
+social theory, social psychology, and family sociology. We review an earlier attempt at the formal specification of interrelationships among a 
+subset of the elements and described two independent tests of that model. The second section presents our revision of the theory informed by the 
+results of the two empirical tests, as well as by a 
+reexamination of assumptions in the original 
+model. In the third section we present an empirical test of the revised model using structural equation modeling. We conclude with some suggestions for future development of the model. 
+CONCEPTUALIZING INTERGENERATIONAL 
+SOLIDARITY IN FAMILIES 
+Theory development has one ultimate goal: the 
+statement of abstract principles or propositions 
+that accurately explain relations among elements 
+of the empirical world. While there are a number 
+of methods through which empirically driven theory can be developed-for example, one may begin either inductively, as Glaser and Strauss (1967) 
+suggest for "grounded theory," or deductively, as 
+we have done here-eventually the achievement 
+of an accurate theory requires successive iterations between conceptual statement and empirical 
+verification (Turner, 1986). The first step in this 
+project involved an effort to trace the microsocial 
+architecture of the intergenerational bond-the 
+nature of interactional ties between postadolescent children and their parents. 
+A Taxonomy of Intergenerational Solidarity 
+Table 1 presents the six dimensons of parent-child 
+relations we have defined as essential components 
+of intergenerational solidarity. Five of these dimensions reflect behavioral, affectual, and/or 
+cognitive orientations of intergenerational dyad 
+members toward one another. These dimensions 
+include (1) association (or contact); (2) affection 
+(or emotional attachment); (3) consensus (or 
+agreement); (4) function (or patterns of instrumental support or resource sharing); and (5) 
+familism (norms or expectations of individual obligations to the family). The sixth element of solidarity, structure, refers to the "opportunity structure" for family interaction; the availability of 
+members for interaction as influenced by such 
+factors as propinquity, fecundity, morbidity, and 
+mortality. Table 1 provides nominal definitions 
+and frequently employed empirical indicators of 
+the constructs. 
+TABLE 1. Six ELEMENTS OF INTERGENERATIONAL SOLIDARITY, WITH NOMINAL DEFINITIONS AND 
+EXAMPLES OF EMPIRICAL INDICATORS 
+Construct Nominal Definition Empirical Indicators 
+Associational Frequency and patterns of inter- 1. Frequency of intergenerational interaction (i.e., facesolidarity action in various types of activities to-face, telephone, mail) 
+in which family members engage 2. Types of common activities shared (i.e., recreation, 
+special occasions, etc.) 
+Affectual Type and degree of positive senti- 1. Ratings of affection, warmth, closeness, understandsolidarity ments held about family members, ing, trust, respect, etc. for family members 
+and the degree of reciprocity of these 2. Ratings of perceived reciprocity in positive sentiments 
+sentiments among family members 
+Consensual Degree of agreement on values, 1. Intrafamilial concordance among individual measures 
+solidarity attitudes, and beliefs among family of specific values, attitudes, and beliefs 
+members 2. Ratings of perceived similarity with other family 
+members in values, attitudes, and beliefs 
+Functional Degree of helping and exchanges 1. Frequency of intergenerational exchanges of assistance 
+solidarity of resources (e.g., financial, physical, emotional) 
+2. Ratings of reciprocity in the intergenerational 
+exchange of resources 
+Normative Strength of commitment to per- 1. Ratings of importance of family and intergenerational 
+solidarity formance of familial roles and to roles 
+meeting familial obligations 2. Ratings of strength of filial obligations 
+(familism) 
+Structural Opportunity structure for inter- 1. Residential propinquity of family members 
+solidarity generational relationships reflected in 2. Number of family members 
+number, type, and geographic 3. Health of family members 
+proximity of family member 
+Source: Adapted from Bengtson and Schrader (1982); McChesney and Bengtson (1988). 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions858 Journal of Marriage and the Family 
+The choice of the construct "solidarity" and 
+the six dimensions hypothesized as empirical components reflects several theoretical traditions, including (a) classical theories of social organization, (b) the social psychology of group dynamics, 
+and (c) the developmental perspective in family 
+theory. A detailed explication of these theoretical 
+roots lies beyond the scope of this article and can 
+be found elsewhere (see Roberts, Richards, and 
+Bengtson, 1991). To summarize briefly: some of 
+the earliest social theory emphasizes the importance of group norms and functional interdependence in shaping behavior (these are Durkheim's 
+"mechanical" and "organic" forms of solidarity, 
+respectively; 1893/1933), as well as consensus over 
+rules of exchange (in TVnnies's discussion of Gesellschaft relations; 1887/1957) as important bases 
+of solidarity. The social psychological theories of 
+Homans (1950) and Heider (1958) point to the importance of sentiment (affection), interaction (association), similarity (consensus), and norms 
+toward group membership for fostering solidarity. The taxonomy also reflects contributions of 
+family theorists who have attempted to integrate 
+existing research findings and/or clinical experiences into a single conceptual framework for describing family integration or solidarity. For example, the six dimensions build upon the work of 
+Jansen (1952), Nye and Rushing (1969), and Hill, 
+Foote, Aldous, Carlson, and McDonald (1970), 
+who found evidence for associational, affectual, 
+consensual, functional, and normative dimensions of family integration in the results of empirical research on family relations. 
+While this conceptual taxonomy is certainly 
+not exhaustive, the dimensions continue to reflect 
+an implicit organization of existing findings. It 
+should be noted that indicators of some or all of 
+the six elements listed in Table 1 have been employed by researchers interested in family solidarity in varying ethnic (Markides and Krause, 1985), 
+and cross-national (Knipscheer, 1988; Marshall, 
+Rosenthal, and Daciuk, 1987; Morioka, Sugaya, 
+Okuma, Nagayama, and Funjii, 1985) contexts, 
+as well as over the life course (Rossi and Rossi, 
+1990). 
+The Initial Formal Model 
+After the relevant constructs have been identified 
+and nominally defined, the next step in theory development is to specify interrelations among the 
+constructs. Are the elements of parent-child solidarity in Table 1 interdependent, such that finding high levels of one element necessarily means 
+that one will find high levels of any of the others 
+(as suggested by functionalists such as Parsons, 
+and as the early Homans would argue)? Are some 
+elements of parent-child solidarity more closely 
+related than others? If the elements are interdependent, are the relationships among them linear? 
+The initial attempt to predict interrelationships 
+among some of the solidarity constructs was made 
+by Bengtson, Olander, and Haddad (1976). This 
+theory drew primarily from the literature on small 
+groups and focused on three solidarity constructs 
+-affection, association, and consensus. The central proposition in this theory was that these constructs are highly interdependent. This argument 
+followed both Homans's (1950) and Heider's 
+(1958) reasoning that liking (affection), contact 
+(association), and agreement (consensus) are 
+mutually reinforcing in interpersonal relationships. The theory posited that intergenerational 
+solidarity is a unidimensional metaconstruct indicated by high levels of affection, association, and 
+agreement. The theory stated specifically that 
+given high levels on an indicator of one of the 
+three constructs-for example, high rates of association between older parents and their childone would find high levels on indicators of each of 
+the other two-for example, high affection and 
+high agreement. 
+Empirical Tests of the Initial Model 
+Researchers have recently conducted two empirical tests of the Bengtson et al. (1975) model of 
+intergenerational solidarity. Each test failed to 
+find support for the model's central proposition 
+that intergenerational affection, association, and 
+consensus are highly interdependent (see Roberts 
+et al., 1991, for a detailed review of the findings). 
+The first test (Atkinson, Kivett, and Campbell, 
+1986) found that measures of these three solidarity elements could not be combined into a single 
+additive scale. A second, independent test 
+(Roberts and Bengtson, 1990) also found low scalability among indicators of the three constructs. 
+However, the low scalability was determined to 
+reflect independence between the consensus measures and the measures of affection and association. Despite the absence of unidimensionality 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsIntergenerational Solidarity Theory 859 
+among the three constructs, a moderately high 
+correlation was found between measures of affection and association. 
+The major contribution to theory development 
+provided by the two tests is in refuting the proposition that family solidarity can be treated as a 
+unidimensional metaconstruct subsuming affection, association, and consensus. The second test 
+also suggested a more refined conceptualization 
+of the relationships among the three elements, 
+with consensus being independent of a mutually 
+interdependent system of affection and association. 
+REFORMULATION OF THE MODEL 
+It is uncommon, unfortunately, to find published 
+reports of the next stage of theory development in 
+family sociology: explicit revision of an initial 
+model following what was learned from empirical 
+tests and a reappraisal of the assumptions underlying the initial formulation. But this is a crucial 
+step in empirically driven theory construction. 
+Figure 1 reflects our attempt for a revised model 
+of the structure of intergenerational solidarity. 
+The most obvious revisions to the original theory 
+include (a) expansion of the model to include the 
+additional three solidarity elements-normative, 
+functional, and structural solidarity; (b) the 
+assumption that consensus should be independent 
+of the other solidarity constructs; and (c) a focus 
+on individual levels of normative integration, affection, and resource sharing, rather than on 
+dyadic manifestations of these constructs. 
+The revised model in Figure 1 also specifies the 
+multidimensional nature of intergenerational 
+cohesion or solidarity. Solidarity is not conceptualized as a metaconstruct that uniformly accounts for variability in indicators of the component solidarity constructs. The two empirical tests 
+suggested that our earlier predictions, based on 
+small-groups findings, cannot be applied to intergenerational or family relationships. This empirical evidence also caused us to examine another 
+issue: what is the relationship between consensus 
+(parent-child agreement) and other aspects of 
+interaction, and why don't they covary? 
+FIGURE 1. REVISED MODEL OF STRUCTURAL RELATIONS BETWEEN 
+PARENT-CHILD SOLIDARITY CONSTRUCTS IN OLDER FAMILIES 
+Familism 
+Child'sChild's Resources Perception 
+to Parent of Exchange t Reciprocity 
+Opportunity Structure PC 
+for Parent - Child 
+Family Association 
+Interaction 
+Parent's Parent's Resources Perception 
+to urChildes of Exchange 
+to Child Reciprocity 
+Parent's 
+Norms 
+ofm " Parent's Affection for Child Familism "-_ 
+"Is51oit 
+_ _ _ 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions860 Journal of Marriage and the Family 
+Intergenerational Consensus and Interaction 
+In the original theories, the central assumption 
+was that ideological similarity (consensus) between older parents and their children would reinforce and be reinforced by high levels of affection 
+and association. This assumption was not supported in the two empirical tests. Parent-child 
+agreement or consensus over abstract cognitive 
+orientations (for example, attitudes toward politics, religion, and sex-role ideologies) was independent of levels of affect and association, which 
+themselves exhibited a moderately high degree of 
+association. Why? Our predictions were made on 
+the basis of small groups research and theory. 
+Their limitations in predicting family relationships 
+were made clear when we went back to general 
+sociological propositions concerning differences 
+in the types of the social bond among group members, as derived from earlier social theory. 
+TOnnies's 1887/1957) original distinction between Gemeinschaft and Gesellschaft relationships, further elaborated by others (e.g., Parsons, 1973; Weber, 1922/1968) seemed especially 
+appropriate for distinguishing between processes 
+operating in small groups and in families. Gesellschaft relationships characterize interaction of 
+"free" actors engaged in voluntary exchanges, the 
+forms of which are often prescribed by law or 
+common agreement. Relations between members 
+of small groups typically studied by social psychologists conform in many ways to the model of 
+Gesellschaft relations. The relationships among 
+free actors, unfettered by strong normative prescriptions for continuing interaction in the face of 
+disagreements of opinion (dissensus), would likely 
+exhibit substantial correspondence between levels 
+of association, affection, and agreement. This 
+was the logic followed by the early Homans (1950) 
+and, less directly, by several family theorists 
+(Olson, Russell, and Sprenkle, 1983; Mancini and 
+Bliezner, 1989). 
+Gemeinschaft relationships, on the other 
+hand, reflect an extensive set of normative prescriptions for both the affective and behavioral 
+orientations of members toward one another. 
+Tonnies, in fact, regarded family relationships as 
+exemplary of Gemeinschaft relations in general, 
+insofar as family members are encumbered with 
+myriad normative expectations for their emotions 
+toward, and interaction shared with, other family 
+members. For example, the parental role is constrained by the norm that one should feel affection (or perhaps obligation and responsibility) for 
+one's child. In contemporary society adult 
+children face normative expectations that they will 
+visit aging parents and will help one another 
+through the exchange of resources when either are 
+dependent upon the other. But intergenerational 
+consensus (or similar ideology) may become increasingly unlikely over time, given differences in 
+experiences that accrue over the lives of parents 
+and children, and thus may not correlate highly 
+with affective orientations nor with interaction 
+patterns. The weight of normative expectations 
+may induce parents and children to "bracket" 
+differences in opinions over abstract ideas in 
+order to allow interaction and feelings of closeness-a sort of generational "cease-fire zone." 
+Thus, the Gemeinschaft/Gesellschaft distinction provides a theoretical basis for explaining the 
+observed independence between attitudinal consensus and the other solidarity components 
+among family members. It also suggests an alternative specification of the model in Figure 1. If 
+normative expectations have influence on relationships of family members, then there should be 
+other consequences. One would expect that parents and children with strong commitment to 
+familial norms would be emotionally close and interact often. They can be expected to exhibit 
+greater affection for one another and have more 
+extensive association. 
+The first proposition reflected in the reformulated theoretical model (Figure 1) is that parentchild affect and association will vary as a positive 
+function of parent and child norms of familism 
+(reflecting normative solidarity). Attitudinal similarity, or consensus, is treated as an independent 
+dimension of solidarity in the new model. 
+Objective and Subjective Dimensions of 
+Intergenerational Exchange 
+The second major assumption of the revised 
+model is that functional solidarity reflects both 
+objective and subjective aspects of the exchange 
+of resources between parent and child. The objective exchange component reflects the quantity, 
+type, and quality of resources each member of the 
+intergenerational relationship contributes to the 
+other. This objective component of exchange is 
+predicted to vary as a positive function of the 
+strength of individual norms of familial primacy 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsIntergenerational Solidarity Theory 861 
+and intergenerational affection. 
+The frequency and magnitude of intergenerational resource transfers indicate something about 
+the relative balance of contributions in the relationship. However, as Mutran and Reitzes (1984) 
+have noted, empirical assessment of "objective 
+balances" is made difficult because the currency 
+of intergenerational exchange is multidimensional: parents and children exchange not only 
+material, but also emotional and physical support. Moreover, as Rossi and Rossi (1990) observe, members of different generations frequently exchange different types of support, contributing what each has in relative surplus (i.e., 
+elder parents may contribute emotional support 
+while middle-aged children contribute physical or 
+material assistance). While it may be difficult to 
+equate such different aspects of intergenerational 
+exchanges as love and money, parent and child do 
+make some assessment of the relative balance in 
+their exchanges (see Aldous, 1987). This represents the subjective exchange aspect of functional 
+solidarity. These assessments of balance are 
+posited to be a function of objective patterns of 
+resource transfers both in the present and accruing over the history of the relationship. 
+Thus, the second major proposition of the Figure 1 model is that individual perceptions of balance in intergenerational exchanges have a positive impact on feelings of parent-child affection 
+(affectual solidarity) and rates of future interaction (associational solidarity). 
+Opportunity Structure for Interaction 
+Third, the revised model specifies that the opportunity structure for family intergenerational interaction will enable (or constrain) frequencies 
+and types of association and resource exchanges 
+(following Litwak, 1985). For example, if (a) the 
+parent's health restricts his or her activity, and/or 
+(b) the geographical distance between parent and 
+child is great, and/or (c) the adult child has a fulltime job, then the frequency of interaction or exchanges may be diminished (see Riley and Riley, 
+1986). 
+Affection and Association 
+The earlier empirical tests supported the prediction of a positive linear relationship between indicators of intergenerational affection and association. Thus, the fourth proposition is that levels 
+of affection will lead to greater likelihood of 
+association between parents and adult children. 
+We further expect that feelings of affection will be 
+mutually reinforcing within parent-child dyads. 
+That is, the more affection a child feels and communicates to a parent, the greater the parent's 
+feelings of affection for the child, and vice versa. 
+Implied Causal Ordering 
+The causal ordering among constructs proposed 
+in Figure 1 reflects assumptions about the degree 
+to which each construct reflects cultural, as opposed to specific familial, influences. For example, the theory predicts that norms of familial behavior reflect cultural expectations that are not 
+reducible to the dynamics of any particular family. Levels of affection among family members, 
+though informed or maintained because of culturally prescribed normative orientations, should 
+more strongly reflect idiosyncratic biographical 
+influences specific to a particular relationship in 
+the family. Our assumption, therefore, is that 
+levels of association will be the most idiosyncratic 
+characteristic of family solidarity, owing to the 
+opportunity structure as well as to levels of normative integration and affection, which influence 
+association. This is reflected in Figure 1, where 
+the constructs reflecting cultural tendencies are 
+exogenous to those we expect to reflect more 
+idiosyncratic family tendencies. 
+EMPIRICAL TEST OF THE REVISED MODEL 
+The third step in theory development was to test 
+concordance between expectations derived from 
+the revised theoretical model and empirical data. 
+Because of the complexity of the model, we felt it 
+was useful to state explicitly the expected relationships (propositions) between constructs. Unfortunately, we were not able to test propositions involving the exchange dimension of solidarityeither objective or subjective-because the 
+measurement adequacy of the construct was not 
+up to the measurement quality of other constructs 
+(as reported in Mangen, Bengtson, and Landry, 
+1988). The propositions we were able to test with 
+confidence, given our data, are as follows: 
+P1: a. The more strongly norms of familism are 
+endorsed by the child (reflecting normaThis content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions862 Journal of Marriage and the Family 
+tive solidarity), the greater his or her affection for the parent (reflecting affectual 
+solidarity). 
+b. The more strongly norms of familism are 
+endorsed by the parent (normative solidarity), the greater his or her affection for 
+the child (affectual solidarity). 
+P2: a. The more strongly norms of familism are 
+endorsed by the child, the more frequent 
+his or her association with the parent (reflecting associational solidarity). 
+b. The more strongly norms of familial primacy are endorsed by the parent, the 
+more frequent his or her association with 
+the child (reflecting associational solidarity). 
+P3: The greater the opportunity for intergenerational interaction, the greater the association between parent and child. 
+P4: a. The greater the child's affection for the 
+parent, the greater the parent's affection 
+for the child. 
+b. The greater the parent's affection for the 
+child, the greater the child's affection for 
+the parent. 
+PS: a. The greater the child's affection for the 
+parent, the more frequent his or her association with the parent. 
+b. The greater the parent's affection for the 
+child, the more frequent his or her 
+association with the child. 
+Sample 
+To test these propositions we analyzed responses 
+of 363 older parents (Gl's-mean age = 67.1) 
+and 246 middle-aged children (G2's-mean age = 
+43.8) who took part in the baseline wave (1971) of 
+the University of Southern California Longitudinal Study of Three-Generation Families. 
+Characteristics of the population and sample are 
+described in Bengtson (1975) and Glass, 
+Bengtson, and Dunham (1986). All G1 parents 
+were asked to evaluate their relationship with a 
+randomly assigned "study" son or daughter. The 
+G2 son or daughter was asked to respond to 
+similar items regarding his or her parents. 
+Responses of each parent were matched with the 
+corresponding child's responses, resulting in the 
+363 matched-pair dyads reported in the analyses 
+to follow. 
+Because the sample for this analysis consisted 
+of all possible combinations of one of the parents 
+(G 1) and the "study child" (G2) within each family, some oversampling of individual G2's occurred. Almost 31%0/ of the dyads contained 
+children who appeared in another dyad-for example, a son matched with his mother in one 
+dyad, and with his father in another. This 
+nonindependence between some of the observations created the possibility that observed 
+distributions would be biased. Other analyses of 
+these data (Acock and Bengtson, 1980; Bengtson, 
+1975; Glass et al., 1986) had utilized a similar sampling-with-replication strategy and found results 
+to be substantively equivalent to those obtained 
+when sampling was without replication. While 
+results reported here reflect the full dyadic sample 
+described above, all analyses were replicated on a 
+sample of 246 independent dyads. There were no 
+substantive differences in model estimates between the two samples (details available from the 
+authors). 
+Variables 
+Multiple indicators were obtained for the parent's 
+and the adult child's endorsement of familism 
+norms, feelings of affective closeness for one 
+another, and frequency of various types of interaction. These measures reflect theoretical 
+dimensions of normative, affectual, and associational solidarity, respectively. Each set of empirical indicators has been shown to form an additive scale (reported in Mangen et al., 1988). 
+Rather than employ the scales directly in our 
+analyses, without correction for measurement 
+properties, we adopted a latent-variable approach, using LISREL (Jbreskog and Sbrbom, 
+1986). This allows the assessment of structural 
+relations between unmeasured or latent solidarity 
+constructs that are hypothesized to account for 
+patterns of variability in the scale items. The major advantage to such an approach is that random 
+measurement error in the multiple indicators can 
+be accounted for, thus allowing estimation of 
+structural relations among the theoretical constructs with such measurement error variance 
+removed. Measures of parent-child residential 
+proximity and parental health were obtained for 
+use as separate indicators of the opportunity 
+structure for interaction. Close residential proximity and good parental health were expected to 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsIntergenerational Solidarity Theory 863 
+FIGURE 2. LISREL SPECIFICATION FOR NONRECURSIVE MODEL OF RELATIONSHIP BETWEEN 
+NORMATIVE INTEGRATION, PARENT'S AFFECT FOR CHILD, AND CHILD'S AFFECT FOR PARENT 
+2 Child's Child's 
+A "Fam-iism 
+Af fection 
+2? 3 Norm for Parent -2 
+PA F 4 
+44 &i Parent's , 
+• 
+Parent's I 
+Familism Affection A13 
+A6 Norm for Child 
+indicate greater opportunity for intergenerational 
+association. The various items used to operationalize each of the model constructs, as well as 
+means, standard deviations, lambdas (from 
+LISREL VI), and mnemonics used in subsequent 
+tables, are reported in the Appendix. 
+Analysis Design 
+Structural equation modeling was employed to 
+test the nine propositions derived from the revised 
+model. Maximum likelihood estimates of hypothesized structural parameters linking the model 
+constructs were obtained by using LISREL VI. 
+Three distinct sets of analyses were performed: 
+1. Testing the specification implied by Propositions 4-a and 4-b, that parent's and child's levels 
+of affection would be mutually reinforcing. These 
+propositions implied that a nonrecursive structural system should link these constructs, as suggested in Figure 2. The extent to which the data 
+conformed to this expectation was tested first, 
+TABLE 2. MAXIMUM LIKELIHOOD ESTIMATES FOR STRUCTURAL EQUATIONS IN 
+RECIPROCAL REINFORCEMENT MODEL OF PARENT-CHILD AFFECT 
+Dependent Variable 
+Child's Affection for Parent Parent's Affection for Child 
+Unscaled Standardized Unscaled Standardized 
+Independent Variable Solution Solution Solution Solution 
+Child's norms of familism 0.301*** (.09) 0.401 - 
+Parent's norms of familism - - 0.215** (.07) 0.287 
+Child's affection for parent - - 0.463* (.20) 0.465 
+Parent's affection for child 0.102 (0.27) 0.101 -- 
+R2 .216 .168 
+X2 121.31 
+df 69 
+GFI .955 
+Note: Standard errors are in parentheses. 
+*p < .05. **p < .01. ***p < .001. 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions864 Journal of Marriage and the Family 
+since proper identification of a larger structural 
+equation model containing all constructs would 
+be affected by whether the relationship between 
+parent and child affect was nonrecursive or recursive. 
+2. Assessing the relative goodness-of-fit of a 
+combined measurement and structural relations 
+model reflecting these propositions, as compared 
+to a number of other plausible models. In addition, we assessed the degree to which the fit of the 
+theoretical model to the data could be improved 
+by relaxing various constraints on measurement 
+error covariances. 
+3. Assessing the structural relations between 
+constructs in a best-fitting model in order to 
+evaluate each of the remaining propositions (1-a, 
+1-b, 2-a, 2-b, 3, 5-a, 5-b). 
+Results 
+Maximum likelihood estimates of the structural 
+parameters in Figure 2 are given in Table 2. We 
+first analyzed the degree to which the model in 
+Figure 2 adequately fit the data. We found that a 
+substantially improved fit could be achieved by 
+allowing the measurement errors associated with 
+two indicators of parent's affect for child to 
+covary (CAF1 and CAF2). It is plausible that factors contributing to error in responding to the 
+"trust" (CAFi) and "respect" (CAF2) items 
+could be correlated. Therefore, they were allowed 
+to covary in the model estimation reflected in 
+Table 2. The low ratio of chi-square to degrees of 
+freedom and the higbi goodness-of-fit index 
+associated with this model (Joreskog and Sorbom, 
+1986) indicate an acceptable fit to the data. 
+Examination of Table 2 indicates that the 
+parameter corresponding to the direct influence 
+of child's affect for parent on parent's affect for 
+child is significant and positively signed; however, 
+the corresponding coefficient for the reverse effect does not reach significance. Proposition 4-a 
+FIGURE 3. LISREL SPECIFICATION FOR THEORETICAL MODEL OF PARENT-CHILD SOLIDARITY 
+1 E2 E3 4 
+N 
+- 
+RM 
+-C 
+hild's C hild's 4'2,2 
+CNORM2 Familism 4 Affection 
+26 
+, 
+7 Norm for Parent 
+3 15 
+316PCAS2 
+Residential 3 ,2 
+Pa 
+1 
+Proximity 1 Parent- P AS . 
+rood2 t1 P Child 17 1 
+Good Parental Association 18pCAS 
+Health 
+3-y34 3,21 14 PCAS5 13 
+PNORM1 120 
+45 1 
+Parent's 2 Pare n t's 
+PNORM2 Familism a Affection 21 14 
+5 
+PNORM31Norm for Child 
+115 
+CAF CAF2 CAF3 CAF4 
+t t t t 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsIntergenerational Solidarity Theory 865 
+was therefore supported by the results of the 
+preliminary model estimation, while Proposition 
+4-b was not. This empirical finding suggests that a 
+direct path from parent's affect for child to 
+child's affect for parent should be omitted from 
+any larger model linking all of the theoretical constructs. The results also suggest support for Propositions 1-a and 1-b. The coefficients corresponding to the paths from child's familism norm to 
+child's affect, and from parent's familism norm 
+to parent's affect, are significant and positively 
+signed. 
+Figure 3 outlines the fully specified theoretical 
+model reflecting eight of the original propositions, as informed by the preliminary analysis of 
+the nonrecursive system depicted in Figure 2. The 
+plausibility of the theoretical model as appropriate to the data was assessed by comparing its fit 
+with models proposing alternate plausible 
+specifications. 
+Table 3 contains a number of indices allowing 
+comparisons of the fit of the theoretical model 
+(M3) with alternate model specifications. 
+First, a null model (M0), which specified no latent variables (common factors) nor any 
+covariances among measures, was estimated as a 
+baseline for the further comparisons. The extremely high chi-square and low goodness-of-fit 
+index indicated this specification fit the data quite 
+poorly (we have not reported the Bentler and 
+Bonett, 1980, normed index, since their index is 
+based on deviations in fit from this baseline). The 
+next model (M,) conformed to the measurement 
+model specification in Figure 3 but specified no 
+structural relations among the constructs. M, provided a significant improvement in fit over M0 
+(Ax2 = 2,878.14, df = 27, p < .001). However, 
+while M1 represents an improvement in fit over 
+the baseline model, the rather low GFI and 
+normed index and relatively high root mean 
+square residual indicated that the fit of M, could 
+be improved substantially. 
+The model in Figure 3 differs with M, in that it 
+does specify structural relations among the constructs. The model in Figure 3, however, is 
+overidentified, since a number of possible paths 
+between exogenous and endogenous variables are 
+posited to be zero. One plausible alternative 
+model specification is that direct paths should exist from each of the exogenous variables to each 
+endogenous variable, in addition to the relations 
+posited among endogenous variables in Figure 3. 
+A fully recursive, just-identified model for the 
+structural relations between variables was 
+estimated (M2) in order to test the improvement in 
+fit over M, as well as to provide a comparison 
+model from which to assess the acceptibility of the 
+overidentifying restrictions implied in Figure 3. 
+M2 provided a significant improvement in fit over 
+M, (AX2 = 350.99, df = 15, p < .001). 
+A model conforming to the theoretical specification in Figure 3 (M3) was estimated next. The 
+decrement in fit attributable to the overidentifying 
+restrictions was assessed by evaluating the gain in 
+chi-square over M2. The difference in chi-square 
+was not statistically significant (AX2 = 4.02, df = 
+6, p > .05), indicating that M3 fit the data as well 
+as M2, in spite of the specified overidentifying 
+restrictions. 
+While M3 provided a much better fit to the 
+data than M0 and M,, the resulting moderate ratio 
+of chi-square to degrees of freedom (and marginal 
+GFI and normed index values) suggested that the 
+fit of M3 could be improved further. An evaluation of the normalized residuals and modification 
+indices provided by LISREL indicated that the fit 
+of M3 could be significantly improved by allowing 
+five measurement errors in the measurement 
+models of the endogenous variables to covary. 
+Each pair of items hypothesized to have correlated measurement errors was assessed in order to 
+determine whether or not such an assertion of coTABLE 3. GOODNESS-OF-FIT STATISTICS FOR PARENT-CHILD SOLIDARITY MODEL WITH 
+VARIOUS PARAMETER CONSTRAINTS (N = 363 DYADS) 
+Bentler and Bonett 
+Model df X2 GFIa RMSRb Normed Index 
+Mo: null 253 3,888.40 .398 .440 
+M,: no structural relations 226 1,010.26 .815 .152 .740 
+M2: fully recursive structural model 211 659.27 .858 .057 .830 
+M3: theoretical model 217 663.29 .857 .059 .830 
+M4: M3 + 5 correlated measurement errors 212 484.68 .900 .055 .875 
+aGoodness-of-fit index (Joreskog and Sorbom, 1986). 
+bRoot mean square residual. 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions866 Journal of Marriage and the Family 
+TABLE 4. MAXIMUM LIKELIHOOD ESTIMATES OF STRUCTURAL RELATIONS BETWEEN CONSTRUCTS IN 
+G1-G2 SOLIDARITY MODEL (M4) 
+Endogenous Variables 
+Child's Affection Parent's Affection Parent-Child 
+for Parent for Child Association 
+Exogenous Variable Unscaled Standardized Unscaled Standardized Unscaled Standardized 
+Child's norms of familism 0.334*** 0.444 -0.136** -0.224 
+(0.06) (0.04) 
+Parent's norms of familism - - 0.250*** 0.340 0.077 + 0.127 
+(0.06) (0.04) 
+Child's affection for parent - - 0.271*** 0.277 0.109* 0.136 
+(0.06) (0.04) 
+Parent's affection for child - - - - 0.244** 0.297 
+(0.05) 
+Good parental health - - 0.046+ 0.076 
+(0.02) 
+Parent-child proximity - - - 0.400*** 0.662 
+(0.04) 
+R2 .197 .221 .641 
+Note: Standard errors are in parentheses. 
++p < .10. *p < .05. **p < .01. ***p < .001. 
+variance seemed plausible. In each case, the assertion did seem appropriate. We thus estimated M,, 
+a special case of M3 that allowed the measurement 
+errors among the following pairs of items to freely 
+covary (PAF1 and PAF2; PCAS1 and PCAS6; 
+PCAS3 and PCAS4; PCAS5 and HELP; PCAS6 
+and HELP). M, provided a significantly better fit 
+than M3 (Ax2 + 178.61, df = 5, p < .001) and 
+produced a GFI and normed index that suggested 
+the model fit the data adequately. 
+Tests of the propositions were then carried out 
+by employing parameter estimates generated by 
+Ms. Table 4 provides maximum likelihood estimates of the structural relations between the revised model constructs. Table 4 indicates that the 
+variables in the formal system accounted for a 
+substantial portion of the variance in parent and 
+child affection and association. Approximately 
+20% of the variance in child's affect, 22% of the 
+variance in parent's affect, and 64% of the variance in parent-child association were explained by 
+M4. 
+Examination of the individual estimates in 
+Table 4 reveals that individual levels of normative 
+familism significantly predicted levels of affection 
+for parent or child. The path from child's norms 
+of familism to child's affect for parent, as well as 
+the path from parent's norms of familism to parent's affect for child, are significant and positively 
+signed. Propositions 1-a and 1-b were thus supported by these data. 
+Propositions 2-a and 2-b fared less well in the 
+empirical test. Though the parameter estimate for 
+the effect of child's familism norm on parentchild association is significant, the coefficient is 
+negatively signed, revealing no support for Proposition 2-a. The coefficient for parent's familism 
+norm in the parent-child association equation is 
+positively signed, but its associated probability 
+reaches only marginal levels of statistical significance (i.e., .05 < p < .10). 
+The significant parent-child proximity and parent's health coefficients in the association equation indicate support for Proposition 3-a. As predicted, the effect of proximity on association is 
+very strong. The relationship between good parental health and higher levels of the types of association included in our measures is much weaker, 
+but it does reach marginal statistical significance. 
+The initial test of the nonrecursive system described above indicated that Proposition 4-a was 
+supported, while 4-b was not. The estimate of the 
+coefficient for child's affect in the parent's affect 
+equation shown in Table 4 corroborated this support for Proposition 4-a. 
+Propositions 5-a and 5-b were supported by 
+the data. Parent's affect for the child was strongly 
+associated with parent-child association. The 
+standardized coefficient reflecting this relationship indicates that the influence of parental affection on association is nearly half as strong as the 
+influence of proximity. The relationship between 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsIntergenerational Solidarity Theory 867 
+child's affect for parent and parent-child association was also significant, although its impact was 
+less than half of that of parental affection. 
+DISCUSSION AND CONCLUSIONs 
+The empirical analyses presented here provide 
+support for seven of the nine propositions drawn 
+from the revised model of parent-child solidarity. 
+Figure 4 summarizes the connections between 
+constructs supported by the data. Norms of familism appear to be strongly predictive of parentchild affective orientations (P1-a and P1-b are 
+supported by the data). However, the data also 
+suggest that whatever effect familism norms may 
+have on association is exerted through increased 
+levels of affect they may engender. High levels of 
+parent and child affect for one another were 
+found to be associated with high levels of parentchild association (P5-a and P5-b are supported). 
+We found only a weak positive direct relationship 
+between parent's familism norm and association 
+(P2-b is supported). In contrast, a fairly strong 
+negative direct effect of child's familism on association was discovered (P2-b is not supported). 
+The latter finding may reflect cognitive dissonance, wherein children who cannot associate 
+often with parents, because of competing demands or other structural barriers, may more 
+strongly internalize the expectation that they 
+should be closer to their parents. Greater opportunity for interaction, as indicated by residential 
+proximity and good parental health, was found to 
+predict higher levels of association (P3 was supported). And finally, child's affection for parent 
+was found to have a much greater influence on 
+parent's affection for the child than vice versa 
+(P4-a is supported, but P4-b is not supported). 
+To summarize, the empirical tests of the revised model provide support for the theoretical 
+view that normative solidarity--expectations that 
+adult children and aging parents should perform 
+familial roles and obligations-makes important 
+contributions to affectual and associational solidarity, as suggested by Thnnies (1887/1957). Both 
+parent's and child's level of normative commitment to the intergenerational family were positively related to levels of affection between parent 
+and child. Levels of affection, in turn, were found 
+to predict higher levels of association. In addition, 
+indicators of a more open opportunity structure 
+for interaction (residential proximity and good 
+FIGURE 4. ELEMENTS OF REVISED MODEL SUPPORTED BY EMPIRICAL TEST 
+Child's 
+) Norm of 
+Familial 
+Primacy 
+(?) 
+Child's (+) 
+0.- 
+Affection 
+for 
+Parent 
+Opportunity (Parent- Structure 
+(?) Parent- for Child 
+Interaction Association 
+Parent's 
+Af fect ion (+) 
+for 
+Child 
+Parent's 
+Norm of (+) 
+Familial 
+Primacy 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions868 Journal of Marriage and the Family 
+parental health) were found to be positively related to association (unfortunately, we do not 
+have adequate indicators of exchange given and 
+received; thus the important parts of the model involving exchange relationships could not be 
+tested). 
+Just as one disconfirming study is not usually 
+enough to require abandonment of a particular 
+theory, one confirming study is rarely enough to 
+solicit complete acceptance. Several iterations of 
+empirical testing in varying contexts are necessary 
+before theorists gain confidence in one (of potentially many) conceptualization. Our own test of 
+some elements of the revised theory, while supportive, is limited in both scope (not all elements 
+of the theory were tested) and design (cross-sectional assessment limits causal inferences and assessment of feedback loops). However, one advantage of explicit (or formal) theory development is that it allows a summary of progress in understanding a problem and suggests directions for 
+the next steps in explanation. We conclude with 
+some suggestions for future directions in predicting and explaining parent-child relationships. 
+First, we think the most obvious next step 
+would involve examining empirically the theoretical expectations that we were unable to evaluate in 
+this study. In particular, researchers should examine in greater detail the exchange dynamics in intergenerational relationships, especially as they relate to family norms, perceptions of reciprocity, 
+and affection. Do normative expectations influence levels of intergenerational resource exchange? Do perceptions of exchange reciprocity 
+encourage greater intergenerational affection? 
+What is the role of dependency or other resource 
+levels in cross-generational exchange? One potentially fruitful line of research would be to examine 
+the extent to which patterns of intergenerational 
+exchange become ritualized-as suggested by Collins (1975)-and how these rituals inform or are 
+informed by normative expectations, perceptions 
+of reciprocity, and affection. 
+Second, another necessary next step is to examine seriously the way the constructs are ordered 
+in the revised model. This ordering reflects our assumptions regarding the primacy of forces exogenous to the family. Cross-sectional data are not 
+adequate to assess the plausibility of the structure 
+flowing from these assumptions. Longitudinal designs are optimally suited to assess issues of variable ordering, and we hope future efforts employ 
+such a strategy in data gathering when possible. 
+These efforts should, however, be attentive to the 
+fact that these particular parent-child relationships are long-term, which makes determining appropriate assessment points somewhat complicated. 
+The present model has been developed in the 
+context of the lack of long-term longitudinal assessments of the six proposed intergenerational 
+solidarity elements. Thus, the model reflects a 
+greater reliance on "here-and-now" imageryspecifying relationships between variables over a 
+relatively short time interval or as may be reflected in correlations evident in any one assessment. However, as Rossi and Rossi (1990) have 
+pointed out, levels of such variables as normative 
+commitment and mutual affection reflect the long 
+history of the relationship between older parents 
+and middle-aged children. The Rossis, while proposing structural relations among four of the five 
+solidarity constructs very similar to those presented here, suggest that in order to understand 
+current levels of affection, association, and exchange among adult parents and children, one 
+must have some knowledge as to levels of affection, cohesion, and normative integration in the 
+early family experience. Future researchers will 
+have to determine time spans for their designs appropriate to the particular aspects of parent-child 
+solidarity they wish to examine. 
+A third need flows from our recognition that 
+more work is required to achieve an adequate theory of family solidarity. The model presented and 
+tested here is only one plausible way to order the 
+elements of family solidarity. Future research 
+needs to examine further the extent to which family norms may explain variability in affection, 
+association, and exchange. In addition, models of 
+how consensus and exchange interrelate with all 
+of the other solidarity elements need to be refined 
+and tested empirically. A complete theory of family solidarity should also specify both exogenous 
+predictors of each element as well as consequences 
+of family solidarity for individual well-being. 
+In closing, we note that a complete theory of 
+family solidarity will develop only through closely 
+connected conceptual and empirical work. One 
+purpose of this article has been to show the benefits of formal model testing for theory development. We contend that the dialectic between empirical test and formally stated propositions will 
+facilitate the continued refinement of a theory of 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and ConditionsIntergenerational Solidarity Theory 869 
+family solidarity. Each iteration between ideas 
+and observations provides new and often serendipitous information (Turner, 1986) from which a 
+better understanding of family solidarity will 
+emerge. 
+NOTE 
+This research was supported by the National Institute on Aging (Grant No. R37-AG07977). The 
+authors acknowledge the extensive contributions of 
+Margaret Gatz, co-principal investigator of the research project, and thank Duane Alwin, Carlfred 
+Broderick, Wesley Burr, Richard Campbell, Glen 
+Elder, Viktor Gecas, Alice Rossi, Marvin Sussman, 
+and Jonathan Turner for their comments on earlier 
+drafts of the article. They also thank Linda Hall 
+and Christopher Hilgeman for their expert technical 
+assistance. The authors' names are listed in alphabetical order. 
+REFERENCES 
+Acock, Alan C., and Vern L. Bengtson. 1980 "Socialization and attribution processes: Actual vs. perceived similarities among parents and youth." Journal of Marriage and the Family 40: 19-30. 
+Aldous, Joan. 1987. "New views on the family life of 
+the elderly and the near-elderly." Journal of Marriage and the Family 49: 227-234. 
+Atkinson, Maxine P., Vira R. Kivett, and Richard T. 
+Campbell. 1986. "Intergenerational solidarity: An 
+examination of a theoretical model." Journal of 
+Gerontology 41: 408-416. 
+Bengtson, Vern L. 1975. "Generation and family effects in value socialization." American Sociological 
+Review 40: 358-371. 
+Bengtson, Vern L., Edward B. Olander, and Anees A. 
+Haddad. 1976. "The 'generation gap' and aging 
+family members: Toward a conceptual model." Pp. 
+237-263 in Jaber F. Gubrium (ed.), Time, Roles, 
+and Self in Old Age. New York: Human Sciences 
+Press. 
+Bengtson, Vern L., Carolyn J. Rosenthal, and Linda M. 
+Burton. 1990. "Families and aging: Diversity and 
+heterogeneity." Pp. 263-287 in Robert H. Binstock 
+and Linda George (eds.), Handbook of Aging and 
+the Social Sciences (3rd ed.). San Diego: Academic 
+Press. 
+Bengtson, Vern L., and Sandi S. Schrader. 1982. "Parent-child relations." Pp. 115-185 in D. Mangen and 
+W. Peterson (eds.), Handbook of Research Instruments in Social Gerontology (Vol. 2). Minneapolis: 
+University of Minnesota Press. 
+Bentler, Peter B., and D. G. Bonett. 1980. "Significance tests and goodness-of-fit in the analysis of covariance structures." Psychological Bulletin 88: 
+588-606. 
+Brubaker, Timothy H. 1990. "Families in later life: 
+A burgeoning research area." Journal of Marriage 
+and the Family 52: 959-981. 
+Collins, Randall. 1975. Conflict Sociology: Toward 
+an Explanatory Science. New York: Academic 
+Press. 
+Durkheim, Emile. 1933. The Division of Labor in a 
+Society (G. Simpson, trans.). New York: Free Press. 
+(Original work published 1893) 
+Glaser, Barney G., and Anselm L. Strauss. 1967. The 
+Discovery of Grounded Theory. Chicago: Aldine. 
+Glass, Jennifer, Vern L. Bengtson, and Charlotte C. 
+Dunham. 1986. "Attitude similarity in three-generation families: Socialization, status inheritance, or reciprocal influence?" American Sociological Review 
+51: 685-698. 
+Heider, Fritz. 1958. The Psychology of Interpersonal 
+Relations. New York: John Wiley. 
+Hill, Reuben, Nelson Foote, Joan Aldous, Robert Carlson, and Robert MacDonald. 1970. Family Development in Three Generations. Cambridge, MA: 
+Schenkman. 
+Homans, George C. 1950. The Human Group. New 
+York: Harcourt, Brace and World. 
+Jansen, Luther T. 1952. "Measuring family solidarity." 
+American Sociological Review 17: 727-733. 
+Jbreskog, Karl G., and Dag Sbrbom. 1986. LISREL VI 
+User's Guide. Chicago: International Educational 
+Services. 
+Knipscheer, Cees P. M. 1988. "Temporal embeddedness and aging within the multigenerational family: 
+The case of grandparenting." Pp. 426-446 in James 
+E. Birren and Vern L. Bengtson (eds.), Emergent 
+Theories of Aging. New York: Springer. 
+Litwak, Eugene. 1985. Helping the Elderly. New York: 
+Guilford Press. 
+Mancini, Jay A., and Rosemary Bleiszner. 1989. "Aging parents and adult children: Research themes in 
+intergenerational relationships." Journal of Marriage and the Family 51: 275-290. 
+Mangen, David J., Vern L. Bengtson, and Pierre Landry, Jr. (eds.). 1988. The Measurement of Intergenerational Relations. Beverly Hills, CA: Sage Publications. 
+Markides, Kyriakos S., and Neal Krause. 1985. "Intergenerational solidarity and psychological well-being 
+among older Mexican Americans: A three-generation study." Journal of Gerontology 40: 390-392. 
+Marshall, Victor W., Carolyn J. Rosenthal, and Joanne Daciuk. 1987. "Older parents' expectations for 
+filial support." Social Justice Research 1: 405-424. 
+McChesney, Kay Y., and Vern L. Bengtson. 1988. 
+"Solidarity, integration, and cohesion in families: 
+Concepts and theories." Pp. 15-30 in D. J. Mangen, 
+V. L. Bengtson, and P. H. Landry (eds.), Measurement of Intergenerational Relations. Newbury Park, 
+CA: Sage Publications. 
+Morioka, Kiyomi, Yoshiko Sugaya, M. Okuma, 
+A. Nagayama, and H. Funjii. 1985. "Intergenerational relations: Generational differences and 
+changes." Pp. 188-217 in K. Morioka (eds.), Family 
+and Life Course of Middle-Aged Men. Tokyo: The 
+Family and Life Course Study Group. 
+Mutran, Elizabeth, and Daniel C. Reitzes. 1984. "Intergenerational support activities and well-being 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions870 Journal of Marriage and the Family 
+among the elderly: A convergence of exchange and 
+symbolic interaction perspectives." American Sociological Review 49: 117-130. 
+Nye, F. Ivan, and William Rushing. 1969. "Toward 
+family measurement research." Pp. 133-140 in J. 
+Hadden and E. Borgatta (eds.), Marriage and Family. Itasca, IL: Peacock. 
+Olson, David H., Candace S. Russell, and Donald H. 
+Sprenkle. 1983. "Circumplex model of marital and 
+family systems: VI. Theoretical update." Family 
+Process 22: 69-83. 
+Parsons, Talcott. 1973. "Some afterthoughts on Gemeinschaft and Gesellschaft." Pp. 140-150 in W. J. 
+Cahnman (ed.), Ferdinand Tonnies: A New Evaluation. Leiden, The Netherlands: Brill. 
+Riley, Matilda W., and John W. Riley, Jr. 1986. 
+"Longevity and social structure: The added years." 
+Daedalus 115: 51-75. 
+Roberts, Robert E Lee, and Vern L. Bengtson. 1990. 
+"Is intergenerational solidarity a unidimensional 
+construct? A second test of a formal model." Journal of Gerontology 45: S12-S20. 
+Roberts, Robert E Lee, Leslie N. Richards, and Vern L. 
+Bengtson. 1991. "Intergenerational solidarity in 
+families: Untangling the ties that bind." Marriage 
+and Family Review 16: 11-46. 
+Rossi, Alice S., and Peter H. Rossi. 1990. Of Human 
+Bonding: Parent-Child Relations across the Life 
+Course. New York: Aldine DeGruyter. 
+Tonnies, Ferdinand. 1957. Community and Society 
+(Charles P. Loomis, trans. and ed.). East Lansing: 
+Michigan State University Press. (Originally published 1887) 
+Turner, Jonathan H. 1986. The Structure of Sociological Theory. Chicago: Downey Press. 
+Weber, Max. 1968. Economy and Society (Guenther 
+Roth and Claus Wittich, ed.). New York: Bedminster Press. (Originally published 1922) 
+APPENDIX 
+TABLE A. MEANS, STANDARD DEVIATIONS, AND LAMBDAS FOR EMPIRICAL INDICATORS EMPLOYED IN ANALYSES 
+Concept Indicatora Mnemonic Mean SD Lambda 
+Parent-child association 1. Recreation outside the home PCAS1 2.35 1.28 1.00b 
+2. Brief visits for conversations PCAS2 4.01 2.09 1.41 
+3. Large family gatherings PCAS3 2.68 1.12 1.05 
+4. Small family gatherings PCAS4 2.70 1.12 1.18 
+5. Important talks PCAS5 3.50 2.02 1.20 
+6. Religious activities PCAS6 1.81 1.38 0.66 
+7. Help with chores or errands PCAS7 2.08 1.59 1.069 
+Parent's affection for child 1. How much do you trust child? CAF1 5.41 0.72 1.00b 
+2. How much respect for child? CAF2 5.41 0.73 1.09 
+3. How much affection for child? CAF3 5.46 0.73 1.22 
+4. How close do you feel to child? CAF4 4.74 1.18 1.19 
+Child's affection for parent 1. How much do you trust parent? PAF1 5.27 1.01 1.00b 
+2. How much respect for parent? PAF2 5.13 1.05 1.10 
+3. How much affection for parent? PAF3 5.10 1.09 1.07 
+4. How close do you feel to parent? PAF4 4.48 1.32 1.05 
+Parent's norms of familism 1. Share major life decisions with family PNORM1 3.42 0.72 0.41 
+2. Parents/married children should share 
+activities PNORM2 2.97 0.92 0.61 
+3. More weight to family members' 
+opinions PNORM3 3.33 0.77 0.45 
+Child's norms of familism 1. Share major life decisions with family CNORM1 3.32 0.68 0.49 
+2. Parents/married children should share 
+activities CNORM2 2.48 0.88 0.58 
+3. More weight to family members' 
+opinions CNORM3 3.03 0.77 0.49 
+Opportunity structure for 1. Residential proximity PROX 3.10 1.65 1.00 
+interaction 2. Parent's health G1HEALTH 2.20 0.86 1.00 
+aExact item wordings and response options are available in Mangen et al. (1988). 
+bParameters fixed by scaling. 
+This content downloaded from 35.8.11.2 on Tue, 26 Nov 2013 22:54:16 PM
+All use subject to JSTOR Terms and Conditions

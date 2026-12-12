@@ -1,0 +1,29 @@
+{
+  "time": "2026-12-11T20:48:08+08:00",
+  "scope": "第一轮个案理解",
+  "cases": 4,
+  "numbered_records": 537,
+  "verified_quotes": 40,
+  "quote_checks": "原始可读文本及分析底稿均匹配",
+  "reference_checks": 34,
+  "memo_versions": [
+    "v0.1",
+    "v1.0"
+  ],
+  "recorded_revisions": 7,
+  "documents": [
+    {
+      "file": "第一轮_四份个案备忘录_v1.0.docx",
+      "pages": 8,
+      "fonts": "pass",
+      "page_bounds": "pass"
+    },
+    {
+      "file": "第一轮_任务与保存说明_v1.0.docx",
+      "pages": 1,
+      "fonts": "pass",
+      "page_bounds": "pass"
+    }
+  ],
+  "human_review": "待研究者审阅"
+}

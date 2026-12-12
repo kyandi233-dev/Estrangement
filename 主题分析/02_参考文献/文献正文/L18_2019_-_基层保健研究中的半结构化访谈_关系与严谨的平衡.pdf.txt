@@ -1,0 +1,663 @@
+·2786· http://www.chinagp.net E-mail:zgqkyx@chinagp.net.cn
+·发现和开展家庭医学和社区卫生系列研究·
+基层保健研究中的半结构化访谈：关系与严谨的平衡
+Melissa DeJonckheere1*，Lisa M Vaughn（著）2，3，赵新月（译）4，韩建军 4，许岩丽 4，杨辉（审校）5
+【摘要】　半结构化深度访谈常用于定性研究，是健康服务研究中最常见的定性数据来源。这种方法通常包括研
+究者和参与者之间的对话，在可灵活调整的访谈协议框架下，辅以后续问题、调查和评价。该方法允许研究者收集开
+放式数据，探索参与者对某一特定主题的想法、感受和信念，深入研究个人问题，有时是敏感问题。本文旨在确定和
+描述在家庭医学和基层保健研究环境中设计和进行半结构化访谈的基本技能。本文回顾了有关半结构化访谈的文献，
+以确定在家庭医学和基层保健研究环境中使用这种方法的关键技能和内容。总的来说，半结构化访谈既需要关注关系，
+也需要促进技能的实践。技能包括：（1）确定研究的目的和范围；（2）确定参与者；（3）考虑道德伦理问题；（4）
+规划后勤方面；（5）制定访谈指南；（6）建立信任和融洽关系；（7）进行访谈；（8）记录和反思；（9）分析数据；
+（10）证明研究的可信程度；（11）在论文或者报告中展示研究结果。半结构化访谈为家庭医生在基层保健研究环境
+中进行研究提供了一种有效、可行的研究方法。采用半结构化访谈进行数据收集的研究者应关注关系，并注意访谈技能，
+以确保质量。半结构化访谈可以成为家庭医生、基层保健从业人员和其他卫生服务研究者用来了解个人想法、信念和
+经验的一个强有力工具。尽管如此，对于不熟悉定性方法的研究者来说，半结构化访谈可能让人感到害怕，颇具挑战。
+为了阐明这一方法，本文为研究者（包括新手和资源较少的研究者）提供了实践指导，使其能够运用半结构化访谈来
+进行数据收集。为了在家庭医学和基层保健研究环境中更好地实施半结构化访谈，本文给出了必要步骤的建议。
+【关键词】　初级卫生保健；研究方法 ；半结构化访谈；家庭医学；全科医学；卫生服务研究
+【中图分类号】　R 161　【文献标识码】　A　DOI：10.12114/j.issn.1007-9572.2019.00.398
+DEJONCKHEERE M，VAUGHN L M．基层保健研究中的半结构化访谈：关系与严谨的平衡［J］．赵新月，译 . 中
+国全科医学，2019，22（23）：2786-2792．［www.chinagp.net］ 
+DEJONCKHEERE M，VAUGHN L M．Semistructured interviewing in primary care research： a balance of relationship 
+and rigour［J］．ZHAO X Y，translator．Chinese General Practice，2019，22（23）：2786-2792．
+Semistructured Interviewing in Primary Care Research：a Balance of Relationship and Rigour Melissa DeJonckheere1*，
+Lisa M Vaughn（writing）2，3，ZHAO Xinyue（translator）4
+，HAN Jianjun4，XU Yanli4，YANG Hui（reviser）5
+1.Department of Family Medicine，University of Michigan，Ann Arbor，Michigan 48109，USA
+2.Department of Pediatrics，University of Cincinnati College of Medicine，Cincinnati，Ohio 45221，USA
+3.Division of Emergency Medicine，Cincinnati Children's Hospital Medical Center，Cincinnati，Ohio 45229，USA
+4.Publishing House of Journal of Chinese General Practice，Beijing 100053，China
+5.Monash University，Melbourne 3168，Australia
+*
+Corresponding author： Melissa DeJonckheere，Professor；E-mail：mdejonck@med.umich.edu
+【Abstract】　Semistructured in-depth interviews are commonly used in qualitative research and are the most 
+frequent qualitative data source in health services research.This method typically consists of a dialogue between researcher and 
+participant，guided by a flexible interview protocol and supplemented by follow-up questions，probes and comments.The method 
+allows the researcher to collect open-ended data，to explore participant thoughts，feelings and beliefs about a particular topic and 
+to delve deeply into personal and sometimes sensitive issues.The purpose of this article was to identify and describe the essential 
+skills to designing and conducting semistructured interviews in family medicine and primary care research settings.We reviewed the 
+literature on semistructured interviewing to identify key skills and components for using this method in family medicine and primary 
+care research settings.Overall，semistructured interviewing requires both a relational focus and practice in the skills of facilitation.
+1.48109 美国密歇根州安娜堡市，密歇根大学家庭医学部　2.45221 美国俄亥俄州辛辛那提市，辛辛那提医学院儿科　3.45229
+美国俄亥俄州辛辛那提市，辛辛那提儿童医院医疗中心急诊科　4.100053 北京市，中国全科医学杂志社　5.3168 Monash University，
+Melbourne，Australia * 通信作者：Melissa DeJonckheere，教授；E-mail：mdejonck@med.umich.edu
+注：本文首次刊登于 Family Medicine and Community Health 2019 年第 2 期http://www.chinagp.net E-mail:zgqkyx@chinagp.net.cn ·2787·
+即使在资源很少的情况下，家庭医学研究者也可以
+在临床或学术环境中使用半结构化访谈。与大规模的流
+行病学研究（甚至调查）相比，家庭医学研究者可以就
+仅有的 8~12 名参与者进行非常有意义的访谈研究。例
+如，CHANG 等［1］对 10 名基层保健从业人员进行了半
+结构化访谈，以了解其对孕妇体质量增加的看法。访谈
+者询问了访谈对象在孕妇体质量增加管理中对增重的总
+体看法、妊娠期间体质量增加而采用的临床方法以及面
+临的挑战。表 1 总结了由家庭医生主导的或在基层保健
+环境下的其他研究示例［1-6］。
+从经验丰富的定性研究者角度看，进行有效的半结
+构化访谈需要关注以下方面：（1）关注关系，包括积
+极参与和好奇心；（2）实践访谈技巧。首先，对关系
+的关注强调访谈者和访谈对象之间独特的关系。为了获
+得高质量的数据，访谈不应该采用事务性的问答方法，
+而是应该展开访谈者和访谈对象的不断互动。其次，可
+以学习访谈技巧。一些人在进行访谈时自然地就会感觉
+舒服和熟练，但访谈的各个方面均是可以学习的，通过
+实践和反馈，将会有所改进。本文强调了在基层保健研
+究和医疗保健环境中进行半结构化访谈时平衡关系和严
+谨性的策略。
+1　背景
+定性研究访谈是“试图从访谈对象的角度来理解世
+界，揭示人们经历的意义，在科学解释之前发现他们的
+生活世界”［7］。
+定性研究访谈是访谈者向访谈对象提问，以收集某
+Skills include：（1）determining the purpose and scope of the study；（2）identifying participants；（3）considering ethical 
+issues；（4）planning logistical aspects；（5）developing the interview guide；（6）establishing trust and rapport；（7）
+conducting the interview；（8）memoing and reflection；（9） analysing the data；（10）demonstrating the trustworthiness 
+of the research；and （11）presenting findings in a paper or report.Semistructured interviews provide an effective and feasible 
+research method for family physicians to conduct in primary care research settings.Researchers using semistructured interviews 
+for data collection should take on a relational focus and consider the skills of interviewing to ensure quality.Semistructured 
+interviewing can be a powerful tool for family physicians，primary care providers and other health services researchers to use to 
+understand the thoughts，beliefs and experiences of individuals.Despite the utility，semistructured interviews can be intimidating 
+and challenging for researchers not familiar with qualitative approaches.In order to elucidate this method，we provide practical 
+guidance for researchers，including novice researchers and those with few resources，to use semistructured interviewing as a 
+data collection strategy.We provide recommendations for the essential steps to follow in order to best implement semistructured 
+interviews in family medicine and primary care research settings.
+【Key words】　Primary health care；Research methods；Semistructured interviewing；Family medicine；General 
+practice；Health services research
+表 1　在基层保健研究中使用半结构化访谈的研究文章示例
+Table 1　Examples of research articles using semistructured interviews in primary care research
+文章出处 研究目的 背景 / 环境 访谈的使用
+CHANG T，LLANES M，GOLD K J，et al．Perspectives about and approaches to weight 
+gain in pregnancy：a qualitative study of physicians and nurse midwives［J］．BMC 
+Pregnancy Childbirth，2013，13：47［1］．
+探讨产前护理人员对孕妇体质量增加
+的看法
+美国的大学、医院 与产前护理人员（家庭医生、
+产科医生、护士助产士）进行
+10 次半结构化访谈；主题分析
+CROXSON C H，ASHDOWN H F，HOBBS F R.GPs’ perceptions of workload in 
+England：a qualitative interview study［J］．Br J Gen Pract，2017，67（655）：e138-
+147［2］．
+了解对从业人员工作量的看法 英国国家医疗服务
+体系
+对全科医生进行 34 次半结构
+化访谈；主题分析
+DEJONCKHEERE M，ROBINSON C H，EVANS L，et al．Designing for clinical 
+change：creating an intervention to implement new statin guidelines in a primary care 
+clinic［J］．JMIR Human Factors，2018，5（2）：e19［3］．
+了解从业人员对采用新他汀类药物指
+南的看法。制定适合本地的质量改进
+干预措施，以改善他汀类药物处方
+美国退伍军人事务医
+疗中心
+与从业人员（基层保健医生和
+临床药剂师）进行 15 次半结
+构化访谈；演绎主题分析
+GRIFFITHS F，LOWE P，BOARDMAN F，et al．Becoming pregnant：exploring the 
+perspectives of women living with diabetes［J］．Br J Gen Pract，2008，58（548）：
+184-190［4］．
+探讨 1 型糖尿病女性患者妊娠的经历 英国 4 家糖尿病产前
+专科诊所
+对 1 型糖尿病妊娠期妇女进行
+15 次半结构化访谈；主题分析
+SAIGAL P，TAKEMURA Y，NISHIUE T，et al．Factors considered by medical 
+students when formulating their specialty preferences in Japan：findings from a qualitative 
+study［J］．BMC Med Educ，2007，7：31［5］．
+了解日本医学生选择专业时所考虑的
+因素
+日本医学院 对医科学生进行 25 次半结构
+式访谈，对学院教师进行非正
+式访谈，现场笔记；主题分析
+SCHOENBORN N L，LEE K，POLLACK C E，et al．Older adults’ preferences for 
+when and how to discuss life expectancy in primary care［J］．J Am Board Fam Med，
+2017，30（6）：813-815［6］．
+阐明如何以及何时与老年人讨论预期
+寿命的观点
+城市学术医疗中心附
+属的 4 个临床项目
+与社区老年人进行 40 次半结
+构化访谈；定性内容分析·2788· http://www.chinagp.net E-mail:zgqkyx@chinagp.net.cn
+个特定主题或经历的主观信息。尽管文献中有关定性研
+究访谈的定义和目的略有不同，但普遍强调访谈对象的
+经验及其对世界的感知方式（见表 2）。
+定性研究和卫生照护环境中最常见的访谈类型是半
+结构化访谈［8］。表 3 突出了这种数据收集方法的主要
+特点，该方法包含一系列主题或问题以及后续问题、调
+查和评价。通常，访谈者会修改问题的顺序和措辞，使
+其最适合访谈对象和访谈环境。半结构化访谈可以通过
+多种方式进行（即面对面、电话、文本 / 电子邮件、个
+人、小组、简短访谈、深入访谈），每种方式各有其优
+缺点。本文将集中讨论定性研究中最常见的半结构化访
+谈方式——个人、面对面和深入访谈。
+2　半结构化访谈的目的
+采用半结构化访谈进行数据收集的总体目的是从与
+主题相关、具有个人经验、态度、看法和信念的关键信
+息提供者处收集信息。研究者可以使用半结构化访谈来
+收集与研究主题相关的探索性新数据，对其他数据源进
+行三角测量，或者通过成员检查（访谈对象对研究结果
+的反馈）来验证研究结果［9］。如果使用混合方法，半
+结构化访谈也可以在定性阶段使用，以探索新的概念、
+产生假设或解释检验假设的定量阶段的结果。当研究者
+希望：（1）收集定性、开放的数据；（2）探索参与者
+对某一特定主题的想法、感受和信念；（3）深入研究
+个人问题，有时是敏感问题时，半结构化访谈是一种有
+效的数据收集方法。
+3　设计和实施半结构化访谈
+本文给出了设计和进行半结构化访谈所需步骤的建
+议，重点介绍其在家庭医学和基层保健研究中的应用（见
+表 4）。
+表 4　设计和实施半结构化访谈的步骤
+Table 4　Steps to designing and conducting semistructured interviews
+步骤 任务
+1 确定研究的目的和范围
+2 确定参与者
+3 考虑道德伦理问题
+4 规划后勤方面
+5 制定访谈指南
+6 建立信任和融洽关系
+7 进行访谈
+8 记录与反思
+9 分析数据
+10 证明研究的可信程度
+11 在论文或报告中展示调查结果
+4　半结构化访谈的设计与实施步骤
+4.1　第 1 步：确定研究的目的和范围　研究目的是研
+究项目的主要目标，可能基于一段轶事经历、文献回顾
+或以前的研究发现。目的是依据已确定的空白或需要解
+决的问题而制定。研究问题是研究的驱动力，因为其与
+设计的各方面均有关联。问题应该简洁明了，并且清楚
+地表明使用的是定性方法。定性研究问题通常从“是什
+么”“怎么做”或“为什么”开始，并强调探索参与者
+视角的单一概念［10］。
+4.2　第 2 步：确定参与者　在决定研究目的和研究问
+题之后，下一步是确定能提供最佳信息来回答研究问题
+的人。好的参与者是有时间、愿意接受采访，并有关于
+话题经历和了解话题的人［11-12］。因为信息管理者或信
+息提供者是控制目标样本渠道的可信来源，因此和他们
+一起工作以接触潜在参与者的方法十分有效。抽样策略
+受研究问题和研究目的的影响。与定量研究不同，统计
+代表性不是定性研究的目标。没有统计功效的计算，目
+标不是大样本量。相反，定性方法寻求深入和详细的理
+解，通常采用有目的的抽样方法。可参考 HATCH［12］
+的研究，了解可用于访谈研究的各种目的抽样方法的
+表 2　定性访谈的定义
+Table 2　Definitions of qualitative interviews
+第一作者 定义 目的
+DICICCOBLOOM［10］
+半结构化访谈“围绕一
+组预先确定的开放式问
+题，以及其他从访谈者
+和访谈对象对话中产生
+的问题进行”
+“有助于形成一个概念
+性和理论性的知识体系，
+且以受访者的生活经历
+所具有的意义为基础”
+HATCH［12］ “研究者用来探索信息
+提供者经验和解释的特
+殊谈话或发言类型”
+“发现参与者组织经历
+和理解他们所处世界的
+意义结构”
+KVALE［7］ “试图从主体的角度理
+解世界，揭示人们经历
+的意义，在科学解释之
+前揭示他们的生活世界”
+ “就所描述现象含义的
+解释收集被采访者生活
+世界的描述”
+JOSSELSON［15］ “访谈者和访谈对象两
+个人双方谈论的内容和
+交流方式的共同成果”
+ “进入参与者的世界，
+试着从参与者的角度理
+解其外观和给人的感受”
+表 3　半结构化访谈的核心特征
+Table 3　Key characteristics of semistructured interviews
+灵活的结构
+可迭代
+参与者是团体或个人
+提前约定时间
+从能够提供主题信息的关键参与者身上获得信息
+从参与者角度思考
+深入探索参与者的想法和经历
+通常是定性研究的唯一数据来源http://www.chinagp.net E-mail:zgqkyx@chinagp.net.cn ·2789·
+总结。
+“ 需 要 多 少 参 与 者？” 最 常 见 的 答 案 是“ 看 情
+况”——取决于研究的目的、计划的研究类型以及研究
+试图回答的问题［12-14］。一个定性样本量的通用标准是
+达到主题饱和，意味着不再能从参与者那里收集到新的
+主题信息。MALTERUD 等［14］讨论了信息功效，或者
+与统计功效相当的概念，以确定在一项研究中应该收集
+多少访谈。他们建议样本的大小应取决于目标、样本的
+同质性、理论、访谈质量和分析策略。
+4.3　第 3 步：考虑道德伦理问题　从研究项目开始，
+甚至是在决定访谈对象之前就应该表现出一种伦理态
+度［15］。这种对参与者保持尊重、敏感和得体的伦理态
+度应该贯穿整个研究过程。由于半结构化访谈常要求参
+与者直接向研究者透露敏感的个人信息，因此要十分注
+意研究者和参与者之间的权力失衡。在医疗环境中，访
+谈者或研究者可能是患者医疗团队的一员，或者与医疗
+团队有联系。访谈者应确保访谈对象的参与和回答不会
+影响访谈对象接受的护理或访谈对象与医疗从业人员的
+关系。其他需要考虑的问题包括：降低伤害风险；保护
+访谈对象的信息；充分告知访谈对象研究的目的和形式；
+以及降低被利用的风险［10］。
+4.4　第 4 步：规划后勤方面　仔细计划，特别是在访
+谈的技术方面，这可能决定了访谈是否成功。在准备阶
+段，研究者需要计划和决定联系潜在访谈对象的最佳方
+式、获得知情同意、安排适合参与者和研究者的访谈时
+间和地点，以及测试录音设备。尽管许多经验丰富的研
+究者发现自己会在不太理想的地点进行访谈，但访谈地
+点应避免（或至少尽量减少）干扰，并适合访谈（安静、
+私密，并能获得清晰的录音）［16］。对于一些研究项目，
+参与者的家可能是最佳访谈地点［16］。
+最初的联系可以通过电话或电子邮件进行，然后跟
+进更多的细节交流，这样潜在参与者就可以对其是否愿
+意接受采访做出明智的决定。潜在参与者应该知晓访谈
+的时长、研究目的、被选中的原因以及在场人员等信息。
+此外，应告知参与者，他们可以拒绝回答问题，也
+可以随时退出研究，包括在访谈过程中。
+建议录音，这样访谈者能集中精力进行谈话，与访
+谈对象建立融洽的关系，而不会因大量记笔记分散注意
+力［16］（录音技巧见表 5）。应告知参与者录音是用于
+数据收集，如果他们不愿意的话，可以拒绝录音。
+大多数研究者希望逐字誊写录音中的访谈内容。这
+样在分析过程中就可以引用参与者的确切话语。虽然可
+以根据录音或笔记进行分析，但这不是理想选择。然而，
+誊写非常耗时，而且如果不是亲自完成，可能要花一大
+笔费用。在研究的计划阶段，需要考虑采用定性研究软
+件（ 例 如 NVIVO，ATLAS.ti，Max QDA，Dedoose 等）
+来帮助组织、管理和分析。虽然这些工具有助于管理定
+性数据，但重要的是要考虑研究预算、软件成本以及与
+使用新系统相关的学习进度。
+4.5　第 5 步：制定访谈指南　半结构化访谈需要包
+含一个简短的“指导性”问题列表，有后续和探究
+性问题作补充，这些补充问题取决于访谈对象的回
+答［8，17］。所有问题应开放、中立、清晰，避免引导性。
+此外，问题应该通俗易懂，避免行话。
+大多数访谈会从一个简单的背景问题开始，然后转
+向更困难或更深入的问题［17］。表 6 给出了指导问题类
+型的详细信息，包括“大方向”问题、18 个核心问题
+以及计划内和计划外的后续问题。
+在制定指导性问题之后，对访谈进行预测试很重要。
+良好的指导意识可以帮助控制访谈速度（而不会陷入时
+间不够的境地），采用对话的语气，并对问题做出必要
+的调整。
+与所有定性研究一样，从本质上来说访谈是迭代的，
+即数据收集和分析过程可同时进行，随着研究的推进，
+可能导致指导性问题的改变。无效的问题可被替换为其
+他问题，并可添加额外的调查，以探索在之前访谈中参
+与者提到的新主题［10］。
+4.6　第 6 步：建立信任和融洽关系　访谈是一种特殊
+的关系形式，访谈者和访谈对象谈论的是重要的，通常
+是私人的话题。访谈者必须通过认真、尊重地倾听访谈
+对象所分享的信息，迅速与其建立融洽关系［18］。随着
+访谈的进行，访谈者必须继续表现出尊重，鼓励访谈对
+象分享他们的观点，并承认谈话的敏感性［19］。
+表 5　访谈录音成功的建议
+Table 5　Suggestions for successful audio recording of interviews
+要素 建议
+清晰 录音设备应能清楚地捕捉谈话内容，以便访谈者和访谈
+对象的声音均能很容易地被收录以便誊写。许多研究者
+使用电池型的小型录音机，但有时麦克风不能正常工作
+可靠 录音设备要可靠，便于使用。越来越多的研究者在使用
+智能手机记录访谈
+熟悉程度 无论使用哪种录音设备，研究者均需要熟悉设备，并且
+在开始正式访谈之前，应该在访谈地点对设备进行测
+试——谁也不想在访谈过程中调试设备
+备份 如果你是唯一的访谈者，没有其他人做笔记，建议每次
+访谈时准备两个录音设备，以防一个设备出现故障或电
+池耗尽。确保配有额外的电池
+笔记 一些研究者建议，除了录音之外，还可以在访谈过程中
+做笔记或让同伴做笔记。做笔记可以确保所有的访谈问
+题均得到回答，引导后续问题，这样访谈就可以由访谈
+对象来主导。录音机出现故障时，笔记可以作为备份·2790· http://www.chinagp.net E-mail:zgqkyx@chinagp.net.cn
+要建立融洽的关系，必须真实、坦诚地接受访谈对
+象的观点。你为研究招募的参与者可能对研究有先入为
+主的想法，并持有不信任的态度。因此，很重要的一点
+是描述你为什么要进行这项研究，以及他们的参与意义
+在哪儿。在访谈关系中，访谈对象是专家，也应该被当
+成专家对待——你依赖访谈对象来增强你的理解，促进
+你的研究。可以增进融洽关系的一些行为包括：穿着职
+业但不过于正式；避免使用行话或俚语；使用正常的对
+话语气。因为访谈对象会讨论他们的经历，了解一些可
+能影响他们观点的背景或文化因素作为背景知识可能
+有用。
+4.7　第 7 步：进行访谈　（1）位置和设置：访谈应该
+安排在方便的时间和地点。选择的地点最好是有一个能
+关闭的门，而不是公共场所。最好有一个可以不受打扰、
+进行私人交谈的房间，并且足够安静，可以清晰地录音。
+在访谈空间内，JOSSELSON［15］建议访谈者和访谈对象
+之间保持舒适的距离，中间放一张矮桌子，以便放置录
+音设备和其他材料（同意书、问卷、水等）。
+（2）开始访谈：许多访谈者以聊天开场，并试图
+建立共同点、融洽关系和取得信任。大多数访谈需要先
+简要解释下研究、同意 / 知情程序、与特定访谈对象交
+谈的理由以及对访谈方式和议程进行描述［11］。如果访
+谈者分享一下他们是谁以及他们对该主题感兴趣的原因
+也会很有帮助。录音设备应该已经经过测试，但访谈者
+可能想要再次检查录音设备是否正常工作，并告知参与
+者录音的原因。
+（3）访谈者的立场：在访谈过程中，访谈者应采
+取友好和非评判的态度。你需要保持一种温暖的对话语
+气，而不是僵硬的问答语气。作为一个研究者，识别潜
+在的效力差很重要。在访谈中传达一种在一起的感觉，
+访谈者是一个可以帮助访谈对象缓解任何不适的人。
+（4）主动倾听：在面对面的访谈中，有机会观察
+访谈对象的社交和非言语提示。这些提示可能以声音、
+肢体语言、手势和语调的形式出现，可以补充访谈对象
+的口头回答，并向访谈者提供有关访谈过程的线索［20］。
+倾听是成功访谈的关键［21］。倾听应“专注、有同理心、
+不评判、让对方主动倾诉、促进对话”［15］。沉默、点头、
+微笑和说话也可以鼓励访谈对象进一步阐述。
+（5）继续访谈：随着访谈的进行，访谈者可以重
+复访谈对象使用的词语，采用需要进一步说明、探索
+或阐述的计划内和计划外的后续问题。正如 DICICCOBLOOM 等［10］所解释的：“在整个访谈过程中，研究
+者的目标是鼓励访谈对象用自己的话，自主地、尽可能
+多地分享信息”。一些访谈对象更为直率，他们会提供
+很多经历细节，而不需要再进行询问。其他人需要提示
+和跟进，以获得足够的细节。因此，在半结构化访谈中，
+后续问题与核心问题同样重要。
+提示鼓励人们继续交谈，还可以引出理解主题所需
+的更多细节。语言询问的方法是重复参与者的话，总结
+主要想法，或通过口头赞同来表达兴趣［8，11］。在访谈
+中常使用的询问技巧和示例见表 7。
+表 7　半结构化访谈的询问技巧（由 BERNARD［22］修改）
+Table 7　Probing techniques for semistructured interviews
+询问
+技巧 描述 举例
+等待
+时间
+研究者提问后保持沉默。这使得
+访谈对象能够思考他们的回答，
+并经常鼓励访谈对象说话
+你认为孕妇在妊娠期间应
+该做什么运动？（等一等，
+在参与者回答之前不要提
+出其他问题）
+附和 研究者重复或总结参与者的话，
+可以鼓励他们进行更详细地说明
+对，所以整天工作后很难
+锻炼
+口头
+赞同
+研究者用肯定词鼓励访谈对象继
+续说
+是的。好的
+拓展 访谈者要求访谈对象详细说明某
+个回答
+告诉我更多信息。给我举
+个例子吧。你能描述一下
+吗？
+解释 访谈者要求访谈对象阐述某个具
+体的评论
+你说运动是“破坏性的”，
+这是什么意思？
+引导 访谈者要求访谈对象解释原因 你说你决定只在孩子出生
+后锻炼。告诉我你是怎么
+做出这个决定的
+4.8　第 8 步：记录与反思　访谈结束后，研究者必须
+开始反思访谈的过程和内容。实际访谈中很难做笔记或
+进行反思。即使你认为你会记住某个特定时刻，你也可
+能无法记住每个时刻的细节。因此，研究者应该一直记
+表 6　半结构化访谈中的问题与提示
+Table 6　Questions and prompts in semistructured interviewing
+问题类型 定义 目的 举例
+大方向 参与者更了解
+与整体研究问
+题内容相关的
+一般性问题
+◆开始访谈
+◆帮助参与者谈论他们的
+经历
+到目前为止
+你的妊娠情
+况如何？
+核心问题 与研究者想知
+道的信息直接
+相 关 的 5~10
+个问题
+◆回答研究问题
+◆帮助参与者以探索性的
+方式公开谈论主题
+◆通常询问所有的参与者
+你认为孕妇
+在妊娠期间
+应该做什么
+运动？
+计划内的
+后续问题
+询问更多有关
+核心问题某些
+方面信息的具
+体问题
+◆回答核心访谈问题的某
+些特定方面
+◆获得更多关于回答的详
+细信息
+◆根据参与者的回答提出
+问题
+听起来你经
+常 锻 炼。 你
+做什么运动
+锻炼呢？
+计划外的
+后续问题
+访谈中基于参
+与者回答而出
+现的问题
+◆答复参与者回答的某些
+特定方面
+◆获得更多关于回答的详
+细信息
+◆根据参与者的回答提出
+问题
+你提到你感
+到 孤 独， 妊
+娠期间没有
+精 力 锻 炼。
+你能更详细
+地说说吗？http://www.chinagp.net E-mail:zgqkyx@chinagp.net.cn ·2791·
+备忘录——记录你从数据中所学到的东西［23-24］。记备
+忘录有不同的方法：你可以反思一些具体的想法，或者
+列出一个想法表，不断进行补充。备忘录也有助于提高
+后续访谈的质量。
+4.9　第 9 步：分析数据　在规划阶段也应制定数据分
+析策略，因为数据分析与数据收集同时进行［25］。研究
+者将记录、修改数据收集过程，并在整个数据收集过程
+中编写反思性备忘录。这就开始了数据分析的过程。
+研究中使用的数据分析策略取决于研究问题和定性
+设计。有关主要定性方法的概述，请参阅文献［26］。分
+析和解释大多数访谈的一般程序，包括审查数据（以转
+录、录音或详细笔记的形式），将描述性代码应用在数
+据上，对代码进行压缩和分类，以寻找模式［24，27］。根
+据研究问题和设计，这些模式可以通过一次或多次访谈
+得到。定性计算机软件程序可以用来帮助组织和管理访
+谈数据。
+4.10　第 10 步：证明研究的可信程度　与效度和信度
+相似，定性研究可以依据可信程度进行评估［9，28］。建立
+可信度的标准有：可信性（credibility）（研究结果是否
+准确、公正地代表了数据）、可迁移性（transferability）
+（研究结果是否可应用于其他环境和背景）、可验证性
+（confirmability）（研究结果是否存在研究者偏倚）和
+可靠性（dependability）（研究结果是否一致和持续）。
+4.11　第 11 步：在论文或报告中展示调查结果　在呈
+现访谈分析的结果时，研究者通常会报告数据中被证明
+的广泛经历主题或叙述。这涉及对参与者观点的深入描
+述，并确保包括多个观点［12］。在访谈研究中，参与者
+说的话就是数据。在报告中呈现调查结果需要将参与者
+的话整合成更传统的书面格式。
+5　结论
+尽管半结构化访谈通常是收集开放式数据的有效方
+法，但也存在一些缺点。访谈的一个常见问题是，并非
+所有的访谈对象均能成为优秀的参与者［12，29］。有些人
+很难参与谈话，或者不愿意分享敏感或个人话题。访谈
+参与者的困难会影响到有经验的研究者和新手研究者。
+常见的问题还包括没有很好地引导或提出后续问题，没
+有主动倾听，没有一个完善的开放式问题采访指南，以
+及以漠不关心的方式提出问题。除了实际访谈中的隐患
+之外，半结构化访谈的其他问题可能包括低估了招募参
+与者、访谈、转录和分析数据所需的资源。
+尽管有其局限性，半结构化访谈仍然是从参与者中
+收集开放式数据的有效方式。在笔者既往研究中，采访
+了儿童和青少年（关于他们的压力体验和应对行为）、
+年轻女性（关于妊娠期间的想法和行为）、医生（关于
+他们为患者提供的护理），以及无数其他与健康相关主
+题的关键知情人。因为其目的是了解参与者的经历，所
+以可研究的主题是无止境的。
+由于家庭医生与患者的关系密切、工作环境独特，
+在他们的拥护中，即使在研究资源有限的环境中工作，
+半结构化访谈对家庭医学研究者来说也是一种有吸引力
+的方法。在寻求访谈的关注关系和必要的研究严谨性的
+平衡时，建议：倾听优先于谈话；使用清晰的语言，避
+免行话；通过主动倾听、表达同理心、展示对参与者世
+界观的开放度以及感谢参与者帮助了解他们的经历。
+参考文献
+［1］CHANG T，LLANES M，GOLD K J，et al．Perspectives about 
+and approaches to weight gain in pregnancy：a qualitative study of 
+physicians and nurse midwives［J］．BMC Pregnancy Childbirth，
+2013，13：47．DOI：10.1186/1471-2393-13-47.
+［2］CROXSON C H，ASHDOWN H F，HOBBS F R.GPs' perceptions 
+of workload in England：a qualitative interview study［J］．
+Br J Gen Pract，2017，67（655）：e138-147．DOI：
+10.3399/bjgp17X688849.
+［3］DEJONCKHEERE M，ROBINSON C H，EVANS L，et al．
+Designing for clinical change：creating an intervention to implement 
+new statin guidelines in a primary care clinic［J］．JMIR Hum 
+Factors，2018，5（2）：e19．DOI：10.2196/humanfactors.9030.
+［4］GRIFFITHS F，LOWE P，BOARDMAN F，et al．Becoming 
+pregnant：exploring the perspectives of women living with 
+diabetes［J］．Br J Gen Pract，2008，58（548）：184-190．
+DOI：10.3399/bjgp08X277294.
+［5］SAIGAL P，TAKEMURA Y，NISHIUE T，et al．Factors 
+considered by medical students when formulating their specialty 
+preferences in Japan：findings from a qualitative study［J］．BMC 
+Med Educ，2007，7：31．DOI：10.1186/1472-6920-7-31.
+［6］SCHOENBORN N L，LEE K，POLLACK C E，et al．Older adults' 
+preferences for when and how to discuss life expectancy in primary 
+care［J］．J Am Board Fam Med，2017，30（6）：813-815．
+DOI：10.3122/jabfm.2017.06.170067.
+［7］KVALE S.Interviews［M］.Thousand Oaks：SAGE，1996.
+［8］KALLIO H，PIETILÄ A M，JOHNSON M，et al．Systematic 
+methodological review：developing a framework for a qualitative 
+semi-structured interview guide［J］．J Adv Nurs，2016，72（12）：
+2954-2965．DOI：10.1111/jan.13031.
+［9］LINCOLN Y S，GUBA E G.Naturalistic inquiry［M］. Los 
+Angeles：SAGE，1985：75.
+［10］DICICCO-BLOOM B，CRABTREE B F.The qualitative research 
+interview［J］．Med Educ，2006，40（4）：314-321．DOI：
+10.1111/j.1365-2929.2006.02418.x.
+［11］WHITING L S.Semi-structured interviews：guidance for novice 
+researchers［J］．Nurs Stand，2008，22（23）：35-40．
+DOI：10.7748/ns2008.02.22.23.35.c6420.
+［12］HATCH J A.Doing qualitative research in education settings［M］． 
+Albany：Suny Press，2002.
+［13］GREG G，ARWEN B，LAURA J.How many interviews are ·2792· http://www.chinagp.net E-mail:zgqkyx@chinagp.net.cn
+enough? An experiment with data saturation and variability［J］．
+Field Methods，2006，18（18）：59-82．DOI：
+10.1177/1525822X05279903.
+［14］MALTERUD K，SIERSMA V D，GUASSORA A D.Sample size in 
+qualitative interview studies：guided by information power［J］．
+Qual Health Res，2016，26（13）：1753-1760．DOI：
+10.1177/1049732315617444.
+［15］JOSSELSON R.Interviewing for qualitative inquiry：a relational 
+approach［M］． New York：Guilford Press，2013.
+［16］EDWARDS R，HOLLAND J.What is qualitative interviewing? ［M］.
+London：A&C Black，2013.
+［17］BRITTEN N.Qualitative interviews［M］//Qualitative Research 
+in Health Care.Oxford，UK：Blackwell Publishing Ltd，2006：
+12-20.
+［18］SPRADLEY J P.The ethnographic interview［M］． Long Grove：
+Waveland Press，2016.
+［19］Gary D.Shank.Qualitative research：a personal skills 
+approach［M］．2nd ed.Zug：Pearson Schweiz Ag，2006.
+［20］OPDENAKKER R.Advantages and disadvantages of four interview 
+techniques in qualitative research［J］.Paper presented at：Forum 
+Qualitative Sozialforschung/Forum：Qualitative Social Research，
+2006，7（4）．
+［21］ANDERSON K，JACK D C.Learning to listen：interview techniques 
+and analyses［M］//New York Women's Words： Oral History and 
+Feminist Methodology. Abingdon：Routledge，1991：11-26.
+［22］BERNARD H R.Social research methods：quantitative and 
+qualitative approaches［M］． Los Angeles：SAGE，2000.
+［23］MILES M B，HUBERMAN A M.Qualitative data analysis：an 
+expanded sourcebook［M］．Thousand Oaks：SAGE，1994.
+［24］MILES M B，HUBERMAN A M，SALDANA J.Qualitative data 
+analysis［M］．Thousand Oaks：SAGE，2013.
+［25］BABCHUK W A.Fundamentals of qualitative analysis in family 
+medicine［J］．Fam Med Comm Health，2019，7（2）：
+e000040.DOI：10.1136/fmch-2018-000040.
+［26］BURCHETT N.Book review：qualitative inquiry and research 
+design：choosing among five approaches［J］．British Journal 
+of Occupational Therapy，2014，77（8）：435．DOI：
+10.1177/030802261407700807.
+［27］FORMAN J，DAMSCHRODER L.Qualitative content analysis［M］
+//Empirical methods for bioethics：a primer.Amsterdam：Elsevier，
+2007：39-62.
+［28］SHENTON A K.Strategies for ensuring trustworthiness in qualitative 
+research projects［J］．EFI，2004，22（2）：63-75．DOI：
+10.3233/efi-2004-22201.
+［29］WATKINS D C.Qualitative research：the importance of conducting 
+research that doesn't “count”［J］．Health Promot Pract，
+2012，13（2）：153-158．DOI：10.1177/1524839912437370.
+（原文见：https：//fmch.bmj.com/content/7/2/e000057）
+（收稿日期：2019-06-14）
+（本文编辑：赵跃翠）
+·名刊推荐·
+Australian Journal of General Practice 2019 年 5 月目次选登
+·Teaching patients with type 2 diabetes to self-administer insulin
+　指导 2 型糖尿病患者自行服用胰岛素
+·Recent advances in management of type 1 diabetes
+　1 型糖尿病患者管理的最新进展
+·Hyperglycaemic presentations in type 2 diabetes
+　2 型糖尿病患者的高血糖症
+·Diagnosis of type 2 diabetes using serial fasting plasma glucose versus 
+HbA1c in the primary care setting
+连续空腹血糖与糖化血红蛋白，基层保健机构 2 型糖尿病的诊断
+指标
+·The pervasive impact of diabetes
+　糖尿病的普遍影响
+·Breast hamartoma in an adolescent female
+　青少年女性的乳房错构瘤
+·Advanced breast cancer：an update to systemic therapy
+　晚期乳腺癌：全身治疗的最新进展
+·Persistently itchy papules
+　持续发痒的丘疹
+·Paediatric neck lumps：an approach for the primary physician
+　小儿颈部肿块：主治医师的方法
+·Firm nodule in the scalp
+　头皮结节
+·Association of continuity of care with blood pressure control in patients 
+with chronic kidney disease and hypertension
+　慢性肾脏病和高血压患者的连续性护理与血压控制的关系
+·Interdisciplinary spinal pain clinics in primary care：outcomes from one 
+service
+　基层保健中跨学科的脊柱疼痛科室：一项服务结果
+·‘Your head can literally be spinning’：a qualitative study of general 
+practice supervisors’ professional identity
+　“你的头真的可以旋转”：全科医学主管职业认同的定性研究
+·Content and implementation of advance care plans：a retrospective cohort 
+study
+　预定临终照护计划的内容和实施情况：一项回顾性队列研究
+（详细内容见 https：//www1.racgp.org.au/ajgp/home）
+（本刊编辑部整理）

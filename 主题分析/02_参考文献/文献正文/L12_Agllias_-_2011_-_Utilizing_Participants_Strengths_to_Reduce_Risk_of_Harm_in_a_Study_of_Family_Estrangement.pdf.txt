@@ -1,0 +1,940 @@
+http://qhr.sagepub.com/
+Qualitative Health Research
+http://qhr.sagepub.com/content/21/8/1136
+The online version of this article can be found at:
+DOI: 10.1177/1049732311405065
+Qual Health Res 2011 21: 1136 originally published online 4 April 2011
+Kylie Agllias
+Utilizing Participants' Strengths to Reduce Risk of Harm in a Study of Family Estrangement
+Published by:
+http://www.sagepublications.com
+Additional services and information for Qualitative Health Research can be found at:
+Email Alerts: http://qhr.sagepub.com/cgi/alerts
+Subscriptions: http://qhr.sagepub.com/subscriptions
+Reprints: http://www.sagepub.com/journalsReprints.nav
+Permissions: http://www.sagepub.com/journalsPermissions.nav
+Citations: http://qhr.sagepub.com/content/21/8/1136.refs.html
+What is This?
+OnlineFirst Version of Record - Apr 4, 2011
+>> Version of Record - Jul 18, 2011
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 2013Qualitative Health Research
+21(8) 1136–1146
+© The Author(s) 2011
+Reprints and permission: 
+sagepub.com/journalsPermissions.nav
+DOI: 10.1177/1049732311405065
+http://qhr.sagepub.com
+In 2009 I commenced a phenomenological research study 
+investigating the experience of family estrangement. At the 
+outset, I was aware of the potentially sensitive nature of 
+the issue under study, that participants might be experiencing grief reactions to the estrangement, and the likelihood 
+that some participants would be drawn from vulnerable 
+populations. I believed that my thoughtful planning and 
+adherence to human ethics requirements had prepared me 
+well for researching this population. I also believed that my 
+social work knowledge and skills would help me to assess 
+vulnerabilities in potential participants, reduce any adverse 
+reactions that participants might experience while telling 
+their story, and guide me in relation to self-care. What 
+I did not anticipate was the breadth and depth of vulnerability in the population under study, and lessons I would 
+learn about participant autonomy, self-determination, and 
+resilience.
+In this article I examine the risks and challenges of 
+researching vulnerable populations and sensitive issues, 
+through personal reflections on a study of older people 
+who were experiencing family estrangement. Throughout 
+the study period research participants used a number of 
+strategies to ensure their well-being. With this in mind, 
+I suggest that researchers should move beyond the minimum standards espoused by human ethics committees 
+by recognizing, facilitating, and collaboratively using 
+participant knowledge, strengths, and skills to ensure 
+safety and reduce the risk of harm. I discuss the usefulness 
+of “strengths” questions in assessing risk, and propose a 
+model for reducing risk that involves the “lessons learned” 
+from ethics committees, researchers, and the participants 
+themselves.
+Vulnerable Populations 
+and Sensitive Issues
+Vulnerable Populations
+Originating from biomedical research, the concept of vulnerability has also been incorporated as an important 
+consideration in social science research (Levine, 2004). 
+Vulnerability has been defined in a variety of ways, but 
+generally it is a way of identifying groups who might be 
+at greater risk of harm—and require greater protection—
+from the research process (Purdy, as cited in Kavanaugh, 
+Moro, & Mehendale, 2006). Participants are viewed as 
+vulnerable when they have limitations on their autonomy 
+or voluntariness (Levine; Rogers, 2005). Mental capacity 
+405065 QHR21810.1177/10497323114
+05065AglliasQualitative Health Research
+1
+University of Newcastle, Newcastle, New South Wales, Australia
+Corresponding Author:
+Kylie Agllias, School Humanities and Social Sciences, University 
+of Newcastle, University Drive, Callaghan, NSW, 2308, Australia 
+Email: Kylie.Agllias@newcastle.edu.au 
+Utilizing Participants’ Strengths 
+to Reduce Risk of Harm in a Study 
+of Family Estrangement
+Kylie Agllias1
+Abstract
+In this article I examine some issues involved in researching vulnerable populations and sensitive issues, and the challenges 
+and risks of researching issues of a deeply personal nature. Participants might have complex needs and vulnerabilities, but 
+they also have many resources to ensure their own well-being. I ask researchers to move beyond the minimum standards 
+espoused by human ethics committees, and utilize participant strengths to further reduce the risk of harm. My reflections 
+on a study of older people who were experiencing family estrangement highlight some of the actions that participants 
+used to increase their personal safety. I discuss the usefulness of “strengths” questions in assessing risk and facilitating 
+participant strengths to minimize harm. Finally, I propose a three-way model for reducing risk that involves the “lessons 
+learned” from ethics committees, researchers, and the participants themselves.
+Keywords
+ethics / moral perspectives; research participation; research; qualitative; risk; sensitive topics; vulnerable populations
+Ethics
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 2013Agllias 1137
+is a key component of autonomy, so participants with 
+cognitive or communicative impairment might be 
+viewed as vulnerable because of a lowered capacity to 
+process information about the research requirements (Cain, 
+Harkness, Smith, & Markowski, 2003).
+Participants might be regarded as vulnerable when 
+personal, situational, and structural issues impact on their 
+ability to volunteer for research without undue influence 
+(Rogers, 2005). This is more likely to occur in emergency situations, with participants in institutional settings 
+or undergoing medical treatments, and with disadvantaged groups, such as the poor or socially excluded (Cain 
+et al., 2003; Rogers). Examples of recent studies in which 
+researchers defined their participants as vulnerable include 
+mental health service users (Tee & Lathlean, 2004), Latino 
+adolescents and their families (Zayas, 2009), Hispanic drug 
+users (Singer et al., 2008), and families of children with 
+life-limiting conditions (Stevens, Lord, Proctor, Nagy, & 
+O’Riordan, 2010).
+Sensitive Research and Sensitive Issues
+“Sensitive issues” are variously defined, and sometimes 
+terms such as emotive topics and participants with problem 
+experiences are used interchangeably. Sensitive research 
+generally refers to “research which potentially poses a 
+substantial threat or risk to those who are or have been 
+involved in it” (Lee, 1993, p. 4). Topics that have the potential to arouse and unleash deep emotions and/or painful 
+memories, as well as issues of a deeply personal nature, 
+are often defined as sensitive (Dickson-Swift, James, 
+Kippen, & Liamputtong, 2008; Kavanaugh et al., 2006).
+Research might be considered sensitive if it has the 
+potential to sanction participants (and researchers) by 
+revealing stigmatizing or incriminating information (Lee, 
+1993). Research that has the potential to illuminate taboo 
+topics, expose power relations, and challenge existing 
+ideologies might be considered socially and politically 
+sensitive (Lee; Melrose, 2002). Additionally, research that 
+has legal and moral implications might be considered sensitive (Melrose; Volker, 2004). Examples of recent studies 
+that researchers defined as sensitive include sexual desire 
+in older people (Gledhill, Abbey, & Schweitzer, 2008), 
+bereavement from murder and abortion (Goodrum & 
+Keys, 2007), and the experiences of survivors of childhood sexual abuse (Teram, Schachter, & Stalker, 2005).
+Implications of Researching 
+Vulnerable Populations and 
+Sensitive Issues
+“Shifts in the philosophy of science have seen a paradigm 
+move from a positivistic perception of research participants 
+as providers of interesting data or ‘subjects’ to be studied 
+to seeing them as active participants in the research process” 
+(Denzin & Lincoln, as cited in Lalor, Begley, & Devane, 
+2006, p. 608). Researchers are increasingly engaged in 
+research methodologies in which participant involvement 
+is key, such as participatory action research. The social 
+constructivist shift has seen researchers become more open 
+to ongoing participant consultation, involvement, and collaborative processes, and particularly with regard to validation techniques, such as member checking (Karnieli-Miller, 
+Strier, & Pessach, 2009). Despite this shift, there is very 
+little written about the use of participant knowledge, 
+strengths, and skills to anticipate and mitigate against 
+the social, emotional, and physical risks inherent in sensitive research. However, the literature on conducting sensitive research suggests a number of implications for the 
+research participants, the research team, and the research 
+process.
+Qualitative approaches are often recommended as 
+the most useful way to gather data in sensitive research 
+(Wray, Markovic, & Manderson, 2007); this then indicates in-depth interviews, prolonged participant contact, 
+and field work (Wray et al.). It often means that the 
+researcher enters into the research with very little control 
+over the topics being discussed, and possibly even over 
+the process itself (Dickson-Swift, James, & Liamputtong, 
+2008). Additionally, ethics approval processes might not 
+be able to identify and prevent the full range of risks associated with sensitive research. In the next section I discuss 
+the implications of researching vulnerable populations and 
+sensitive issues for the research team, the research process, and ethics committees. The term sensitive research
+is used in the following sections as an umbrella term for 
+research with vulnerable populations and about sensitive 
+issues.
+Implications for the Research Process
+Sampling and recruitment difficulties are often experienced 
+in sensitive research because of participant dispersal, high 
+mobility, and instability (Shaw, 2005). Participants might 
+be more reluctant to participate because of shame, fear of 
+exposure, reliving a painful experience, and multiple perceptions of danger or risk (Goodrum & Keys, 2007), or 
+they might be more likely to participate because of therapeutic misconception. Some populations might have been 
+involved in research previously, and might feel overresearched or let down by previous research encounters 
+(Kavanaugh et al., 2006). Researchers might need to rely 
+on gatekeepers to access and recruit participants, which 
+can bring its own set of procedural complications (Goode, 
+2000; Lee, 1993). Those undertaking sensitive research 
+might need to take extra care to ensure confidentiality of 
+participants whose experiences, location, or membership 
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 20131138 Qualitative Health Research 21(8)
+in a particular group might make them more prone 
+to identification (Dickson-Swift, James, & Liamputtong, 
+2008). Documents might be more prone to subpoena if 
+the participants under study are involved in illegal acts 
+(Volker, 2004).
+When obtaining consent, researchers must be especially 
+attuned to any acts that might constitute coercion, and this 
+might require additional steps in the recruitment process 
+(Beaver, Luker, & Woods, 1999). Interviews can take longer than usual if participants are encouraged or allowed 
+to tell “the whole story” (Beaver et al.). Conversely, participants might tell half the story, leave out critical facts, lie, 
+or dramatize their stories as a coping mechanism (Shaw, 
+2005), or as a way of concealing an illegal act (Volker, 2004). 
+Numerous strategies have been suggested to reduce the 
+risks of sensitive research, including the development of 
+population-specific safety protocols (Langford, 2000), 
+providing access to counseling services, and participant 
+involvement in the development of research questions 
+(Goodrum & Keys, 2007). Very few authors suggested 
+encouraging participant-initiated coping strategies as a 
+way to reduce risk and minimize harm.
+Implications for Research Teams
+Recently, attention has been drawn to the implications 
+of sensitive research for members of the research team 
+(Dickson-Swift, James, Kippen, & Liamputtong, 2006; 
+Warr, 2004). The nature of qualitative research is that 
+the work is often prolonged, unpredictable, and intense 
+(Melrose, 2002). It is often highly rewarding for researchers 
+who are privileged to hear the often unspoken stories 
+of participants (Dickson-Swift, James, & Liamputtong, 
+2008); however, stress, guilt, emotional exhaustion, somatic 
+responses, taking work home, and burnout have also been 
+reported by researchers conducting sensitive research 
+(Lalor et al., 2006; Wray et al., 2007).
+Johnson and McLeod Clarke’s (2003) findings suggested that researchers often felt inadequately prepared for 
+conducting in-depth interviews about sensitive issues, and 
+were anxious about what might happen during contact with 
+participants. Researchers might be fearful of responding 
+to strong emotions such as anger and tears, or hold 
+well-founded fears for their personal safety (Kitson et al., 
+1996). Researchers are often drawn—consciously and 
+unconsciously—to topics they are familiar with, interested 
+in, or passionate about (Kitson et al.; Sampson, Bloor, & 
+Fincham, 2008). This intersection of the professional and 
+the personal can leave researchers vulnerable to disturbing 
+memories, distress, and rumination (Sampson et al.).
+The nature of sensitive research is much more likely 
+to invite “boundary blurring” between the roles of 
+researcher and friend, and also between the process of 
+research and therapy (Johnson & Macleod Clarke, 2003; 
+Lalor et al., 2006). Researchers might believe they have 
+more responsibility to protect vulnerable participants, 
+when the reality is they are mostly powerless to change the 
+participants’ predicaments, pain, or distress (Etherington, 
+2005; Melrose, 2002). Members of the research team 
+might “experience feelings of vicarious responsibility for 
+participants’ wellbeing” (Lalor et al., p. 611). Some might 
+feel a greater need to reciprocate or repay individuals for 
+their participation (Johnson & Macleod Clarke; Wray et al., 
+2007). Numerous strategies have been recommended to 
+combat researcher stress, including appropriate training 
+about conducting sensitive research, as well training in 
+self-care (Johnson & Macleod Clarke; Rager, 2005), the 
+provision of supervision and/or professional counseling 
+(Wray et al.), the use of diaries and field notes (Lalor
+et al.), and halting data collection at the saturation point 
+(Wray et al.).
+Ethics Committees
+Miller and Boulton (2007) argued that, over time, there 
+has been a shift from “distinct and hierarchical roles of 
+researcher and research participant to one where the relationship has become more fluid and multifaceted” (p. 2204). 
+They also suggested “that there is a growing mismatch 
+between increasingly standardized ethics procedures and 
+the complex nature of social research and that there are 
+dangers inherent in assuming ethical universalism” 
+(Miller & Boulton, 2007, p. 2199). Some researchers have 
+suggested that human ethics committees rarely offer satisfactory guidance and training for researchers undertaking 
+sensitive research (Dickson-Swift et al., 2006).
+Many authors have agreed that human ethics approval, 
+although essential, might not be enough to ensure ethical 
+research practices and participant safety (Dickson-Swift, 
+James, & Kippen, 2005; Sin, 2005; Smith, 2008; Tee & 
+Lathlean, 2004):
+The exploratory nature of qualitative research means 
+that researchers go into a qualitative interview with 
+little or no control over the topics. Researchers 
+provide a space for participants to tell their stories, 
+and in that telling, the researchers might be taken to 
+places for which they were not prepared. (DicksonSwift, James, Kippen et al., 2008, p. 136)
+Lee and Renzetti’s (1993) work reminded researchers 
+that sensitivity is emergent, and Hewitt (2007) reminded 
+us that codes of ethical practice are not contextually 
+situated. So the reality is that the ongoing, incidental, 
+and unexpected risks associated with sensitive research 
+are often identified and managed by the researcher or 
+the research team well after ethical approval has been 
+granted.
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 2013Agllias 1139
+The Family Estrangement Study
+Methodology
+In this qualitative doctoral study I explored the experiences of family estrangement in later life, using interpretive phenomenological analysis. Ethics approval 
+was obtained from the University of Newcastle Human 
+Research Ethics Committee, which operates in accordance 
+with the Australian code, the National Statement on Ethical 
+Conduct in Human Research, 2007 (National Health and 
+Medical Research Council, Australian Research Council, & 
+Australian Vice-Chancellors’ Committee, 2007). Twentyfive participants joined the study, including 17 women and 
+8 men. Participants were aged between 61 and 80 years, 
+and either were or had previously been estranged from 
+between one and seven children. At the time of the first 
+interview, participants had been estranged from their 
+adult child(ren) for periods of 5 months to 43 years.
+There were three data collection components: two 
+in-depth interviews and a free-text diary. The first interview, 
+which lasted from 50 minutes to 2 hours, was a requirement of being a part of the study. The second interview 
+was conducted 6 to 8 months after the first, and although 
+it was optional, 22 participants decided to participate. 
+The second interview involved questions that arose from 
+the initial data analysis and a process of member checking 
+to determine the accuracy of the initial interpretation. 
+Participants could also choose to use a free-text diary to 
+record any additional thoughts or experiences during the 
+period between interviews, but only three participants took 
+this option. Several participants offered additional information, including thoughts, poems, quotations, letters, or 
+notes, either at the time of the interviews or after them, 
+rather than using the diary. (For further information about 
+the concept of family estrangement, see Agllias, 2011).
+Theorizing Vulnerability and Sensitive 
+Issues Prior to the Estrangement Study
+The socially defined category called older people is not 
+specifically defined as vulnerable in the Australian National 
+Statement on Ethical Conduct in Human Research (National 
+Health and Medical Research Council et al., 2007), probably because this group encompasses a diverse population 
+in terms of age, income, health status, and employment. 
+However, it is well known that the older people become the 
+more likely they are to experience various losses, including 
+the deaths of friends and relatives, and illness associated 
+with aging (Wenger, 2002). Some researchers have suggested that older people are a vulnerable group because 
+they “are demographically situated within a marginalized 
+. . . population” (Gledhill et al., 2008, p. 84). Conversely, 
+Russell’s (1999) study with elders experiencing social 
+isolation identified a number of behaviors and protective 
+acts that contradicted the notion of older participants 
+as vulnerable subjects. Even though I anticipated that 
+this group of participants might be considered vulnerable because of their marginalized position in society and 
+likelihood of experiencing losses, I was also fully aware 
+of the diverse and individual nature of such experiences, 
+and the potential implications of taking a position that 
+anticipated vulnerability.
+I initially defined family estrangement as a sensitive 
+issue because of the potential for the research interviews to 
+uncover painful memories. Although there was very little 
+empirical research about the effects of estrangement, many 
+commentators agreed that the period after estrangement 
+is regularly typified by shock, anger, hurt, devastation, 
+and numbness (Sichel, 2004). Longer-term consequences 
+cited in the estrangement literature included emotional 
+disturbances (LeBey, 2001), physiological abnormalities 
+(Allen, 2003), negative impacts on other interpersonal relationships (Sucov, 2006), and restricted access to resources 
+(Klever, 2003). Others theorized that estrangement might 
+also bring some relief from conflict and tension, and provide parties with space to reflect on the conflict and the 
+relationship (Titelman, 2003). Therefore, I was also wary 
+of commencing the research with the presumption that all 
+participants would experience the estrangement negatively. 
+I believed that estrangement might have a minimal effect 
+on some older people’s lives and might be highly problematic for others. Although theoretical definitions of vulnerability and sensitive issues, and the ethics approval 
+process, were useful in preparatory thinking about how best 
+to research this population, they did not forewarn about the 
+individual and collective vulnerabilities of this population, 
+or depth of stigma felt by participants because of societal 
+ideologies about parenthood and motherhood.
+The Reality of Vulnerability 
+in the Study Population
+In reality, many of the participants in this study had experienced multiple losses over their lifetimes, and some were 
+having extreme reactions to the estrangement from their 
+adult child(ren). The majority of participants situated the 
+estrangement story in its historical and developmental context. Sometimes participants spoke about their own childhoods to explain the challenges they faced in marriage and 
+parenthood. Many of the childhood stories included memories about childhood abandonment, early parental death, 
+immigration, and isolation. All participants spoke about the 
+nuclear family story to illuminate their estranged child’s/
+children’s experiences. Many of the nuclear family stories 
+involved an interplay of multiple stressors, traumas, and 
+losses, including domestic violence; partners with drug, 
+alcohol, and gambling problems; partners with mental 
+health diagnoses and sexual deviancy; abandonment by 
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 20131140 Qualitative Health Research 21(8)
+the participant’s family of origin; unwanted pregnancies; 
+perinatal deaths; adoptions; children with disabilities, 
+mental health diagnoses, and serious illnesses; participants 
+who had experienced serious illnesses, deaths, divorces, 
+remarriages, attempted suicides; and multiple relocations. 
+In addition to these stories, some of the participants were 
+experiencing chronic illnesses, or had experienced a recent 
+critical illness, and two were terminally ill.
+Then there was the story of estrangement itself. As 
+anticipated, there was variance in the participants’ reactions to estrangement, but the vast majority told of devastation, and of powerlessness. Many spoke with anger, 
+hurt, regret, and fear. They spoke about the pain as if it 
+was an assault on the body and the soul; a pain that could 
+never fully mend. They described the triggers that unexpectedly drew them back to the pain, such as photos, 
+Mother’s Day, and seeing someone with similar features 
+to their child. They spoke about social isolation, shame, 
+and embarrassment because of social expectations about 
+good parenting, and particularly motherhood. They spoke 
+about losing grandchildren. They spoke about sending 
+cards and presents for years, without receiving a response. 
+They spoke about constant rumination, self-questioning, 
+and the pain of nearing death without reconciliation. 
+Although this took a lot of time, a lot of empathy and, in 
+some cases, a lot of tissues, the stories of vulnerability 
+were part of a much larger story of strength and resilience. 
+In the following section I discuss the implications of sensitive issues for research participants, and the use of the 
+strengths perspective in a study of family estrangement.
+Discovering Strengths and Protective 
+Behaviors During Recruitment
+Participants were recruited through the media, with local 
+radio stations and newspapers advertising the research. 
+Participants were asked to telephone the researcher for 
+further information about the study and to obtain an information package to determine if they wished to participate. 
+It is at the stage of initial contact that many research 
+texts recommend various strategies to initiate an emergent 
+“trust” between the researcher and the potential participant. However, at this point I also thought it was important 
+to listen to and act on the distrust that participants felt, 
+including the questions they asked (and repeated). By 
+framing a participant’s distrust in terms of an emotion that 
+would minimize potential risk of harm, I was more able 
+to encourage and discuss these requests, as well as acknowledge the value of these protective behaviors.
+During these initial contacts, potential participants did 
+the following things to protect themselves from harm: 
+one woman asked me to meet her in a park to exchange 
+the information package because she did not wish it to be 
+sent to her home; two asked me not to phone them—they 
+would always phone me; and many asked questions about 
+my credentials and my intentions. Langford (2000) suggested that traditional paper-based information statements 
+and consent forms might have serious consequences if 
+found by other parties, but the participants in this study 
+found ways to participate and keep themselves safe despite 
+this requirement.
+When participants had returned their consent forms 
+they were contacted to make an appointment to attend 
+the first interview. At this stage, participants seemed even 
+more able to ask questions, make assessments about risk, 
+and to take control of the process. The first time I realized 
+this was when a participant asked if I would mind giving 
+my date of birth and having an astrological chart conducted before we met. My automatic response was, “No, 
+that is not appropriate. That is my personal information and 
+it wouldn’t feel right.” As more and more questions were 
+asked about my age, ethnicity, my star sign, my parental 
+status, and my preferences for red or white wine, I became 
+intrigued by the methods people used to assess the risk 
+they were taking in telling me their story. Their questions 
+about me and their requests about times and locations 
+for the interview were obvious testament to participant 
+strengths, protective behaviors, and power over the research 
+process.
+The relevance and usefulness of researcher disclosure is 
+something that is debated in the literature, and particularly 
+in relation to the blurring of boundaries and distortion of 
+data, but rarely is it discussed in relation to a participant’s 
+need to assess safety. After reflecting on the request to do 
+my astrological chart, I decided to view these questions as 
+participant risk assessments, and consider researcher selfdisclosure as something more than a rapport-building 
+exercise. I started to feel guilty about my refusal to give 
+out my date of birth, because it did not fit with my idea of 
+risk assessment, and started to think about the questions 
+I would be asking and the personal information I would 
+require of participants. I started to wonder if I would truly 
+know if participants felt uncomfortable about a question 
+posed. I wondered about their ability to let me know if the 
+question “didn’t feel right,” in the way I struggled when 
+asked for my date of birth.
+Using a Strengths Focus 
+in Sensitive Research
+The strengths perspective is based on the philosophy that 
+all human beings have strengths, capacities, and the ability 
+to grow (Saleebey, 2009). It is an orientation away from 
+pathology and toward a participant’s resilience, capacities, 
+and promise. It does not ignore or overlook trauma, problems, or risk; rather, it focuses on change through the utilization of strengths. It takes a collaborative, empowering, 
+and solution-focused approach to problem solving. It also 
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 2013Agllias 1141
+Table 1. Examples of Questions to Ascertain Strengths and Protective Behaviors
+Domain Example Questions
+Orientation How do you think you might react to the interview?
+What risks do you think the interview might entail (for you)?
+What might be some of the possible negative effects of participating in the interview? 
+Do you think that participation in the interview might put you at a physical, verbal, or emotional harm from 
+others? How?
+What might be some of the benefits of participating in the interview? Might there be benefits for others, also?
+Survival How have your previously managed to deal with distress/pain that has arisen from (the sensitive issue)?
+What are the strengths, skills, and abilities that have helped you deal with this?
+How do you think these might help you during the research?
+Self-Protection Do you think you would be able to ask me to stop, delay, or end the interview if you felt distressed? How might 
+you do that? or How would I know that you wanted to stop?
+Do you think that you would be able to withdraw from the research if it became too difficult for you? How might 
+you do that? or How would I know this?
+Support Is there someone you might be able to speak to, or gain support from, before or after the interview? How 
+might you approach them about this possibility? 
+Are there other supports you might use if you feel distressed? (e.g., groups, counselors, clergy)
+How would you feel about talking, or being referred to a counselor if you felt distressed after the interview?
+How would I know if you were distressed or overwhelmed during the interview?
+Are there ways that I might support you before, during, and after the interview?
+Self-Care How do you usually care for yourself during periods of distress or sadness? Which of these strategies might you 
+be able to use before, during, and after the interview?
+How could you plan to relieve stress, distress, or sadness on the day?
+How could you reward yourself for your participation in the research?
+appears to have considerable potential for risk assessment 
+in sensitive research. For example, Kavanaugh et al. (2006) 
+recommended research processes that focus on participant 
+strengths and agency. They showed that the “caring processes” derived from “middle-range theory of caring”—
+which is traditionally used to explain and enhance the 
+dynamics of caring in clinical relationships—can be usefully applied in the research setting. Swanson’s process 
+of maintaining belief was based on the idea that researchers 
+should believe in the participant’s “capacity to work through 
+and find personal meaning in his or her experience regardless of the challenges or conditions faced” (Swanson, 1993, 
+as cited in Kavanaugh et al., 2006, p. 246). Additionally, 
+this work suggested an enabling role for the researcher that 
+included “validating, informing and supporting participants, giving them feedback, and helping them to focus and 
+generate alternatives” (Swanson, as cited in Kavanaugh 
+et al., p. 250).
+Incorporating Strengths Questions 
+At the beginning of the family estrangement study I utilized 
+a number of strengths-based questions in the initial risk 
+assessment of research participants. These questions were 
+used to determine the participant’s “true understanding” of 
+the research, and also to determine competence in giving 
+consent. I became highly attuned to consent and safety 
+as ongoing processes rather than one-off procedures, and 
+began relying more and more on strengths questions to 
+recognize and acknowledge participant strengths and to 
+facilitate these strengths in the ongoing assessment and 
+reduction of harm. My experience of using these questions and taking this approach to ongoing risk assessment 
+suggested that participants were open to and welcoming 
+of such exploration. Examples of the types of questions 
+used are listed in Table 1. Questions should not be used 
+as a “checklist,” and certainly not all at once. These are 
+only the types of questions that researchers might adapt, 
+develop, and incorporate into their conversations with and 
+assessment of participants in sensitive research.
+Applying a Strengths Focus 
+to Research Interviews
+By the time interviews commenced, I was already attuned 
+to the participant’s needs and also to ways they kept themselves safe. On arrival, participants often asked about my 
+star sign, the origin of my surname, and my marital and 
+parental status. They frequently asked detailed questions 
+about why I had chosen this topic, and what would happen 
+to their story, even though these things had been stated in 
+the initial contact(s). During these preliminary conversations, participants sometimes relayed that they had chosen to do the interview in my office or in a coffee shop 
+because they did not want to “contaminate” their private 
+spaces with their pain, or because they wanted to be able 
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 20131142 Qualitative Health Research 21(8)
+to leave if they had to. Others said that they wanted to 
+hold the interview in their home because it was more 
+comfortable, so I would understand the environment in 
+which their child was raised, or so they could show me 
+photos of their estranged child(ren) and grandchildren. In 
+other words, participants had ideas about what would 
+keep them safe and also ideas about enhancing the data 
+being gathered.
+Before commencing the interview, and after reiterating 
+that participants could stop the interview at any time, 
+I often asked if the participant felt he or she would be 
+able to ask me to stop, delay, or end the interview if feelings of stress arose. Even though most said “Yes” quite 
+readily, I was able to use strengths questions to explore this 
+further with those who appeared less certain, and this made 
+me more alert to signs of distress throughout the interview. 
+Another acknowledgement of participant’s strengths was 
+the incorporation of a “grand tour” question that offered 
+participants the opportunity to control the flow and direction of information they wished to disclose. Most started 
+their story well before the estrangement was realized, 
+something that was unaccounted for in my initial aide 
+memoire. I also asked participants why they chose to be a 
+part of the study, and what risks and benefits they thought 
+might eventuate. This was a way of checking in on the 
+messages they had heard in the lead-up to the research, and 
+opened up an opportunity to discuss their expectations.
+Consistent with the findings of many studies about sensitive research (see Dyregrov, 2004; Lowes & Gill, 2006), 
+participants often said they volunteered for altruistic reasons, with the hope that their input might benefit others. 
+For example, one participant appeared quite distressed on 
+one occasion, but when asked why she wanted to revisit 
+such pain, she said, “I wish I could write a book. . . . I feel 
+sorry for people like me. It sounds terrible, but there are 
+people out there that can’t say and do anything, and I can.” 
+By commencing this conversation about the participant’s 
+purpose, rather than immediately offering to stop or finish 
+the interview, it became obvious that completion was more 
+important to the participant than her immediate discomfort. In this way, the participant could weigh the risk of 
+continuing vs. the risk of noncompletion; she was able 
+to take control in the decision-making process, and I was 
+able to recognize her contribution in a way that was meaningful to her. The approach taken aligns with Kavanaugh 
+and Ayres’ (1998) belief that researchers must remain alert 
+to respondent behaviors during sensitive research. They 
+suggested that observation alone is not an accurate determinant of participant distress, and that researchers must 
+ask questions about the meaning of particular behaviors.
+The secrecy, shame, and stigma associated with sensitive topics might mean that participants view the research 
+process as an opportunity to “talk to someone” or 
+“unburden” about a particular issue (Dyregrov, 2004; 
+Lowes & Gill, 2006). Indeed, the participants in this study 
+often said they volunteered because they believed they 
+might gain new insight or therapeutic benefit. One participant spoke about her reason for joining the study:
+Initially, I think when I heard it on the [radio] 
+I thought maybe it would allow me to bring closure 
+to something that I thought I’d put to bed. But when 
+I heard [the interview], it still festered up and was an 
+issue, and I thought maybe I could walk through this 
+and through walking through it with somebody who 
+was totally removed from the family—because I’d 
+only ever spoken to people who were close friends 
+or family—maybe it would put it in perspective.
+Sensitive research is not therapy or counseling, and 
+participants might be more susceptible to therapeutic misconception in this type of research (Hewitt, 2007). When 
+participants join a study expecting that they will receive 
+some benefit, they might be more likely to “underestimate 
+risks and overestimate benefits” of their participation 
+(de Melo-Martin & Ho, 2008, p. 203). By using strengthsorientation questions I was more able to identify and discuss unrealistic expectations held by participants, and to 
+brainstorm other therapeutic options if the interviews did 
+not fulfill the participant’s expectations.
+On several occasions interviews were interrupted by 
+phone calls, and participants promptly answered them. 
+On each occasion, the participant told the person on the 
+line that the interview was going well and they were okay. 
+Each participant had anticipated that she or he would need 
+support after the interview, and had arranged someone to 
+call at the time the interview was expected to be finished. 
+On three occasions partners hovered in another room or 
+peeped in to see if the participant was distressed; on two 
+of these occasions this was at the request of the participant. A few times I was given a wink or a smile by the 
+partner, just to let me know what he or she was doing (one 
+of these partners later joined the study to speak about his 
+personal experience of estrangement).
+Many participants said they had rehearsed their stories 
+before commencing the interview, because there were 
+things that they did and did not want to share; many also 
+admitted that they later felt safe enough to share some of 
+these things during the interview. This is consistent with 
+research findings suggesting that participants might experience initial anxiety about participating in research, and 
+might need to prepare themselves for pain for some time 
+before the actual interview (Dyregrov, 2004; Lowes & 
+Gill, 2006). This process of preparation and participation 
+can be extremely exhausting, so questions that invited 
+participants to share some of their preparation story were 
+useful in understanding the participant’s demeanor or 
+energy levels.
+Studies have shown a high likelihood that participants 
+will revisit pain and might experience distress during 
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 2013Agllias 1143
+Database
+Ethics
+Committee Researchers
+Participants
+Figure 1. Three-way model of risk assessment
+interviews about sensitive issues (Dyregrov, 2004; Lowes 
+& Gill, 2006). Indeed, many of the participants in this 
+study became emotional during the interview. In accordance with ethics procedures, each participant was given 
+contacts for local services that might provide counseling, 
+and they were also offered help if they required assistance 
+to arrange an appointment. It quickly became evident, 
+however, that many of the participants in this study had 
+previously used counseling services for their estrangement issues, and the vast majority found this to be ineffective. It was therefore important to finish the interviews 
+with a conversation about the participant’s safety and 
+comfort in the ensuing hours and days.
+As Kavanaugh and Ayres (1998) suggested, questions 
+needed to acknowledge and encourage participant-initiated 
+coping strategies. Therefore, I often asked how the participants were going to spend the remainder of the day, and 
+whether they would do something to reward themselves 
+for their participation. If I was concerned, I might ask if 
+they had someone to phone or meet if they felt distressed. 
+By asking these questions, I was able to ascertain that many 
+participants had anticipated a difficult period after the interview, and had plans in place to move through this period. 
+These arrangements included visiting a friend, a rare shopping trip away from full-time caring, and playing music by 
+the group ABBA in the car on the way home.
+Collaborative research has the potential for participant 
+healing and self-growth (Priya, 2010). Research has shown 
+that participants generally report the interview process 
+as positive and therapeutic, even when they experienced 
+pain or discomfort (Dyregrov, 2004; Lowes & Gill, 2006). 
+Indeed, many participants in the estrangement study 
+reported gaining “new insights,” a “therapeutic shift,” or a 
+process of “letting go.” One participant told how she experienced the period after the first interview:
+I went down the road and had two cigarettes and a 
+couple of hankies later, and then I drove home. I was 
+fine. Actually I felt really good after talking to you, 
+somebody that I didn’t know that I could just dump 
+on. . . . It’s amazing there’s so many of us. I did feel 
+a lot better after talking to you in that regard, realizing that I wasn’t a mountain, the only man on the 
+mountain.
+Additionally, the majority of participants returned their 
+transcripts to me with additions, deletions, and corrections, 
+demonstrating their continued involvement in the study 
+and their investment in providing accurate data. Many 
+added notes about their experience of the interview. One 
+participant enclosed a note when she returned her transcript, revealing both the pain and the insights that might 
+result from the research process: “I have read the script, it 
+made me aware of the “wounds” which still need healing—
+no wonder I lost my voice two days after I saw you.”
+A Model for Research With 
+Vulnerable Participants
+In sensitive research, the researcher can prepare for something and it might not eventuate. He or she might not 
+expect something to happen, and yet it will emerge somewhere in the research process. Definitions of vulnerability that focus on mental capacity and draw attention to 
+power relations within marginalized groups are useful in 
+the ethics approval process, but they do not always identify 
+vulnerability within a sample population, such as older 
+people estranged from an adult child. Being aware that an 
+issue is potentially sensitive is useful in areas that have 
+been previously defined and researched, because there are 
+clues about how to address sensitivity, but this is less useful in newer areas of study, such as family estrangement. 
+In other words, it can be difficult for ethics committees 
+and researchers to make participants fully aware of potential consequences, when they might not be fully aware 
+themselves. However, researchers and ethics committees 
+are continually learning lessons about vulnerable populations and researching sensitive issues that, if shared and 
+developed, might inform and guide future researchers 
+to minimize harm. Increased dialogue between research 
+participants, researchers, and ethics committees might be 
+one way to accomplish this (see Figure 1).
+Participants and Researchers 
+Generally, participants and researchers have the most intimate and enduring contact during the qualitative research 
+process. Researchers should play a significant role in assessing and minimizing risks as required by ethics committees, 
+but they should also be responsible for maintaining “the 
+delicate balance between protecting participants from 
+harm and allowing them to make autonomous decisions 
+about participation in research” (Kavanaugh et al., 2006, 
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 20131144 Qualitative Health Research 21(8)
+p. 244). In many cases, participants will have considerable knowledge and experience in developing riskmanagement strategies to support themselves during the 
+research project, and the role of the researcher is to facilitate these. Researchers also have a role in collecting and 
+documenting the lessons they have learned from participants 
+and the research process, so this information can be added 
+to their store of knowledge and utilized in future projects 
+and with future participants.
+Participants and Ethics Committees 
+Participants are key informants about the experience of 
+participating in sensitive research, but their experience is 
+rarely considered by ethics committees in more than an 
+abstract form. Information sheets and consent forms usually have standardized statements that request participants 
+to contact the ethics committee if a breach of protocol has 
+occurred. This could also be an opportunity to ask participants to report on the holistic experience of research participation. Although the potential burden of such a request 
+is acknowledged, there might be noninvasive avenues, 
+such as online surveys, that will encourage some research 
+participants to provide more detailed feedback about participation. Interested participants could also be invited to 
+become involved in ethics procedures and training new 
+researchers about sensitive research.
+Researchers and Ethics Committees 
+Although researchers—and ethics committees—probably 
+shudder at the thought of additional documentation, it seems 
+wasteful for lessons learned to remain with individual 
+researchers and research teams. It might, therefore, be 
+useful to develop ways for researchers to routinely provide such information to ethics committees at the end 
+of each study. This information could be incorporated into 
+guidelines and training that ethics committees provide for 
+researchers undertaking sensitive research. Additionally, 
+there is a role for ethics committees to become more 
+proactive in providing ongoing training and support for 
+researchers engaged in sensitive research, after the initial risk assessment and ethics approval process has been 
+completed.
+A Database of Information 
+An examination of the research literature shows that 
+researchers are reporting on and commenting about the 
+experiences of conducting sensitive research. The effects 
+of sensitive research for participants and researchers are 
+becoming increasingly well documented, but lessons 
+learned are not often translated into researcher guidelines 
+or training by ethics committees (and the bodies who support 
+and fund them). If the three-way approach to gathering 
+information is to be useful, it needs to be operationalized 
+centrally, and made accessible for both new and experienced researchers. This could be offered in various formats, 
+such as articles, guidelines, training, and key contacts. 
+Maybe individual institutions, such as universities, are 
+the ideal places to start collecting, storing, and utilizing 
+information about sensitive research in particular geographical contexts, and with particular populations, although specific research centers would be more likely to gather 
+information about researching particular topics, populations, and issues.
+Conclusion
+Although still unsure about the disclosure of my birth date 
+to future research participants, I am sure about the usefulness of the strengths approach when trying to engage with 
+participants to assess risk and reduce harm from the research 
+process. Participants do have strengths, skills, and knowledge that they can and do use in the research process. 
+A strengths approach is not a solution to the various issues 
+that are raised when researching vulnerable populations 
+and sensitive issues. In fact, the onus will always lie with 
+individual researchers to facilitate participant strengths 
+and to collaboratively operationalize these findings in relation to safety procedures. This role will always be based 
+on ethical standards and supplemented with the individual researcher’s knowledge and skill. However, this onus 
+can be shared between the key parties in the research process: the ethics committee, the researcher, and the participant. Each has a role to play in divulging and disseminating 
+lessons learned so that future participants are protected, 
+and that the new generation of researchers is supported 
+by supervision, access to therapeutic intervention, training, and specific research guidelines.
+Acknowledgment
+The author thanks the participants in this study for their contributions and their wisdom.
+Declaration of Conflicting Interests
+The author declared no conflicts of interest with respect to the 
+authorship and/or publication of this article.
+Funding
+The author disclosed receipt of the following financial support 
+for the research and/or authorship of this article: Support was 
+received through the University of Newcastle’s Equity Research 
+Fellowship Scheme.
+References
+Agllias, K. (2011). No longer on speaking terms: The losses associated with family estrangement at the end of life. Families 
+in Society: The Journal of Contemporary Human Services, 
+92(1), 107-113. doi:10.1606/1044-3894.4053
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 2013Agllias 1145
+Allen, P. R. (2003). Depression: A symptom of cutoff in relationship processes. In P. Titleman (Ed.), Emotional cutoff: 
+Bowen family systems theory perspectives (pp. 315-336). 
+New York: Haworth Clinical Practice Press.
+Beaver, K., Luker, K., & Woods, S. (1999). Conducting research 
+with the terminally ill: Challenges and considerations. International Journal of Palliative Nursing, 5(1), 13-17. 
+Cain, H. I., Harkness, J. L., Smith, A. L., & Markowski, E. M. 
+(2003). Protecting persons in family therapy research: An 
+overview of ethical and regulatory standards. Journal of 
+Marital and Family Therapy, 29(1), 47-57. 
+de Melo-Martin, I., & Ho, A. (2008). Beyond informed consent: 
+The therapeutic misconception and trust. Journal of Medical Ethics, 34(3), 202-205. doi:10.1136/jme.2006.019406 
+Dickson-Swift, V., James, E. L., & Kippen, S. (2005). Do university ethics committees adequately protect public health 
+researchers? Australian New Zealand Journal of Public 
+Health, 29(6), 576-579. 
+Dickson-Swift, V., James, E. L., Kippen, S., & Liamputtong, P. 
+(2006). Blurring boundaries in qualitative health research on 
+sensitive topics. Qualitative Health Research, 16, 853-871. 
+doi:10.1177/1049732306287526
+Dickson-Swift, V., James, E. L., Kippen, S., & Liamputtong, P. 
+(2008). Risk to researchers in qualitative research on sensitive 
+topics: Issues and strategies. Qualitative Health Research, 
+18, 133-144. doi:10.1177/1049732307309007
+Dickson-Swift, V., James, E. L., & Liamputtong, P. (2008). 
+Undertaking sensitive research in the health and social 
+sciences: Managing boundaries, emotions and risks. Cambridge, MA: Cambridge University Press.
+Dyregrov, K. (2004). Bereaved parents experience of research 
+participation. Social Science and Medicine, 58, 391-400. 
+doi:10.1016/50277-9536(03)00205-3
+Etherington, K. (2005). Working with traumatic stories: 
+From transcriber to witness. International Journal of 
+Social Research Methodology, 10(2), 85-97. doi:10.1080/ 
+13645570701334001
+Gledhill, S. A., Abbey, J. B., & Schweitzer, R. E. (2008). Sampling methods: Methodological issues involved in the recruitment of older people into a study of sexuality. Australian 
+Journal of Advanced Nursing, 26(1), 84-94. 
+Goode, S. (2000). Researching a hard-to-access and vulnerable population: Some considerations on researching drug 
+and alcohol-using mothers. Sociological Research Online, 
+5(1). Retrieved from http://www.socresonline.org.uk/5/1/
+goode.html
+Goodrum, S., & Keys, J. L. (2007). Reflections on two studies of emotionally sensitive topics: Bereavement from 
+murder and abortion. International Journal of Social 
+Research Methodology, 10(4), 249-258. doi:10.1080/ 
+13645570701400976
+Hewitt, J. (2007). Ethical components of researcher-researched 
+relationships in qualitative interviewing. Qualitative Health 
+Research, 17, 1149-1159. doi:10.1177/1049732307308305
+Johnson, B., & Macleod Clarke, J. (2003). Collecting sensitive 
+data: The impact on researchers. Qualitative Health Research, 
+13, 421-434. doi:10.1177/1049732302250340
+Karnieli-Miller, O., Strier, R., & Pessach, L. (2009). Power relations in qualitative research. Qualitative Health Research, 
+19, 279-289. doi:10.1177/1049732308329306
+Kavanaugh, K., & Ayres, L. (1998). “Not as bad as it could have 
+been”: Assessing and mitigating harm during interviews on 
+sensitive topics. Research in Nursing and Health, 21(1), 
+91-97. doi:10.1002/(SICI)1098-240X(199802)
+Kavanaugh, K., Moro, T. T., & Mehendale, R. (2006). Enacting a 
+theory of caring to recruit and retain vulnerable participants 
+for sensitive research. Research in Nursing and Health, 
+29(3), 244-252. 
+Kitson, G. C., Clark, R. D., Rushforth, N. B., Brinich, P. M., 
+Sudak, H. S., & Zyzanski, S. J. (1996). Research on difficult 
+family topics: Helping new and experienced researchers cope 
+with research on loss. Family Relations, 45(2), 183-188. 
+Klever, P. (2003). Marital functioning and multigenerational 
+fusion and cutoff. In P. Titelman (Ed.), Emotional cutoff: 
+Bowen family systems theory perspectives (pp. 219-242). 
+New York: Haworth Clinical Practice Press.
+Lalor, J. G., Begley, C. M., & Devane, D. (2006). Exploring painful experiences: Impact of emotional narratives on members 
+of a qualitative research team. Journal of Advanced Nursing 
+56(6), 607-616. doi:10.1111/j.1365-2648.2006.04039.x
+Langford, D. R. (2000). Developing a safety protocol in qualitative research involving battered women. Qualitative Health 
+Research, 10, 133-142. doi:10.1177/104973200129118192
+LeBey, B. (2001). Family estrangements: How they begin, how to 
+mend them, how to cope with them. Atlanta, GA: Longstreet 
+Press.
+Lee, R. M. (1993). Doing research on sensitive topics. London: Sage.
+Lee, R. M., & Renzetti, C. M. (1993). The problems of 
+researching sensitive topics: An overview and introduction. In C. M. Renzetti & R. M. Lee (Eds.), Researching 
+sensitive topics (pp. 3-13). Newbury Park, CA: Sage.
+Levine, C. (2004). The concept of vulnerability in disaster 
+research. Journal of Traumatic Stress, 17(5), 395-402. 
+Lowes, L., & Gill, P. (2006). Participants’ experiences of being 
+interviewed about an emotive topic. Journal of Advanced Nursing, 55(5), 587-595. doi:10.1111/j.1365-2648.2006.03950.x
+Melrose, M. (2002). Labour pains: Some considerations on the 
+difficulties of researching juvenile prostitution. International 
+Journal of Social Research Methodology, 5(4), 333-351. 
+doi:10.1080/13645570110045963
+Miller, T., & Boulton, M. (2007). Changing constructions of 
+informed consent: Qualitative research and complex social 
+worlds. Social Science and Medicine, 65(11), 2199- 2211. 
+doi:10.1016/j.socscimed.2007.08.009
+National Health and Medical Research Council, Australian 
+Research Council, & Australian Vice-Chancellors’ Committee. (2007). National statement on ethical conduct in human 
+research. Canberra, Australia: Australian Government.
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 20131146 Qualitative Health Research 21(8)
+Priya, R. K. (2010). The research relationship as a facilitator 
+of remoralization and self-growth: Postearthquake suffering and healing. Qualitative Health Research, 20, 479-495. 
+doi:10.1177/1049732309360419
+Rager, K. B. (2005). Compassion stress and the qualitative 
+researcher. Qualitative Health Research, 15, 423-430. 
+doi:10.1177/1049732304272038
+Rogers, B. (2005). Research with protected populations—
+Vulnerable participants. AAOHN Journal, 53(4), 156-157. 
+Russell, C. (1999). Interviewing vulnerable old people: Ethical 
+and methodological implications of imagining our subjects. 
+Journal of Aging Studies, 13(4), 403-418. 
+Saleebey, D. (2009). The strengths perspective in social work
+(5th ed.). Boston: Pearson Education.
+Sampson, H., Bloor, M., & Fincham, B. (2008). A price worth 
+paying? Considering the ‘cost’ of reflexive research methods 
+and the feminist ways of ‘doing.’ Sociology, 42(5), 919-933. 
+doi:10.1177/0038038508094570
+Shaw, V. N. (2005). Research with participants in problem 
+experience: Challenges and strategies. Qualitative Health 
+Research, 15, 841-854. doi:10.1177/1049732305275639
+Sichel, M. (2004). Healing from family rifts: Ten steps to finding 
+peace after being cut off from a family member. New York: 
+McGraw Hill.
+Sin, C. H. (2005). Seeking informed consent: Reflection on 
+research practice. Sociology, 39(2), 277-294. doi:10.1177/ 
+003803850505039
+Singer, M., Mirhej, G., Hodge, D., Saleheen, H., Fisher, C. B., 
+& Mahadevan, M. (2008). Ethical issues in research with 
+Hispanic drug users: Participant perspectives in risks and 
+benefits. Journal of Drug Issues, 38(1), 351-372. 
+Smith, L. J. (2008). How ethical is ethical research? Recruiting 
+marginalized, vulnerable groups into health services research. 
+Journal of Advanced Nursing, 62(2), 248-257. doi:10.111/
+j.1365-2648.2007.04567.x
+Stevens, M., Lord, B. A., Proctor, M., Nagy, S., & O’Riordan, E. 
+(2010). Research with vulnerable families caring for children 
+with life-limiting conditions. Qualitative Health Research, 
+20, 496-505. doi:10.1177/1049732309356097
+Sucov, E. B. (2006). Fragmented families: Patterns of estrangement and reconciliation. Jerusalem, Israel: Southern Hills 
+Press.
+Tee, S. R., & Lathlean, J. A. (2004). The ethics of conducting 
+a co-operative inquiry with vulnerable people. Journal of 
+Advanced Nursing, 47(5), 536-543. 
+Teram, E., Schachter, C. L., & Stalker, C. A. (2005). The case 
+for integrating grounded theory and participatory action 
+research: Empowering clients to inform professional 
+practice. Qualitative Health Research, 15, 1129-1140. 
+doi:10.1177/1049732305275882
+Titelman, P. (2003). Emotional cutoff in Bowen family systems 
+theory: An overview. In P. Titelman (Ed.), Emotional cutoff: Bowen family systems theory perspectives (pp. 9-65). 
+New York: Haworth Clinical Practice Press.
+Volker, D. L. (2004). Methodological issues associated with 
+studying an illegal act: Assisted dying. Advances in Nursing 
+Science, 27(2), 117-128. 
+Warr, D. J. (2004). Stories in the flesh and voices in the head: 
+Reflections on the context and impact of research with disadvantaged populations. Qualitative Health Research, 14, 
+578-587. doi:10.1177/1049732303260449
+Wenger, G. C. (2002). Interviewing older people. In J. F. Gubrium 
+& J. A. Holstein (Eds.), Handbook of interview research: 
+Context and method. Thousand Oaks, CA: Sage.
+Wray, N., Markovic, M., & Manderson, L. (2007). “Researcher 
+saturation”: The impact of data triangulation and intensiveresearch practices on the researcher and qualitative research 
+process. Qualitative Health Research, 17, 1392-1402. 
+doi:10.1177/1049732307308308
+Zayas, L. H. (2009). Recruiting urban Latino adolescents 
+and their families: Challenges and lessons learned in suicide attempts research. Youth and Society, 40(4), 591-602. 
+doi:10.1177/0044118X08328590
+Bio
+Kylie Agllias, BSW, is a social work lecturer and doctoral candidate at the University of Newcastle, Newcastle, New South 
+Wales, Australia.
+Downloaded from qhr.sagepub.com at University of Newcastle on February 28, 2013

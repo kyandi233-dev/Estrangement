@@ -1,0 +1,959 @@
+ORIGINAL ARTICLE
+Parent–adult child estrangement in the United States
+by gender, race/ethnicity, and sexuality
+Rin Reczek1 | Lawrence Stacey1 | Mieke Beth Thomeer 2
+1
+Department of Sociology, The Ohio State
+University, Columbus, Ohio, USA
+2
+Department of Sociology, The University of
+Alabama at Birmingham, Birmingham,
+Alabama, USA
+Correspondence
+Rin Reczek, Department of Sociology, The
+Ohio State University, Columbus, OH 43210,
+USA.
+Email: reczek.2@osu.edu
+Funding information
+Eunice Kennedy Shriver National Institute of
+Child Health and Human Development,
+Grant/Award Number: P2CHD058484;
+National Institute on Aging, Grant/Award
+Number: R01AG069251
+Abstract
+Objective: To provide nationally representative estimates
+of parent–adult child estrangement.
+Background: Population-level research on parent–adult
+child estrangement is needed to understand the full range
+of family dynamics in the U.S.
+Methods: We estimate logistic regression models using
+data from the National Longitudinal Survey of Youth 1979
+and accompanying Child and Young Adult supplement to
+determine estimates of estrangement (and subsequent
+unestrangement) from mothers (N = 8495) and fathers
+(N = 8119) by children’s gender, race/ethnicity, and sexuality. We then estimate hazards of first estrangement from
+mothers (N = 7919) and fathers (N = 6410), adjusting for
+adult child’s and parents’ social and economic
+characteristics.
+Results: Six percent of respondents report a period of
+estrangement from mothers, with an average age of first
+maternal estrangement of 26 years old; 26% of respondents report estrangement from fathers, with an average
+age of first paternal estrangement of 23 years old. Results
+further show heterogeneity by gender, race/ethnicity, and
+sexuality; for example, daughters are less likely to be
+estranged from their mothers than are sons, Black adult
+children are less likely than White adult children to be
+estranged from their mothers but more likely to be
+estranged from fathers, and gay, lesbian, and bisexual
+adult children are more likely than heterosexuals to be
+estranged from fathers. The majority of estranged adult
+children become unestranged from mothers (81%) and
+fathers (69%) in subsequent waves.
+Conclusion: This study provides compelling new evidence
+on an overlooked aspect of intergenerational relationships,
+Received: 10 March 2022 Revised: 12 October 2022 Accepted: 1 November 2022
+DOI: 10.1111/jomf.12898
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and
+reproduction in any medium, provided the original work is properly cited.
+© 2022 The Authors. Journal of Marriage and Family published by Wiley Periodicals LLC on behalf of National Council on Family
+Relations.
+494 wileyonlinelibrary.com/journal/jomf J. Marriage Fam. 2023;85:494–517.concluding with insight into the structural forces that may
+unequally contribute to estrangement patterns.
+KEYWORDS
+conflict, family stress, intergenerational relationships, LGBTQ, parent–
+child relationships, race
+INTRODUCTION
+Parent–child relationships are often assumed to be of high quality and persistent (Blake, 2017;
+Swartz, 2009), with family theorists proposing that intergenerational relationships are “virtually
+indissoluble” (Pillemer et al., 2007, p. 786) due to strong socio-cultural norms and economic
+interdependence (Perales & Huang, 2020; Reczek & Bosley-Smith, 2022). Yet, recent evidence
+shows that some parents and adult children do dissolve their relationships and become
+estranged, a concept defined as either no contact at all or as limited contact with poor relationship quality (for a review, see Blake, 2017; Scharp, 2019). A growing scientific consensus is
+building—but has yet to be reached—regarding the proportion of parent–adult child estrangement in the U.S. at the population level (Blake, 2017; Conti & Ryan, 2013; Pillemer, 2020).
+Recent research provides important insight into intergenerational estrangement, but this
+body of work is limited in several ways. First, studies often rely on retrospective reporting of
+estrangement or have only one wave of quantitative or qualitative data. As such, past work
+does not provide nationally representative estimates of estrangement prevalence and timing,
+nor does it detail the prevalence of subsequent “unestrangement” (for a review, see
+Blake, 2017). Second, past work focuses on narrow life course periods (e.g., adolescence, early
+adulthood, later life), preventing a complete view of estrangement timing and persistence across
+the life course (Agllias, 2013, 2018; Hartnett et al., 2018). Finally, while research has begun to
+detail the gender, race/ethnicity, and sexuality dynamics of estrangement (e.g., Pillemer, 2020),
+how estrangement varies across demographic characteristics has not been fully detailed.
+We address each of these limitations with the aim to provide family scholars a populationlevel profile of which parent–adult child ties experience estrangement. We use dyadic data from
+the National Longitudinal Survey of Youth 1979 and accompanying Child and Young Adult
+supplement to determine estimates of estrangement from mothers and fathers among children
+born to a nationally representative cohort of midlife women in the U.S. (born between 1957
+and 1964). We leverage these linked longitudinal panel data to examine adult children’s average
+age of first estrangement, whether paternal and maternal estrangement varies across children’s
+gender, race/ethnicity, and sexuality, and whether children reconcile their relationships with
+parents in subsequent waves. In doing so, this paper provides new evidence on the socioeconomic and demographic characteristics associated with the dissolution (and resolution) of the
+parent–adult child relationship, and further theorizes the structural and socio-cultural factors
+that may shape patterns of parent–adult child estrangement in the United States.
+BACKGROUND
+The intergenerational solidarity–conflict paradigm theorizes that the parent–adult child tie is
+highly solidarious, typified by high degrees of contact (e.g., most report twice a week/100 days
+a year of contact, Fingerman et al., 2020a), close residential proximity (Choi et al., 2020), and
+high levels of emotional closeness (Levitt et al., 2007; Lowenstein, 2007). This paradigm further
+suggests that most parent–adult child relationships also have dimensions of conflict (Fingerman
+et al., 2020a), which are fueled by disagreements on a variety of topics including finances,
+PARENT–ADULT CHILD ESTRANGEMENT 495
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensepolitics, and life events. These conflicts can lead to a reduction in closeness and contact—so
+much so that the parent–child tie can become estranged (Blake, 2017). Further, a life course
+framework (Bucx et al., 2008; Elder et al., 2003) calls attention to how the dynamics of the
+parent–adult child tie likely vary significantly by the age of the child and the parent, and
+further suggests that children and parents may move in and out of estrangement as both
+generations age. Using intergenerational solidarity–conflict and life course frameworks, we
+discuss what is known about parent–adult child estrangement prevalence and timing,
+followed by a discussion of how estrangement patterns may differ by parental gender, and
+the gender, race/ethnicity, and sexuality of the child. Finally, we discuss what is known
+about patterns of unestrangement (i.e., re-entering the relationship after a period of
+estrangement).
+Estrangement prevalence, timing, and life course factors
+Prevalence
+A growing and vibrant body of work has begun to explore the prevalence of estrangement in
+the parent–adult child relationship. Inconsistent prevalence estimates to date are due to a
+lack of longitudinal population-based data and inconsistencies in the measurement of
+estrangement. Two key studies focus on measures of contact to identify estrangement. Conti
+(2015) surveyed 345 primarily White U.S. university students to measure communication
+between family members for more than 30 days; this study found that 8% of students had
+no contact with their fathers and 1% had no contact with their mothers during the 30-day
+period (also see Conti & Ryan, 2013). Hartnett et al. (2018) used a national sample of young
+to mid-life adults aged 25–32 to demonstrate that 20% of this age group lacked contact with
+a father figure (due to estrangement, death, divorce, incarceration, and/or the respondent
+never had or does not see one as a father figure), while 6.5% lacked contact with a mother
+figure, primarily due to maternal death. While not technically measuring estrangement, a
+concept that excludes parental death and never having a parent figure, this study provides
+important information regarding low intergenerational solidarity among this specific age
+group. Other studies use a “direct” measure of estrangement by relying on self-reports of
+estrangement from family members. In a web-based retrospective survey of 1340 Americans, Pillemer (2020) estimated that of 10% of Americans identified themselves as estranged
+from a parent or child at the time of the survey. Although important, the data are retrospective and cross-sectional, and direct measures may underestimate the prevalence of estrangement due to social desirability bias (Reczek & Bosley-Smith, 2022).
+Still others—as we do in the present study—advocate for a more inclusive measure of
+estrangement, which accounts for both contact and closeness. We argue that a measure that
+takes into account contact and quality is more appropriate because some family members may
+not have a choice but to have contact due to geographic immobility and community co-integration. Gilligan et al. (2015) used a representative sample of the Boston Metropolitan area in their
+study of 556 mother–child ties to look at estrangement prevalence and showed that, from the
+perspective of the later-life (ages 65–75) mother, 11.5% of mother–child ties were estranged,
+measured as (1) having no contact in the previous year or (2) less than monthly contact and
+scoring low on relationship quality. In one of the first national population-based studies of
+estrangement in Germany, Becker and Hank (2022) used a similar measure as Gilligan and colleagues and analyzed 10 waves of longitudinal panel data with adult children (ages 18–48) from
+the German Family Panel; they found 20% of German adult children reported any period of
+estrangement from fathers and 9% reported any period of estrangement from mothers over the
+period of a decade.
+496 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseTiming
+Life course theory (Elder et al., 2003) points to how different life course moments may shape
+the timing of estrangement from parents (Bucx et al., 2008; Scharp & Dorrance Hall, 2019). In
+line with life course theory, the transition to young adulthood is among the most volatile
+periods in the parent–child tie, with parent–adult child relationships seeing a reduction in both
+contact (Fang et al., 2021; Ward et al., 2014) and closeness (Parra et al., 2015; Whiteman
+et al., 2011). However, few studies test whether there are high rates of estrangement during this
+transitional period. To parse age at first estrangement, Kim (2006) used three waves of longitudinal panel data from the National Longitudinal Study of Adolescent to Adult Health
+(AddHealth) data, containing 11,321 emerging adults (ages 12–18 at Wave I and ages 19–25 at
+Wave III). Kim (2006) found that younger adult children (e.g., those in emerging adulthood,
+18–21) in the sample were more likely to be estranged than slightly older adult children
+(e.g., young adults ages 21–25). However, this study is limited in that it does not examine
+estrangement beyond age 25. The study of estrangement in Germany by Becker and Hank
+(2022) showed that adult child respondents had an average estrangement age of 34 years old.
+Few U.S. studies include the entire young and mid-adult period or test when age at first
+estrangement occurs, and the present study fills this gap.
+Life course factors
+Building on the life course framework, especially the notion of “linked lives” (Carr, 2018), we
+adjust for characteristics of the adult child, mother, and father within our models as each person’s life experiences and background likely contributes to the overall risk of estrangement from
+the child’s perspective. First, in line with insights from both intergenerational solidarity–conflict
+and life course perspectives, adult children’s life course patterns, and events are associated with
+relationship quality and patterns of coresidence with parents (Ma & Wen, 2016; Stee, 2022),
+thus, these factors likely play a role in the prevalence and timing of estrangement. Adult children who are married typically have lower levels of intergenerational solidarity than those who
+are unmarried (Bucx et al., 2012; Swartz et al., 2011; Ward et al., 2014), in part because marriage is a “greedy institution” that takes time and resources away from other social ties
+(Sarkisian & Gerstel, 2008). As such married adult children may have an increased risk of
+estrangement relative to their unmarried counterparts (Blake, 2017; Coleman, 2020;
+Pillemer, 2020). In contrast, an adult child being a parent may be protective against estrangement, as adult children who are parents report more contact with and support from their parents, and parents in turn may have greater incentive to keep positive and intact relationships
+with their children to play a role in the lives of their grandchildren (Bucx et al., 2012;
+Furstenberg Jr et al., 2005; Mutchler & Baker, 2009; Ward et al., 2014). However, if a parent–
+adult child tie is conflictual, adult children may limit grandparental contact (Avieli &
+Levy, 2022). Further, an adult child’s higher educational attainment and full-time employment
+status may be associated with increased estrangement, as higher socioeconomic status may
+reduce the financial reasons to maintain the tie given that children no longer need financial help
+from parents (Swartz et al., 2011). Alternatively, higher socioeconomic achievement of the adult
+child may suggest lower odds of estrangement as more financial resources have been shown to
+reduce relational conflict and tension (Stee, 2022).
+Parents’ life course factors may also matter in estrangement prevalence and timing. First,
+parental co-residence and marital histories likely influence intergenerational estrangement
+(Coleman, 2020; Kalmijn, 2015a, 2015b; Pillemer, 2020), as parents’ consistently intact marital
+and residential union is related to better parent–child relationship quality and thus likely lower
+rates of estrangement (Kalmijn, 2015a, 2015b; Levitt et al., 2007; Ward et al., 2014). Parents’
+PARENT–ADULT CHILD ESTRANGEMENT 497
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseeducational attainment and employment status are likely important in estrangement patterns,
+although exactly how is not clear. Some research suggests that lower parental education and
+income are related to harsher discipline practices and less parent–child communication in adolescence (Bradley & Corwyn, 2002), which may lead to lower relationship quality in adulthood.
+Further, it may be that parents having more resources decreases strain and conflict (Napolitano
+et al., 2020; Stee, 2022), and in turn perhaps lower estrangement. Finally, because maternal age
+at birth is associated with a host of outcomes for both mothers and children (e.g., Addo
+et al., 2016), maternal age at the child’s birth may be related to estrangement, although the
+direction is not clear from past work and parental age at birth is much less studied.
+How estrangement varies across gender, race/ethnicity, and sexuality
+Gender of parent and child
+Intergenerational solidarity–conflict and life course frameworks further posit that the quality of
+the parent–adult child tie is shaped by demographic characteristics of gender, race/ethnicity,
+and sexuality and their corollaries sexism, racism, and homo/biphobia. In terms of gender of
+the parent, previous studies suggest that adult children are more likely to be estranged from
+fathers than mothers (Becker & Hank, 2022; Fingerman et al., 2020b; Kim, 2006). Mothers are
+more often the primary caregivers for their young children and as such are much more likely to
+have higher rates of coresidence, intensive caregiving, and hours spent with children
+(Amato, 2000; Collins, 2016; Perälä-Littunen, 2007). Fathers are more likely than mothers to
+be non-residential and have less daily contact when children are young (U.S. Census
+Bureau, 2014), and distinctive gendered norms circumscribe opportunities to be an involved
+father (Eggebeen, 2002; Randals, 2020). These gendered dynamics carry over into a child’s
+adulthood, possibly shaping estrangement patterns. Further, parental divorce is a predictor of
+less frequent contact and higher conflict levels between adult children and fathers relative to
+mothers (Becker & Hank, 2022; Kalmijn, 2015a, 2015b) and is suggestive of more paternal, relative to maternal, estrangement.
+We also expect differences in estrangement based on the gender of the adult child, with past
+research indicating that sons are more likely to be estranged from parents—especially
+mothers—than daughters (Blake, 2017; Coleman, 20,220; Pillemer, 2020). Children’s, especially
+daughter’s, closer connection to mothers relates to societal expectations of women as
+“kin-keepers” which promotes daughter’s regular contact, family maintenance, kin work, and
+“peacekeeping” with family members, while also stigmatizing daughters who terminate contact
+with parents (Reczek & Bosley-Smith, 2021). It may also be that sons are more likely to stay
+connected to their fathers due to same-gender solidarity (Levitt et al., 2007), a hypothesis
+supported by recent German panel study evidence, which found that daughters were slightly
+more likely to be estranged from their fathers than were sons (Becker & Hank, 2022).
+Race/ethnicity
+Due to historical and contemporary structural and institutional racism as well as different cultural norms and expectations, family patterns are racialized in the U.S. today (Chatters
+et al., 2022; Cross et al., 2022). Black adults are theorized to be more deeply connected to their
+mothers (Ackert & Wilke, 2021; Bailey-Fakhoury, 2017; Collins, 1987; Dow, 2015), and Latine
+people are theorized to adhere to norms of “familism,” which stipulate stronger social norms
+and obligations of intergenerational connection, than White people (Acosta, 2013;
+Schwartz, 2007). Supporting this point, empirical work shows Black and Latine individuals
+498 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensehave higher rates of coresidence with their parents and a greater degree of contact than White
+people (Goldman & Cornwell, 2018; Sarkisian & Gerstel, 2012). Black and Latine families also
+experience more interpersonal strains due to multiple types of racism (e.g., vicarious, institutional) that may impact fatherhood in particular via the mass incarceration of Black men, Black
+men’s lower wages, and educational access due to systemic economic oppression (relative to
+White men), and the resulting higher levels of non-residential fatherhood (Alexander, 2012;
+Mauer & King, 2007; Perry & Bright, 2012; Roberts, 2003; Williams & Perry, 2019). As such,
+we hypothesize that White adult children will have higher rates of estrangement from mothers,
+but lower rates of paternal estrangement, compared to Black and Latine adult children.
+Sexuality
+Lesbian, gay, and bisexual (LGB) adult children likely experience a heightened risk of estrangement from parents compared to heterosexual children. A child’s sexual minority identity has
+been shown to be associated with negative interactions, lower solidarity, and less contact with
+parents, especially fathers (Montano et al., 2018; Needham & Austin, 2010; Reczek, 2014; Van
+Bergen et al., 2021). LGB people appear to have fewer family contacts and confidants than heterosexuals (Dewaele et al., 2011; Fischer, 2022), report significant effort needed to maintain ties
+with parents (Bosley-Smith & Reczek, 2022), and tend to rank social support from friends as
+more consistent and more important than support from family (Graham & Barnow, 2013;
+Lyons et al., 2013). Further, gay and lesbian individuals have greater geographic distance from
+parents relative to other sexual identity groups, suggesting less secure ties (Levine, 2022). Given
+this large body of work, it is likely that LGB adults are more likely to experience estrangement
+from parents than heterosexual children, and this may be especially true for the paternal tie
+given research showing that fathers are more likely to have homophobic reactions to their children than mothers (Bucher, 2014; Stacey, 2021; Stacey & Padavic, 2021).
+Prevalence of subsequent unestrangement
+Although previous studies focus on estrangement patterns, our life course focus draws attention to
+the need to consider estrangement as a dynamic experience that can end (e.g., unestrangement).
+Becker and Hank (2022) showed in Germany that most people who reported estrangement experienced only one acute period of estrangement (across a 10-year period), suggesting that estrangement is both temporary and not repeated. Agllias (2013) used qualitative data to show how parents
+often pressure estranged ties into reconciling, while other studies showed an “off again, on again”
+pattern of estrangement (Reczek & Bosley-Smith, 2022; Scharp & Dorrance Hall, 2019). However,
+still other research demonstrates that at least some estranged ties were maintained for decades (see
+Blake, 2017). The present study is among the first to comprehensively test whether estrangement
+persists over time or if people become “unestranged” at the population-level in the U.S. in ways that
+differ across sociodemographic characteristics.
+METHODS
+We use linked mother–child data from the National Longitudinal Survey of Youth 1979
+(NLSY79) and the Child and Young Adult supplement (NLSY79-CYA) to examine the prevalence of estrangement among children and parents and to understand variation by gender, race/
+ethnicity, and sexuality. The NLSY79 is a nationally representative longitudinal cohort study
+of 12,686 men and women aged 14–22 in 1979; the NLSY79-CYA is comprised of children
+PARENT–ADULT CHILD ESTRANGEMENT 499
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseborn to the original women in the NLSY79. Data from the NLSY79 were collected from
+respondents annually from 1979 to 1994, and biennially afterward, with 2018 being the most
+recent wave of data collection. Starting in 1994, children ages 15 and older were eligible for the
+Young Adult interview, which collected important data on parent–child relationship contact
+and closeness. The NLSY79 contains a rich array of data on family background, parenting,
+intergenerational relationships, and health, in addition to other topics, making it suitable to
+provide population-level estimates of intergenerational estrangement.
+As of 2018, 8585 children of the NLSY79 mothers had completed the young adult interview
+and had been observed at age 15 or later (ages 15–46 in 2018). Interviews occurred biennially
+throughout the entire study period, but starting in 2010, adult children over age 30 were interviewed only every 4 years, or every other wave, which could mean that we underestimate older
+adult children’s estrangement and unestrangement from mothers and fathers. From the total
+sample size of 8585 children, we arrived at our analytic sample of 8495 mother–child relationships and 8119 father–child relationships by excluding 90 individuals who did not report on
+contact with or closeness to their mother and 466 individuals who did not report on contact
+with or closeness to their father.
+Measures
+Construction of estrangement indicator
+From 1994 to 2018, across 13 waves of data collection, adult children reported on various indicators of parent–child contact and closeness. Following Gilligan et al. (2015) and Becker and
+Hank (2022) approach to construct our measure of estrangement, we construct our lifetime
+measure of estrangement (0 = not estranged; 1 = estranged) from the respondent’s mother and
+father from three variables at each wave: how often respondents see their mother and father
+(not at all, about once a year or less, several times a year, about once a month, two or three
+times a month, once a week, several times a week, or every day); how often respondents talk to
+their mother and father via telephone, card, letter, e-mail, Skype, or text message (not at all,
+about once a year or less, several times a year, about once a month, two or three times a month,
+once a week, several times a week, or every day); and how close the child feels toward their
+mother and father (not very close, fairly close, quite close, or extremely close). The first two of
+these variables depend on detailed living arrangement indicators asked at each wave. Respondents were categorized as being estranged from their mother or father if they reported (1) seeing
+them “not at all” or “about once a year or less” and talking to them “not at all” or “about once
+a year or less” regardless of the closeness to each parent they reported; or (2) seeing them “about
+once a year or less” or “several times a year,” talking to them “about once a year or less” or
+“several times a year,” and being “not very close” or “fairly close” to their parent. Respondents
+were categorized as not estranged when reporting other configurations of seeing and/or talking
+to the parent with more frequency (i.e., several times a year or more), greater levels of closeness,
+or residing with the parent.
+Measures of parent–child contact and closeness were asked about mothers and fathers separately. To be included in our estrangement indicator, respondents must have reported on contact and closeness with a living parent in at least one wave; in the case of parental death, if a
+respondent reported contact and closeness with a parent prior to their death, they are included
+in the analytic sample. Therefore, this measure is inclusive of a relationship to any living parent
+at any wave. We measure estrangement inclusive of measures of “seeing” parents and “talking”
+to parents because one may live geographically far from parents or not be able to visit for various reasons (e.g., health, transportation) and thus not see a parent in person, but still talk with
+a parent regularly; in this case, the respondent would not be estranged. Consistent with Gilligan
+500 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseet al. (2015) and Becker and Hank (2022), we include people who may still “see” or “talk” to
+their parent (although not very often) as being estranged if they also reported low levels of
+closeness to account for people who are geographically close and thus are more limited in their
+ability to avoid seeing their mother or father. For example, it may be that because most adult
+children live geographically close to a parent, even very bad relationships that have little emotional closeness may still experience physical proximity—be it at an extended family event or in
+a common, close geographic location (e.g., church). Therefore, we take the approach of including people who may still see and/or talk to a parent but also report very low relationship closeness as “estranged.” We also perform supplemental analyses with a more conservative
+measurement of estrangement based solely on minimal parent–child contact and not on closeness; we provide those results in Tables S1–S3. Overall, although estimates of prevalence are
+smaller using the more conservative measure of estrangement, variations by gender of child and
+parent, race/ethnicity of child, sexuality of child, and age at first estrangement remain robust to
+this alternative specification of estrangement.
+For unestrangement, we considered only the sample of people who had experienced
+estrangement who were also in at least one subsequent wave of the sample (N = 448 for maternal sample, N = 2258 for paternal sample). We then identified whether they were classified as
+estranged in all subsequent waves or became unestranged (i.e., categorized as not estranged
+using operationalization discussed above, such as seeing and/or talking to parents several times
+a year or more: 0 = stays estranged, 1 = becomes unestranged). Given that measuring
+unestrangement required that respondents be in the sample for at least one additional wave
+after first categorized as estranged, this is likely an underestimation of unestrangement if adult
+children who experienced estrangement were less likely to participate in subsequent rounds of
+data collection.
+Other measures
+Gender
+Our measure of gender is reliant on self-reported “sex,” treated as a time-invariant variable, and
+distinguishes between “males” and “females.” We use the more commonly accepted social language to convey gender even as we recognize these are not necessarily congruent: “man/son/
+father” and “woman/daughter/mother.”
+Race/ethnicity
+Race/ethnicity is treated as a time-invariant factor. The young adults’ racial/ethnic identity
+was constructed from the racial/ethnic measure at their most recent wave of data collection
+for which they were present. The racial/ethnic identity measures include the following
+response categories: (1) White; (2) Black; (3) Asian; (4) Native Hawaiian or Pacific Islander;
+(5) American Indian or Alaska Native; (6) Other; (7) More than one race; and (8) Latine
+(encompassing Hispanic, Latino, and Latina). From these eight categories, we constructed a
+race/ethnicity variable categorizing respondents as non-Latine White, non-Latine Black,
+Latine, non-Latine “Other”, or as non-Latine multiracial. We categorized those who identified as Asian, Native Hawaiian or Pacific Islander, American Indian or Alaska Native, or
+identified with “Other” race to belong to the non-Latine “Other” race category, which was
+done to ensure a sufficient sample size of this category.
+Sexual identity
+Sexual identity is treated as time-invariant, as it was asked only in the 2018 wave. Respondents
+were asked, “Which of the following best represents how you think of yourself?” Response categories included, “lesbian or gay,”“straight,”“bisexual,” or “something else.” We dropped the
+PARENT–ADULT CHILD ESTRANGEMENT 501
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License56 individuals who identified as “something else” from analyses because the small sample sizes
+preclude meaningful analyses and it is likely a highly heterogenous group of people (Goldberg
+et al., 2020). Because sexuality was only asked in one wave and not all the adult children were
+present for that round of data collection, the sample sizes for models including sexuality and
+predicting estrangement from mothers is 4776 and 4575 for models predicting estrangement
+from fathers.
+Covariates
+All models adjusted for respondent’s gender, race/ethnicity, and birth year. We included only
+these covariates in our initials model because our goal is to provide an overview of the prevalence of estrangement in the most general terms. Hazard models (described below) accounted
+for a full range of covariates. For children’s characteristics, we included educational attainment
+(less than high school as reference, high school, some college, and college), employment status
+(not employed as reference, part-time employed, full-time employed), marital status (never married as reference, married, previously married, and cohabiting), and parental status (no children
+as reference and any children). For mother’s and father’s characteristics (respectively, in separate models), we accounted for parental birth year, whether mother and father reside together,
+parental education (less than high school as reference, high school, some college, college), parental employment status (not employed as reference and any employment), and mother and father’s
+marital history (parents married when respondent born and still married as reference, parents
+married when respondent born but later divorced, parents never married). Child characteristics
+were all time-varying, as were whether mother and father reside together and parental employment status.
+Analyses
+We first examined the prevalence of estrangement and unestrangement from mothers and
+fathers and examined heterogeneity by gender, race/ethnicity, and sexuality. We conducted chisquare tests to examine whether there were significant gender, race/ethnicity, and sexuality differences for each group. We then used logistic regressions to estimate the associations between
+gender, race/ethnicity, and sexuality and odds of estrangement from mothers and estrangement
+from fathers, adjusting for birth year of child. Because of the missing data on the sexuality variable, only asked in 2018, estimates are shown in full sample first without sexuality, then in
+smaller subsample with sexuality.
+Next, to estimate prevalence of estranged respondents becoming “unestranged” at a future
+point of time, we repeated these analyses with the subsample of respondents who were
+estranged at one wave and then remained in the sample for at least one additional wave, estimating associations between the sociodemographic factors and “unestrangement.” Because our
+goal in these initial analyses is to describe the general patterns, we again do not include additional covariates beyond gender, race/ethnicity, sexuality, and birth year.
+Finally, to estimate age at first estrangement, we used Cox’s proportional hazard regression models to estimate hazard ratios along with 95% confidence intervals. For these
+models, we only included respondents who were in at least two waves, and this is reflected
+in the smaller sample size for this portion of the sample (N = 7919 for full maternal sample
+and N = 6410 for full paternal sample). These models estimate the incremental risk of an
+event occurring, such that each respondent’s hazard is a multiplicative replica of the baseline hazard according to the respondent’s own covariates (Cox, 1972). Cox’s proportional
+hazard models are appropriate when the precise parametric form of the association of the
+hazard with time is not known or not of main interest to the analysis (Allison, 1984), as in
+our analysis. They are also appropriate for discrete data, as in our case, when an event
+502 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License(i.e., first estrangement) is only observed at discrete moments. Age (estimated as every other
+year due to the structure of the data) was our analytic unit of time (from age 15 until
+estrangement occurs or a censoring event). Respondents were included in models as at risk
+when they were at least age 15 years. Respondents who were never estranged throughout
+the study period were included in the first set of models and right censored in the analysis.
+We examined model fit statistics and concluded that the semiparametric models produced
+more efficient estimates than the parametric hazard models, although parametric models
+found statistically similar results. Additionally, using Schoenfeld residuals, we identified
+that the proportional-hazards assumption was not violated (Schoenfeld, 1982). We handled
+ties with the Breslow method. Model 1 for these analyses adjusted only for birth year, gender, and race/ethnicity, in line with our initial logistic regression models. In Model 2, we
+added additional adult child characteristics and mother or father characteristics (depending
+on whether modeling mother or father estrangement), with both set of variables described
+above. In supplementary analysis (data not shown), we adjusted for child and parental variables separately, but this led to few significant differences. We also repeated these analyses
+with the subsample of respondents with sexuality data (N = 4483 for maternal sample and
+N = 3737 for the full paternal sample).
+We used listwise deletion to deal with most missing values. However, multiple imputation
+was used for paternal age when child was 18 due to the high number of missingness for this variable. We also included a missing flag for parental education, as paternal education also had a
+high degree of missingness. For all analyses, we weighted the data using the NLSY79-CYA custom longitudinal weights, using the most recently available data from 2018 (National Longitudinal Surveys, U.S. Bureau of Labor Statistics).
+RESULTS
+Table 1 shows descriptive statistics across gender, race/ethnicity, sexuality, and birth year by
+estrangement from mothers and fathers. Approximately 6.3% of respondents reported an
+estranged relationship with their mother at least once over the study period, compared to about
+26.0% who reported estrangement from fathers. Further, these descriptive results, together with
+significance tests, clearly show that estrangement from parents is gendered and racialized. First,
+for gender, women reported higher rates of estrangement from their fathers compared to men,
+with 27.7% of daughters being estranged from their fathers compared to only 24.3% of men,
+but there was no statistical difference in estrangement from mothers by gender of the child.
+Regarding race/ethnicity, only multiracial adult children reported lower rates of estrangement
+from mothers than White respondents. Regarding father estrangement, Black, Latine, and
+“Other” race respondents reported higher rates of estrangement from fathers relative to White
+respondents, and the opposite trend was observed for multiracial respondents. With sexuality,
+gay/lesbian (32.1%) and bisexual (36.3%) adult children were more likely to be estranged from
+fathers than were heterosexual (21.7%) adult children, but there was no difference in estrangement from mothers by sexual identity of child.
+We show logistic regression results in Table 2, adjusting for gender, race/ethnicity, and birth
+year. The first three columns of Table 2 show coefficients and odds ratios for estrangement
+from mothers. Black respondents were 27% less likely to report estrangement from their
+mothers than were White respondents (p < .01), but there was no significant difference in maternal estrangement for White respondents compared to other groups. Pairwise comparisons demonstrated that Black respondents were also less likely to report maternal estrangement than
+Latine respondents. There was no observed difference in maternal estrangement for men compared to women. In terms of estrangement from fathers, Table 2 shows that women were 22%
+more likely to report estrangement from their fathers than were men (p < .01), whereas Black
+PARENT–ADULT CHILD ESTRANGEMENT 503
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseadult children had more than three times higher odds of being estranged from fathers than
+White adult children (p < .001) and Latine respondents were nearly 80% more likely to be
+estranged from fathers than were White respondents (p < .001).
+TABLE 1 Prevalence estimates of parent–child estrangement by gender, race/ethnicity, sexual identity, and birth
+year of child
+Mother Father
+Not estranged Estranged Not estranged Estranged
+%/Mean (SD) %/Mean (SD) %/Mean (SD) %/Mean (SD)
+Gender
+Man (ref ) 93.30 6.70 75.67 24.33
+Woman 94.12 5.88 72.26 27.74**
+Race/ethnicity
+White (ref ) 92.88 7.12 78.33 21.67
+Black 93.15 6.85 50.51 49.49***
+Latine 92.09 7.91 66.55 33.45***
+Other 92.48 7.52 69.41 30.59*
+Multiracial 96.06 3.94*** 85.45 14.55***
+Sexuality
+Heterosexual (ref ) 94.53 5.47 78.32 21.68
+Gay/lesbian 94.70 5.30 67.93 32.07*
+Bisexual 93.99 6.01 63.68 36.32***
+Birth year 1988.26 (6.35) 1983.95*** (5.87) 1989.12 (5.91) 1984.94*** (6.65)
+Note:*p < .05; **p < .01; ***p < .001. Mother n = 8495. Father n = 8119. Estimates are weighted. Sexual identity was only asked in
+2018, so sample sizes vary relative to other variables: Mother n = 4776 and Father n = 4575. Source: NLSY79 Child and Young Adult
+Supplement.
+TABLE 2 Logistic regression results predicting estrangement from mothers and fathers by gender and race/
+ethnicity
+Mother Father
+B SE B ORa B (SE) SE B OR
+Gender (man: reference)
+Woman 0.13 0.10 0.88 0.20** 0.06 1.22
+Race/ethnicity (White:reference)
+Black 0.31** 0.12 0.73 1.12*** 0.07 3.07
+Latine 0.07 0.13 1.07 0.58*** 0.08 1.79
+Other 0.07 0.36 0.94 0.42 0.22 1.52
+Multiracial 0.12 0.17 0.89 0.12 0.1 0.89
+Birth year 0.11 0.01 0.89 0.09*** 0.01 0.91
+Constant 223.71 183.88
+F 30.6 125.89
+df 8494 8118
+N 8495 8119
+Note:*p < .05; **p < .01; ***p < .001. Estimates are weighted. Source: NLSY79 Child and Young Adult Supplement. a
+Odds ratios.
+504 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseTable 3 shows logistic regression results predicting estrangement from mothers and fathers
+with sexuality, also adjusting for gender, race/ethnicity, and birth year. Table 3 Column 1 demonstrates that no statistically significant differences by sexuality were observed in the odds of
+estrangement from mothers. Table 3 Column 4 shows that gay/lesbian individuals were 86%
+more likely to report estrangement from fathers than heterosexuals (p < .01), while bisexuals
+were nearly three times as likely to report an estranged relationship from fathers (p < .001).
+Unestrangement
+Table S4 shows bivariate differences in unestrangement among adult children who reported
+estrangement at least once and who were observed in subsequent waves. Among those who
+become estranged from mothers, the vast majority became unestranged (81.3%), and among
+those reporting estrangement from fathers, 68.6% became unestranged. Table 4, presented
+below showing logistic regression results, indicates that there are no sociodemographic differences by gender, race/ethnicity, or birth year in the likelihood of subsequent unestrangement.
+Put another way, while there are important sociodemographic differences in the occurrence of
+parental estrangement by gender and race/ethnicity (and sexuality, as shown in Table 3), there
+were no significant sociodemographic patterns in who became unestranged among those who
+experienced parental estrangement.
+Hazard models
+We turn next to hazard models in Table 5, which focus on estimating hazard ratios of estrangement across the sample period. Descriptive statistics for variables used in these models,
+TABLE 3 Logistic regression results predicting estrangement from mothers and fathers by sexuality
+Mother Father
+B SE B ORa B (SE) SE B OR
+Sexual identity (heterosexual: reference)
+Gay/lesbian 0.09 0.44 1.09 0.62** 0.22 1.86
+Bisexual 0.42 0.37 1.52 1.04*** 0.23 2.82
+Gender (man: reference)
+Woman 0.09 0.14 0.92 0.15 0.08 1.16
+Race/ethnicity (White: reference)
+Black 0.37* 0.17 0.69 1.06*** 0.10 2.89
+Latine 0.08 0.21 1.08 0.53*** 0.12 1.71
+Other 0.04 0.49 0.96 0.32 0.33 1.38
+Multiracial 0.04 0.21 0.96 0.17 0.13 0.84
+Birth year 0.12*** 0.01 0.88 0.10*** 0.01 0.90
+Constant 241.78*** 202.10***
+F 16.59 55.54
+df 4775 4574
+N 4776 4575
+Note:*p < .05; **p < .01; ***p < .001. Estimates are weighted. Source: NLSY79 Child and Young Adult Supplement. a
+Odds ratios.
+PARENT–ADULT CHILD ESTRANGEMENT 505
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensestratified by whether ever estranged or not, are shown in Table S5. The mean respondent age at
+first estrangement from mothers was 25.89 years. In the baseline model (Table 5, Model 1) for
+maternal estrangement, in line with the logistic regression results, we show that Black respondents were less likely to be estranged from mothers relative to White respondents (HR = 0.73,
+p < .01). When we adjust for children’s and mother’s covariates in Model 2, we see the same
+general patterns as observed in the baseline models, with one exception. Notably, in the fully
+adjusted models, daughters had lower hazards of maternal estrangement compared to sons
+(HR = 0.74, p < .01), suggesting a suppressor effect. Adjusting for covariates provides insight
+into how the adult children’s and their mother’s characteristics (beyond gender, race/ethnicity,
+and birth year) are associated with hazards of maternal estrangement. Considering child’s
+characteristics, full-time employment and part-time employment were both associated with a
+lower risk of estrangement (HR = 0.64 and 0.77, respectively, p < .05). At the same time, an
+adult child being previously married was associated with a greater hazard of maternal
+estrangement compared to being never married (HR = 1.60, p < .05). Adult children’s educational attainment and parental status were not associated with the hazard of maternal
+estrangement. Considering maternal characteristics, respondents with mothers who are older
+when the respondent is 18 had lower hazards of estrangement (HR = 0.91, p < .001), as did
+respondents whose mothers are full-time employed (HR = 0.78, p < .05) and part-time
+employed (HR = 0.64, p < .05) as compared to those not employed and whose mothers and
+fathers live together (HR = 0.38, p < .001).
+Turning to Table 5 Models 3 and 4, which estimate hazards of paternal estrangement, the
+baseline model (Model 3) again shows a similar pattern of results as the logistic regression
+tables. The mean age of the first estrangement from fathers was 23.17 years old. Consistent with
+the logistic regression results, daughters had a higher hazard of paternal estrangement relative
+to sons (HR = 1.15, p < .05), and Black respondents, Latine respondents, and respondents with
+other racial/ethnic identities had higher hazards of paternal estrangement compared White
+respondents (HR = 2.25, 1.62, and 1.61, respectively). Adjusting for adult children’s and
+fathers’ characteristics (Model 4) reduced the hazards of paternal estrangements for women
+compared to men and for other race respondents compared to White respondents to
+TABLE 4 Logistic regression results predicting unestrangement between mothers and fathers
+Mother Father
+B SE B ORa B (SE) SE B OR
+Gender (man: reference)
+Woman 0.17 0.29 1.18 0.13 0.11 1.14
+Race/ethnicity (White: reference)
+Black 0.57 0.39 1.78 0.12 0.13 1.12
+Latine 0.39 0.34 0.68 0.04 0.15 0.96
+Other 0.46 1.13 1.58 0.23 0.51 1.26
+Multiracial 0.22 0.47 1.25 0.25 0.2 0.78
+Birth year 0.02 0.03 0.98 0.01 0.01 0.99
+Constant 38.2 15.67
+F 1.3 1.26
+df 447 2257
+N 448 2258
+Note:*p < .05; **p < .01; ***p < .001. Estimates are weighted. Source: NLSY79 Child and Young Adult Supplement. a
+Odds ratios.
+506 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseTABLE 5 Hazard regression models predicting first estrangement from parents
+Mothers FathersModel 1 Model 2 Model 3 Model 4B (SE B) HRa B (SE B) HR B (SE B) HR B (SE B) HR
+Respondent characteristicsGender (man: reference)
+Woman 0.17 (0.10) 0.84 0.30** (0.11) 0.74 0.14* (0.06) 1.15 0.07 (0.06) 1.08
+Race/ethnicity (white: reference)
+Black 0.31** (0.12) 0.73 0.63*** (0.13) 0.53 0.81*** (0.07) 2.25 0.34*** (0.08) 1.40
+Latine 0.03 (0.13) 1.03 0.16 (0.14) 0.85 0.48*** (0.08) 1.62 0.24** (0.08) 1.27Other 0.16 (0.38) 0.85 0.44 (0.36) 0.64 0.48* (0.23) 1.61 0.27 (0.21) 1.31
+Multiracial 0.04 (0.17) 1.04 0.10 (0.17) 1.10 0.09 (0.11) 0.91 0.04 (0.11) 0.96
+Birth year 0.12*** (0.01) 0.89 0.04 (0.02) 1.04 0.10*** (0.01) 0.91 0.03*** (0.01) 0.97
+Educational attainment (less than high school: reference)
+High school 0.06 (0.14) 0.94 0.12 (0.08) 0.88Some college 0.06 (0.16) 1.06 0.13 (0.09) 0.88College degree or more 0.37 (0.23) 0.69 0.19 (0.13) 0.83
+Marital status (never married: reference)
+Married 0.23 (0.15) 1.26 0.13 (0.10) 1.14Previously married 0.47* (0.20) 1.60 0.39** (0.14) 1.47Cohabiting 0.04 (0.15) 1.04 0.11 (0.09) 1.11
+Has child/children 0.26 (0.14) 1.30 0.24** (0.08) 0.79
+Employment status (not employed: reference)
+Part-time employed 0.44* (0.20) 0.64 0.37** (0.11) 0.69Full-time employed 0.28* (0.11) 0.76 0.08 (0.07) 0.93
+Parent characteristicsEducational attainment (less than high school: reference)
+High school 0.00 (0.14) 1.00 0.08 (0.08) 0.92
+(Continues)
+PARENT–ADULT CHILD ESTRANGEMENT 507
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseTABLE 5 (Continued)
+Mothers FathersModel 1 Model 2 Model 3 Model 4B (SE B) HRa B (SE B) HR B (SE B) HR B (SE B) HR
+Some college 0.26 (0.16) 1.29 0.32** (0.11) 0.72College degree or more 0.12 (0.27) 0.89 0.39** (0.13) 0.68
+Maternal/paternal age at child age 18 0.09*** (0.02) 0.91 0.02* (0.01) 0.98Parents married when respondent born and still married (reference)
+Parents married when respondent born but later divorced 0.31 (0.16) 1.36 0.01 (0.09) 1.01Parents never married 0.02 (0.22) 1.02 0.01 (0.10) 0.99
+Not employed (reference)
+Part-time employed 0.41 (0.23) 0.66 0.29 (0.24) 0.74Full-time employed 0.25* (0.12) 0.78 0.68*** (0.14) 0.51Missing data on employment 0.59*** (0.17) 1.80 0.00 (0.13) 1.00
+Lives with father/mother of respondent 0.97*** (0.18) 0.38 2.13*** (0.12) 0.12N 7919 6410Estranged (failures) 527 1510
+Note:*p < .05; **p < .01; ***p < .001. Estimates are weighted. Source: NLSY79 Child and Young Adult Supplement.aHazard ratio.
+508 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensenonsignificance at the p < .05 level. Within these models, for children’s characteristics, parttime employment was related to lower hazards of estrangement relative to not being employed
+(HR = 0.69, p < .01), as was having children (HR = 0.79, p < .01). Being previously married
+was associated with higher hazards of paternal estrangement compared to being never married
+(HR = 1.47, p < .01). Finally, when adding paternal characteristics, we found that fathers having more education, specifically some college or a college degree compared to less than high
+school, was associated with lower hazards of estrangement (HR = 0.72 and 0.68, respectively,
+p < .01), as was full-time employment (HR = 0.51, p < .001). Similarly, fathers still living with
+the mother of the respondent were also associated with a much lower hazard of paternal
+estrangement (HR = 0.12, p < .001). Additionally, younger paternal age—meaning the respondent and father are closer in age—was associated with lower hazards of estrangement
+(HR = 0.99, p < .05).
+We also tested the risk of estrangement from parents by sexuality (Table 6), using the subsample of respondents who responded to the sexual identity measure in 2018. We found no significant differences across sexuality for maternal estrangement without (Model 1) and with
+(Model 2) child and parent covariates. However, consistent with regression results, Model
+3 shows that adult children who are lesbian/gay (HR = 2.03, p < .001) and bisexual
+(HR = 1.82, p < .01) had a higher hazard of paternal estrangement compared to heterosexual
+respondents without covariates. The pattern regarding lesbian/gay respondents persists in the
+fully adjusted model, although the bisexual pattern did not remain significant with controls
+added.
+DISCUSSION
+We use national longitudinal data to provide population-based estimates of U.S. paternal and
+maternal estrangement by gender, race/ethnicity, and sexuality. We demonstrate not only
+estrangement prevalence and patterns across sociodemographic groups, but also average age at
+first estrangement, how both children’s and parents’ socioeconomic and family characteristics
+relate to estrangement, and the pattern of subsequent “unestrangement.” In discussing our contributions below, we show how our assessment of estrangement patterns provides a more holistic view of the “dark” side of family life today, and further highlight the ways in which societal
+inequalities (most notably racism, homophobia, and gendered systems of oppression) are revealed in estrangement patterns.
+As a first key contribution, we show the prevalence, timing, and rates of subsequent
+unestrangement in our population-based U.S. sample. Six percent of respondents reported
+estrangement from their mothers at least one time from age 15 onward, and more than a quarter reported at least one period of estrangement from their fathers from age 15 onward—
+representing 1 in 4 adult child–father relationships and more than 1 in 20 adult child–mother
+relationships. These findings are consistent with long-studied gendered differences in the structure of parenting across the life course (Amato, 2000; Eggebeen, 2002), wherein mothers are
+considered more central and consistent players in the lives of their children than are fathers
+(Fingerman et al., 2020b). Still, our findings suggest that estrangement, even maternal estrangement but especially paternal estrangement, is a key aspect of family life for a sizable minority of
+adult children in the U.S. today despite assumptions of the permanence of the parent–child tie
+in much family scholarship today.
+Our analyses further provide some insight into the timing and correlates of first estrangement that correspond to key transitions in young adulthood. According to life course theory,
+adult children’s emerging and young adulthood periods are rife with considerable life course
+transitions including parenthood, marriage, enrollment in higher education, and full-time
+employment; these transitions may precipitate or protect against estrangement. Our hazard
+PARENT–ADULT CHILD ESTRANGEMENT 509
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseTABLE 6 Hazard regression models predicting first estrangement from parents with sexuality
+Estrangement from mother Estrangement from fatherModel 1 Model 2 (fully adjusteda) Model 3 Model 4 (fully adjusted)
+B (SE B) HRb B (SE B) HR B (SE B) HR B (SE B) HR
+Respondent characteristicsSexual identity (heterosexual: reference)
+Lesbian/gay 0.08 (0.42) 0.93 0.07 (0.43) 1.07 0.71*** (0.19) 2.03 0.59** (0.18) 1.81Bisexual 0.38 (0.38) 1.46 0.20 (0.37) 1.23 0.60** (0.21) 1.82 0.34 (0.23) 1.41
+Woman (man: reference)
+Woman 0.20 (0.14) 0.82 0.30 (0.16) 0.74 0.04 (0.08) 1.04 0.01 (0.09) 0.99
+Race/ethnicity (white: reference)
+Black 0.35* (0.17) 0.71 0.74*** (0.19) 0.48 0.73*** (0.09) 2.08 0.23* (0.11) 1.26
+Latine 0.01 (0.21) 0.99 0.24 (0.22) 0.79 0.43*** (0.12) 1.54 0.17 (0.12) 1.18
+Other 0.22 (0.51) 0.80 0.63 (0.46) 0.53 0.28 (0.34) 1.33 0.03 (0.34) 1.03
+Multiracial 0.07 (0.21) 1.08 0.10 (0.22) 1.10 0.20 (0.14) 0.82 0.14 (0.14) 0.87
+Birth year 0.13*** (0.01) 0.88 0.05 (0.03) 1.05 0.10*** (0.01) 0.91 0.02* (0.01) 0.98N 4483 3737
+Failures 249 776
+Note:*p < .05; **p < .01; ***p < .001***. Estimates are weighted. Source: NLSY79 Child and Young Adult Supplement.aModels 2 and 4 adjust for child’s educational attainment, child’s marital status, child’s parental status, child’s employment status, parent’s educational attainment, parent’s age when child 18, parents’
+marital history, parent’s employment status, and whether parents live together.
+bHazard ratio.
+510 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensemodels show the average age of first estrangement occurs in the emerging and early adult life
+course stage, about 26 years for mother estrangement and about 23 years for father estrangement. Further, our hazard results give clues as to why this life course stage is most at risk of
+estrangement. First, adult children who were previously married had a higher hazard of maternal and paternal estrangement compared to never-married adults. Young adults who have been
+previously married have undergone two major life transitions fairly early in the life course—
+marriage and divorce, with our results indicating that this instability in the marriage relationship may translate (or be a key selection factor) driving parental estrangement (Birditt
+et al., 2010). Second, an adult child having their own children decreases their risk of estrangement from fathers (although not from mothers), suggesting that multigenerational ties form a
+further tether between fathers and their adult children (Bucx et al., 2012; Furstenberg Jr
+et al., 2005; Mutchler & Baker, 2009).
+Yet it is not only adult children’s characteristics that matter; some parental characteristics
+decrease the likelihood of estrangement, including mothers and father’s older age and employment and father’s higher levels of education (Schoppe-Sullivan et al., 2021). This suggests that,
+when parents are older and employed and fathers are highly educated, there may be more economic and financial stability that in turn puts less strain on the parent–adult child tie; it may
+also be that parents who are older, employed, or with higher levels of education can provide
+more financial and instrumental support during the emerging and young adult life stages, keeping the bond intact (Fingerman, 2017; Lowe & Arnett, 2020). In line with a family systems
+model that suggests one relationship in a larger family unit shapes all other individuals and relationships (Willoughby et al., 2012), results also show that when both parents are living together,
+there is a much lower hazard of both maternal and paternal estrangement. This implies that
+when parents maintain a consistent relationship, adult child–parent ties are more stable as well
+(Coleman, 2020; Kalmijn, 2015a, 2015b; Levitt et al., 2007; Pillemer, 2020). While our study
+provides new insights into the familial and economic characteristics that relate to estrangement,
+future investigations into the causes of estrangement are needed, specifically using a life course
+approach sensitive to the transitions common within emerging adulthood.
+A second key contribution of this article is that we demonstrate that paternal and maternal
+estrangement is not evenly distributed across the population but rather varies by the adult child’s gender, race/ethnicity, and sexuality. We theorize these findings are a consequence of
+broader institutional and structural factors such as gendered (and often sexist) expectations and
+inequalities, racism, and homo/biphobia. Regarding gender, as discussed above, adult children
+are less likely to be estranged from mothers compared to fathers and children estranged from
+mothers are especially unlikely to stay estranged. This is consistent with gendered constructions
+of mothers as the primary parent and caregiver—a construction supported not only by gendered
+norms and expectations but by structural factors which undermine women in the workforce and
+provide few supports for parents and childrearing more broadly (Collins, 2019). In terms of the
+adult child’s gender, consistent with past work, fully adjusted hazard models show that daughters are less likely to be estranged from mothers than sons (Blake, 2017; Pillemer, 2020; Ward
+et al., 2014), possibly because of social norms that keep adult daughters as “kin keepers” in their
+family-of-origin ties (Reczek & Bosley-Smith, 2022). Further, consistent with Becker and Hank
+(2022), sons are less likely to be estranged from their fathers than are daughters, suggesting that
+adult sons exhibit stronger same-gender solidarity with fathers that may keep them more closely
+tied together (Levitt et al., 2007). The strength of the same-gender parent–child pair in shaping
+estrangement patterns is notable. It appears that it is not simply one family member’s gender
+that matters, but rather the relational gendered dyad dynamics that shape estrangement risk
+(Thomeer et al., 2020).
+We also find that there are important estrangement patterns structured by race/ethnicity,
+likely due to the institutional and structural factors of racism together with racialized expectations, constraints, and enactments of parenthood. In line with research suggesting that Black
+PARENT–ADULT CHILD ESTRANGEMENT 511
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensemothers are a uniquely stable feature in U.S. family life (Bailey-Fakhoury, 2017; Collins, 1987;
+Cross et al., 2022; Dow, 2015, 2019), results show that Black adult children are less likely to
+be estranged from their mothers than are White adult children (Ackert & Wilke, 2021). This
+likely reflects sociocultural norms centering mothers in Black family life. Scholars have also
+suggested that young Black adults experience fewer resources outside of the family and
+more iscrimination and reduced socioeconomic opportunities compared to White young
+adults (Cross et al., 2022). As such, the family—with expectations of mothers’ labor at its
+center—may take on heightened importance, and estrangement from mothers may possibly
+be more consequential and thus rarer in the lives of Black adult children. In contrast, and
+perhaps on the flip side of the coin, Black and Latine adults are more likely to report an
+estranged relationship from fathers than are White adults. This finding is likely shaped by
+the long-standing restriction of Black and Latine men’s material and social resources
+through institutional and interpersonal discrimination and structural barriers to employment and education, and a carceral system that disproportionally imprisons men of color
+(Geller, 2013; Mauer & King, 2007; Perry & Bright, 2012; Williams & Perry, 2019). Thus,
+the higher paternal estrangement of Black and Latine adults does not likely reflect inherent
+instability in these paternal ties, but instead the long-standing political, institutional, and
+structural undercutting of Black fathers’ relationships with their children (Cross et al., 2022;
+King et al., 2004).
+Finally, past work has theorized and shown that parental homophobia and biphobia can
+create weak or severed ties among LGB adult children and their parents (Dewaele
+et al., 2011), although data limitations have prevented a look at LGB adult child estrangement at the population-level. Our analysis indicates that gay/lesbian and bisexual adult children have higher hazards of paternal estrangement than heterosexuals, consistent with past
+research showing that fathers can exhibit more homophobia in their responses to a child’s
+coming out (Reczek & Bosley-Smith, 2022). Notably, no significant differences were
+observed in the odds of estrangement from mothers by sexuality, suggesting that mothers
+maintain more intact ties with their adult children even when adult children identify as sexual minorities, another finding suggesting greater solidarity in the maternal-adult child
+bond. This is again consistent with qualitative work showing that mothers are more
+accepting than fathers of a non-heterosexual sexuality and that fathers can be particularly
+homophobic and biphobic toward their children (Reczek, 2020; Stacey, 2021), likely leading
+to increased fissures in this intergenerational tie. Future work should continue to explore
+how sexuality shapes parent–adult child ties in adulthood to include potential considerations of estrangement.
+As our third contribution, given that first estrangement happens fairly early in the child’s
+adulthood—especially with fathers—we further questioned whether estrangement continues
+across waves, or whether adult children reconcile their relationship with their parent. We
+found that most people who experience estrangement become “unestranged” in subsequent
+waves, consistent with some past work (Agllias, 2013; Becker & Hank, 2022). Becoming
+unestranged was a more common experience for those who had experienced maternal
+estrangement (only about a fifth of respondents stayed estranged from mothers) than paternal estrangement (about 30% remained estranged from fathers). This suggests that estrangement tends to be a relatively impermanent phenomenon with most adult children
+reconciling their relationships, especially with their mother and at least in the short-term.
+This pattern of relative impermanence does not negate the potential importance of estrangement, but rather points to the pull of “compulsory kinship” that reasserts the dominance of
+the parent–adult child tie (Reczek & Bosley-Smith, 2022). Future research should incorporate the back-and-forth dynamics of estrangement and unestrangement over the life course
+into models, noting that estrangement is often an impermanent state, especially when considering unestrangement from mothers.
+512 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseLimitations
+While this study provides key new insights into the prevalence of estrangement across adulthood, it has limitations that future research should address. First, our measure of estrangement
+is focused on the adult children’s reports of both quality and contact—which is distinct from
+past work that focuses on mothers’ assessments of relationships with children to measure
+estrangement (e.g., Gilligan et al., 2015). The use of adult children’s reports is important
+because adult children are more likely to initiate low or no contact and thus may be more likely
+to report an estranged tie (Agllias, 2018). Still, we are limited in that we do not assess parental
+perceptions of contact and closeness with children, and future work should consider both parent
+and children’s accounts of estrangement. We also note that we detail results using an alternative
+measurement of estrangement in Tables S1–S3, and hope that this additional set of details spurs
+future work to build consensus on appropriate measurement of the estrangement construct.
+Additionally, the NLSY79-CYA data represent the children born to a nationally representative
+sample of mothers, meaning that these results are not necessarily representative of young adults
+within the United States during this time period but rather representative of this cohort of
+mothers. We also note that we likely underestimate estimates of estrangement from mothers
+and especially from fathers, given that we excluded from analysis those who did not report on
+contact and closeness with mothers and fathers. Insofar as those who do not report on contact
+and closeness might indicate low relationship quality and minimal contact, and given that those
+who drop out of the adult child study are more likely to have a poor relationship with parents
+as it was instigated through the maternal survey, our estimates of the prevalence of estrangement might be conservative. Additionally, our study is potentially limited by narrow definitions
+of fatherhood, as recent research draws attention to the close ties between Black adult children
+and social fathers (Cross & Zhang, 2022; McDougal & George, 2016). It is likely that rates of
+estrangement would differ depending on whether parents are biological, step, or social. For
+instance, we might see lower levels of estrangement within Black and Latine communities if we
+were to examine rates of adult children’s estrangement from social fathers.
+Finally, while we are looking at general patterns of estrangement across race/ethnicity, we
+note that there are differences across racial/ethnic categories in parental marital histories, as
+well as employment, education, and the other variables we consider (which are apparent when
+adding in covariates into our hazard models). These differences are consistent with theory and
+research on how family structure and socioeconomic opportunities are deeply shaped by institutional and structural racism that limit the opportunities, and increase the strain and stress, of
+Black and Latine individuals and families (Cross et al., 2022). While we do not conduct formal
+mediation or moderation analysis as this is outside of the scope of our research questions, our
+race/ethnicity coefficients in Table 4 indicate that even after adjusting for parental marital history (alongside our parent and child characteristics) we see evidence of robust differences in the
+association across racial/ethnic categories with estrangement. Additionally, we suggest future
+studies investigate how more child and parental, as well as institutional and structural, factors
+matter for estrangement at different points in the life course—even extending into the child’s
+mid- and later-life.
+CONCLUSION
+By demonstrating the prevalence of estranged relationships in the general population, age at
+first estrangement, and subsequent unestrangement patterns across gender, race/ethnicity, and
+sexuality, this study provides compelling new evidence that a deeper look at estrangement—
+including the consequences of estrangement for both generations—should be a central goal for
+future family scholarship. Despite moderate estrangement events, estrangement appears to be a
+PARENT–ADULT CHILD ESTRANGEMENT 513
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenserelatively unstable family dynamic, with most people ending estrangement in subsequent waves.
+Still, life course theory suggests that even minor periods of strain can cause long-term consequences for well-being, and thus estrangement remains an important site of future research.
+Given how many people report estrangement from parents, such estrangement may lower the
+well-being and life chances of both generations as they age due to the stress of an estranged tie;
+on the other hand, estrangement may boost the health of the individual initiating estrangement
+as a chronic stressor may no longer be consistently present. While we provide key insights into
+some of the sociodemographic correlates of estrangement, future work must continue to interrogate the role of estrangement in family life. Some groups, especially Black mothers and their
+children, appear to experience especially secure family ties (Bailey-Fakhoury, 2017;
+Collins, 1987; Dow, 2019), while fathers appear less tightly bound to children—especially their
+LGB children, Black and Latine children, and their daughters. This paper provides a new and
+more comprehensive look at how estrangement is distributed unevenly in the U.S. population,
+and thus is a needed step toward fully understanding the full range of family dynamics.
+ACKNOWLEDGMENTS
+We thank Dr Mia Brantley, Dr J. D. Wolfe, and Christina Bijou for their comments on this
+paper. This work was supported by the National Institute on Aging (NIA; R01AG069251;
+Thomeer & Reczek, Principal investigators) and the Ohio State University Institute for Population Research via the NIH/NICHD (P2CHD058484).
+ORCID
+Rin Reczek https://orcid.org/0000-0001-5309-3632
+Lawrence Stacey https://orcid.org/0000-0003-3879-5235
+Mieke Beth Thomeer https://orcid.org/0000-0003-2777-2628
+REFERENCES
+Ackert, E., & Wilke, J. S. (2021). Familism among Latino/a adolescents: Evidence from time-use data. Journal of
+Marriage and Family, 84, 879–899. https://doi.org/10.1111/jomf.12809
+Acosta, K. (2013). Amigas y amantes: Sexually nonconforming latinas negotiate family. Rutgers University Press.
+Addo, F. R., Sassler, S., & Williams, K. (2016). Reexamining the association of maternal age and marital status at first
+birth with youth educational attainment. Journal of Marriage and Family, 78(5), 1252–1268.
+Agllias, K. (2013). The gendered experience of family estrangement in later life. Journal of Women and Social Work, 28,
+309–321.
+Agllias, K. (2018). Missing family: The adult child’s experience of parental estrangement. Journal of Social Work Practice, 32(1), 59–72.
+Alexander, M. (2012). The new Jim crow: Mass incarceration in the age of colorblindness. The New Press.
+Allison, P. D. (1984). Event history analysis: Regression for longitudinal event data (No. 46). Sage.
+Amato, P. R. (2000). The consequences of divorce for adults and children. Journal of Marriage and the Family, 62,
+1269–1287.
+Avieli, H., & Levy, I. (2022). “I feel erased:” A qualitative analysis of grandparent experiences of parental alienation.
+Family Relations. https://doi.org/10.1111/fare.12704
+Bailey-Fakhoury, C. (2017). Learning through collective testimony: African American motherwork, Womanism, and
+praxis. Journal of the Motherhood Initiative, 8(1–2), 157–174.
+Becker, O. A., & Hank, K. (2022). Adult children’s estrangement from parents in Germany. Journal of Marriage and
+Family, 84, 347–360.
+Birditt, K. S., Fingerman, K. L., & Zarit, S. H. (2010). Adult children’s problems and successes: Implications for intergenerational ambivalence. The Journals of Gerontology. Series B, Psychological Sciences and Social Sciences,
+65(2), 145–153.
+Blake, L. (2017). Parents and children who are estranged in adulthood: A review and discussion of the literature. Journal
+of Family Theory & Review, 9(4), 521–536.
+Bosley-Smith, E., & Reczek, R. (2022). Why LGBTQ adults keep ambivalent ties with parents: Theorizing “solidarity
+rationales”. Social Problems. https://doi.org/10.1093/socpro/spac007
+Bradley, R. H., & Corwyn, R. F. (2002). Socioeconomic status and child development. Annual Review of Psychology,
+53, 371–399.
+514 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseBucher, J. (2014). “But He Can’t Be gay”: The relationship between masculinity and homophobia in father-son relationships. The Journal of Men’s Studies, 22(3), 222–237.
+Bucx, D., van Wel, F., & Knijn, T. (2012). Life course status and exchanges of support between young adults and parents. Journal of Marriage and Family, 74(1), 101–115. https://doi.org/10.1111/j.1741-3737.2011.00883.x
+Bucx, F., Van Wel, F., Knijn, T., & Hagendoorn, L. (2008). Intergenerational contact and the life course status of
+young adult children. Journal of Marriage and Family, 70(1), 144–156.
+Carr, D. (2018). The linked lives principle in life course studies: Classic approaches and contemporary advances. In
+Social networks and the life course (pp. 41–63). Springer.
+Chatters, L. M., Taylor, R. J., & Schulz, A. J. (2022). The return of race science and why it matters for family science.
+Journal of Family Theory and Review, 14, 442–462. https://doi.org/10.1111/jftr.12472
+Choi, H., Schoeni, R. F., Wiemers, E. E., Hotz, V. J., & Seltzer, J. A. (2020). Spatial distance between parents and adult
+children in the United States. Journal of Marriage and Family, 82(2), 822–840.
+Coleman, J. (2020). Rules of estrangement. Harmony Press.
+Collins, C. (2019). Making motherhood work. Princeton University Press.
+Collins, P. H. (1987). The meaning of motherhood in black culture and black mother-daughter relationships. SAGE: A
+Scholarly Journal on Black Women, 4(2), 3.
+Collins, P. H. (2016). Shifting the center: Race, class, and feminist theorizing about motherhood. In Mothering
+(pp. 45–65). Routledge.
+Conti, R. P. (2015). Family estrangement: Establishing a prevalence rate. Journal of Psychology and Behavioural Science, 3(2), 28–35.
+Conti, R. P., & Ryan, W. J. (2013). Defining and measuring estrangement. International Journal of Research in Social
+Sciences, 3, 57–66.
+Cox, D. R. (1972). The analysis of multivariate binary data. Applied statistics, 113–120.
+Cross, C. J., Fomby, P., & Letiecq, B. (2022). Interlinking structural racism and heteropatriarchy: Rethinking family
+structure’s effect on child outcomes in a racialized unequal society. Journal of Family Theory and Review, 14,
+482–501. https://doi.org/10.1111/jftr.12458
+Cross, C. J., & Zhang, X. (2022). Nonresident social fathering in African American single-mother families. Journal of
+Marriage and Family, 84(5), 1250–1269.
+Dewaele, A., Cox, N., Van den Berghe, W., & Vincke, J. (2011). Families of choice? Exploring the supportive networks
+of lesbians, gay men, and bisexuals. Journal of Applied Social Psychology, 41(2), 312–331.
+Dow, D. M. (2015). Negotiating “the welfare queen” and “the strong black woman” African American middle-class
+mothers’ work and family perspectives. Sociological Perspectives, 58(1), 36–55.
+Dow, D. M. (2019). Mothering while black: Boundaries and burdens of middle-class parenthood. University of California
+Press.
+Eggebeen, D. J. (2002). The changing course of fatherhood: Men’s experiences with children in demographic perspective. Journal of Family Issues, 23, 486–506.
+Elder, G. H., Johnson, M. K., & Crosnoe, R. (2003). The emergence and development of life course theory. In Handbook of the life course (pp. 3–19). Springer.
+Fang, S., Galambos, N. L., & Johnson, M. D. (2021). Parent–child contact, closeness, and conflict across the transition
+to adulthood. Journal of Marriage and Family, 83(4), 1176–1193.
+Fingerman, K. L. (2017). Millennials and their parents: Implications of the new young adulthood for midlife adults.
+Innovation in Aging, 1(3), igx026.
+Fingerman, K. L., Huo, M., & Birditt, K. S. (2020a). A decade of research on intergenerational ties: Technological, economic, political, and demographic changes. Journal of Marriage and Family, 82(1), 383–403.
+Fingerman, K. L., Huo, M., & Birditt, K. S. (2020b). Mothers, fathers, daughters, and sons: Gender differences in
+adults’ intergenerational ties. Journal of Family Issues, 41(9), 1597–1625.
+Fischer, M. M. (2022). Social exclusion and resilience: Examining social network stratification among people in samesex and different-sex relationships. Social Forces, 100(3), 1284–1306.
+Furstenberg, F. F., Jr., Rumbaut, R., & Settersten, R. A., Jr. (2005). On the frontier of adulthood: Emerging themes
+and new directions. In R. A. Settersten, Jr., F. F. Furstenberg, Jr., & R. Rumbaut (Eds.), On the frontier of adulthood: Theory, research, and public policy (pp. 3–25). University of Chicago Press.
+Geller, A. (2013). Paternal incarceration and father–child contact in fragile families. Journal of Marriage and Family,
+75(5), 1288–1303.
+Gilligan, M., Suitor, J. J., & Pillemer, K. (2015). Estrangement between mothers and adult children: The role of norms
+and values. Journal of Marriage and Family, 77(4), 908–920.
+Goldberg, S. K., Rothblum, E. D., Russell, S. T., & Meyer, I. H. (2020). Exploring the Q in LGBTQ: Demographic
+characteristic and sexuality of queer people in a U.S. representative sample of sexual minorities. Psychology of
+Sexual Orientation and Gender Diversity, 7(1), 101–112. https://doi.org/10.1037/sgd0000359
+Goldman, A. W., & Cornwell, B. (2018). Social disadvantage and instability in older adults’ ties to their adult children.
+Journal of Marriage and Family, 80, 1314–1332.
+PARENT–ADULT CHILD ESTRANGEMENT 515
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseGraham, J. M., & Barnow, Z. B. (2013). Stress and social support in gay, lesbian, and heterosexual couples: Direct
+effects and buffering models. Journal of Family Psychology, 27(4), 569–578.
+Hartnett, C. S., Fingerman, K. L., & Birditt, K. S. (2018). Without the ties that bind: Young adults who lack active
+parental relationships. Advances in Life Course Research, 35, 103–113.
+Kalmijn, M. (2015a). How childhood circumstances moderate the long-term impact of divorce on father–child relationships. Journal of Marriage and Family, 77(4), 921–938.
+Kalmijn, M. (2015b). Relationships between fathers and adult children: The cumulative effects of divorce and repartnering. Journal of Family Issues, 36(6), 737–759.
+Kim, K. J. (2006). Parent–adolescent conflict, negative emotion, and estrangement from the family of origin. Research
+in Human Development, 3(1), 37–41.
+King, V., Harris, K. M., & Heard, H. E. (2004). Racial and ethnic diversity in nonresident father involvement. Journal
+of Marriage and the Family, 66(1), 1–21.
+Levine, A. (2022). Sexualities and geographic mobility between childhood and adulthood in the United States. Demography, 59(4), 1541–1569.
+Levitt, M. J., Silver, M. E., & Santos, J. D. (2007). Adolescents in transition to adulthood: Parental support, relationship satisfaction, and post-transition adjustment. Journal of Adult Development, 14(1–2), 53–63. https://doi.org/10.
+1007/s10804-007-9032-5
+Lowe, K., & Arnett, J. J. (2020). Failure to grow up, failure to pay? Parents’ views of conflict over money with their
+emerging adults. Journal of Family Issues, 41(3), 359–382.
+Lowenstein, A. (2007). Solidarity–conflict and ambivalence: Testing two conceptual frameworks and their impact on
+quality of life for older family members. The Journals of Gerontology Series B: Psychological Sciences and Social
+Sciences, 62(2), S100–S107.
+Lyons, A., Pitts, M., & Grierson, J. (2013). Factors related to positive mental health in a stigmatized minority: An investigation of older gay men. Journal of Aging and Health, 25(7), 1159–1181.
+Ma, S., & Wen, F. (2016). Who coresides with parents? An analysis based on sibling comparative advantage. Demography, 53(3), 623–647.
+Mauer, M., & King, R. S. (2007). Uneven justice: State rates of incarceration by race and ethnicity. Sentencing Project.
+McDougal, S., & George, C. (2016). ‘I wanted to return the favor’: The experiences and perspectives of black social
+fathers. Journal of Black Studies, 47(6), 524–549.
+Montano, G. T., Thoma, B. C., Paglisotti, T., Weiss, P. M., Shultz, M. K., McCauley, H. L., Miller, E., &
+Marshal, M. P. (2018). Disparities in parental support and parental attachment between heterosexual and sexual
+minority youth: A meta-analysis. Journal of Adolescent Health, 62(2), 32–33.
+Mutchler, J. E., & Baker, L. A. (2009). The implications of grandparent coresidence for economic hardship among children in mother-only families. Journal of Family Issues, 30, 1576–1597.
+Napolitano, L., Furstenberg, F., & Fingerman, K. L. (2020). How families give and receive: A cross-class qualitative
+study of family exchanges. Journal of Family Issues, 42(9), 2159–2180.
+Needham, B. L., & Austin, E. L. (2010). Sexual orientation, parental support, and health during the transition to young
+adulthood. Journal of Youth and Adolescence, 39, 1189–1198.
+Parra, A., Oliva, A., & Reina, M. C. (2015). Family relationships from adolescence to emerging adulthood. Journal of
+Family Issues, 36(14), 2002–2020. https://doi.org/10.1177/0192513X13507570
+Perälä-Littunen, S. (2007). Gender equality or primacy of the mother? Ambivalent descriptions of good parents. Journal
+of Marriage and Family, 69(2), 341–351.
+Perales, F., & Huang, Y. (2020). Parental financial transfers: Do they vary by children’s sexual orientation? Social
+Forces, 98(4), 1465–1497.
+Perry, A. R., & Bright, M. (2012). African American fathers and incarceration: Paternal involvement and child outcomes. Social Work in Public Health, 27(1–2), 187–203.
+Pillemer, K. (2020). Fault lines: Fractures families and how to mend them. Avery.
+Pillemer, K., Suitor, J. J., Mock, S. E., Sabir, M., Pardo, T. B., & Sechrist, J. (2007). Capturing the complexity of intergenerational relations: Exploring ambivalence within later-life families. Journal of Social Issues, 63(4), 775–791.
+Randals, J. M. (2020). Essential dads: The inequalities and politics of fathering. University of California Press.
+Reczek, C. (2014). The intergenerational relationships of gay men and lesbian women. The Journals of Gerontology.
+Series B, Psychological Sciences and Social Sciences, 69(6), 909–919.
+Reczek, C. (2020). Sexual- and gender-minority families: A 2010 to 2020 decade in review. Journal of Marriage and
+Family, 82(1), 300–325. https://doi.org/10.1111/jomf.12607
+Reczek, R., & Bosley-Smith, E. (2021). How LGBTQ adults maintain ties with rejecting parents: Theorizing “conflict
+work” as family work. Journal of Marriage and Family, 83(4), 1134–1153.
+Reczek, R., & Bosley-Smith, E. (2022). Families we keep: LGBTQ people and their enduring bonds with parents. New
+York University Press.
+Roberts, D. E. (2003). The social and moral cost of mass incarceration in African American communities. The Stanford
+Law Review, 56, 1271–1306.
+516 JOURNAL OF MARRIAGE AND FAMILY
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseSarkisian, N., & Gerstel, N. (2008). Till marriage do us part: Adult children’s relationships with their parents. Journal
+of Marriage and Family, 70(2), 360–376.
+Sarkisian, N., & Gerstel, N. (2012). Nuclear family values, extended family lives: The power of race, class, and gender.
+Routledge.
+Scharp, K. M. (2019). “You’re not welcome here”: A grounded theory of family distancing. Communication Research,
+46(4), 427–455.
+Scharp, K. M., & Dorrance Hall, E. (2019). Reconsidering family closeness: A review and call for research on family
+distancing. Journal of Family Communication, 19(1), 1–14.
+Schoenfeld, D. (1982). Partial residuals for the proportional hazards regression model. Biometrika, 69(1), 239–241.
+Schoppe-Sullivan, S. J., Coleman, J., Wang, J., & Yan, J. J. (2021). Mothers’ attributions for estrangement from their
+adult children. Couple and Family Psychology: Research and Practice. https://doi.org/10.1037/cfp0000198
+Schwartz, S. J. (2007). The applicability of familism to diverse ethnic groups: A preliminary study. The Journal of Social
+Psychology, 147(2), 101–118.
+Stacey, L. (2021). The family as gender and sexuality factory: A review of the literature and future directions. Sociology
+Compass, 15(4), e12864.
+Stacey, L., & Padavic, I. (2021). Complicating parents’ gender and sexual expectations for children: A comparison of
+biological parents and stepparents. Sexualities, 24(1–2), 191–207.
+Stee, E. G. (2022). Parenting young adults across social class: A review and synthesis. Sociology Compass, 16, e13021.
+https://doi.org/10.1111/soc4.13021
+Swartz, T. T. (2009). Intergenerational family relations in adulthood: Patterns, variations, and implications in the contemporary United States. Annual Review of Sociology, 35(1), 191–212. https://doi.org/10.1146/annurev.soc.34.
+040507.134615
+Swartz, T. T., Kim, M., Uno, M., Mortimer, J., & O’Brien, K. B. (2011). Safety nets and scaffolds: Parental support in
+the transition to adulthood. Journal of Marriage and Family, 73(2), 414–429. https://doi.org/10.1111/j.1741-3737.
+2010.00815.x
+Thomeer, M. B., Umberson, D., & Reczek, C. (2020). The gender-as-relational approach for theorizing about romantic
+relationships of sexual and gender minority mid-to later-life adults. Journal of Family Theory & Review, 12(2),
+220–237.
+U.S. Census Bureau. (2014). America’s families and living arrangements: 2014: Children [C table series]. Retrieved from
+Https://Www.Census.Gov/Hhes/Families/Data/Cps2014c.Html
+van Bergen, D. D., Wilson, B. D. M., Russell, S. T., Gordon, A. G., & Rothblum, E. D. (2021). Parental responses to
+coming out by lesbian, gay, bisexual, queer, pansexual, or two-spirited people across three age cohorts. Journal of
+Marriage and Family, 83(4), 1116–1133.
+Ward, R., Deane, G., & Spitze, G. (2014). Life-course changes and parent–adult child contact. Research on Aging,
+36(5), 568–602. https://doi.org/10.1177/0164027513510325
+Whiteman, S. D., McHale, S. M., & Crouter, A. C. (2011). Family relationships from adolescence to early adulthood:
+Changes in the family system following firstborns’ leaving home. Journal of Research on Adolescence, 21(2),
+461–474. https://doi.org/10.1111/j.1532-7795.2010.00683.x
+Williams, D. T., & Perry, D. T. (2019). More than just incarceration: Law enforcement contact and black fathers’ familial relationships. Issues in Race & Society, 8, 85–118.
+Willoughby, B. J., Carroll, J. S., Vitas, J. M., & Hill, L. M. (2012). “When are you getting married?” the intergenerational transmission of attitudes regarding marital timing and marital importance. Journal of Family Issues,
+33(2), 223–245.
+SUPPORTING INFORMATION
+Additional supporting information can be found online in the Supporting Information section
+at the end of this article.
+How to cite this article: Reczek, R., Stacey, L., & Thomeer, M. B. (2023). Parent–adult
+child estrangement in the United States by gender, race/ethnicity, and sexuality. Journal
+of Marriage and Family, 85(2), 494–517. https://doi.org/10.1111/jomf.12898
+PARENT–ADULT CHILD ESTRANGEMENT 517
+ 17413737, 2023, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/jomf.12898, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

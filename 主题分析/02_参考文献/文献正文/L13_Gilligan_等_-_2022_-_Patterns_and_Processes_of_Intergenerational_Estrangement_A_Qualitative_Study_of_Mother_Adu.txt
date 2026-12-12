@@ -1,0 +1,1067 @@
+2022, Vol. 44(5-6) 436–447
+Article
+Patterns and Processes of Intergenerational
+Estrangement: A Qualitative Study
+of Mother–Adult Child Relationships
+Across Time
+Megan Gilligan1 , J. Jill Suitor2 and Karl Pillemer3
+Abstract
+Drawing from the life course perspective, we explored patterns of estrangement between mothers and their adult children
+across time, and the processes through which these ties remained estranged, or moved in or out of estrangement. We used a
+prospective design in which data were collected in face-to-face semi-structured interviews with 61 older mothers about their
+relationships with their 274 adult children at two time points 7 years apart. We began by examining the patterns of stability and
+change in intergenerational estrangement and identified movement in and out of estrangement across time. Qualitative analyses of
+the processes underlying estrangement revealed that movement in and out of estrangement reflected nuanced changes in contact
+and closeness over time rather than abrupt changes resulting from recent transitions in either mothers’ or children’s lives. Taken
+together, these findings illustrate the complexity of patterns and processes of intergenerational estrangement in later-life families.
+Keywords
+intergenerational estrangement, intergenerational relations, parent–child relations in adulthood
+A growing body of work has been directed toward understanding one of the most problematic intergenerational ties—those
+in which parents and adult children become estranged from one
+another (Blake, 2017). Clinicians have emphasized that
+estrangement is a phenomenon in which family members often
+distance themselves from each other both physically and emotionally as a way to deal with unresolved issues (Agllias, 2017;
+Bowen, 1978, 1982; Titelman, 2003). Thus, estrangement differs from other problematic dimensions of family relationships,
+such as conflict and ambivalence, in which family members
+continue to engage despite the presence of tension in the relationships. However, estrangement is similar to other dimensions of problematic family relationships in its decidedly
+detrimental effect on family members’ psychological
+well-being (Blake, 2017). Scholarship has suggested that intergenerational estrangement is a relatively common phenomenon
+in later-life families (Gilligan et al., 2015; Pillemer, 2020). In
+fact, Gilligan and colleagues found that approximately one in
+ten older mothers in their study were estranged from at least
+one of the adult children (Gilligan et al., 2015).
+One of the most important questions that remains unanswered is whether parents and adult children typically remain
+estranged across time or become reconciled. This is because
+previous work on intergenerational estrangement has been limited by cross-sectional designs which precluded following relationships to explore change across time, and identifying the
+processes through which these ties remained estranged, or
+moved in or out of estrangement (Blake, 2017; Gilligan
+et al., 2015). To our knowledge, only one investigation has
+examined changes in estrangement using longitudinal data.
+Studying adolescents across a 3-year period, Kim (2006) found
+that slightly less than 5% of young adults had become
+estranged (i.e. had no contact) with one or both of their parents.
+Our study extends this work by considering intergenerational estrangement across time in later-life families. In the
+present study, we focus on the relationships between older
+mothers and adult children for two reasons. First, members of
+later-life families experience salient life course transitions that
+may increase parents’ need for support from their offspring and
+also fuel distress and discord (Gilligan et al., 2017). Second,
+midlife is a point in the life course when most adult children
+report that their relationship with their mother is central to their
+lives (Antonucci et al., 2004; Fingerman et al., 2020). Because
+of the significance that mothers and adult children have in one
+1 Department of Human Development and Family Studies, Iowa State
+University, IA, USA
+2 Department of Sociology, Purdue University, West Lafayette, IN, USA
+3 Department of Human Development, Cornell University, Ithaca, NY, USA
+Corresponding Author:
+Megan Gilligan, Department of Human Development and Family Studies, Iowa
+State University, 2330 Palmer HDFS Building, Ames, IA 50011, USA.
+Email: mgilliga@iastate.edu
+Research on Aging
+ª The Author(s) 2021
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/01640275211036966
+journals.sagepub.com/home/roaGilligan et al. 437
+other’s lives, it is important to understand those conditions
+under which the mother-child bond is threatened.
+In the present study, we follow the lead of Gilligan and
+colleagues in conceptualizing and operationalizing estrangement based on the combination of contact and relationship
+quality. However, it is important to note that this is one of
+several ways of defining estrangement. Although some scholars have conceptualized and operationalized intergenerational
+estrangement solely based on the complete termination of contact between parents and children (Hartnett et al., 2018; Kim,
+2006; Pillemer, 2020); others have drawn from clinical work to
+capture both the physical and emotional distancing that often
+occurs in intergenerational estrangement (Agllias, 2017;
+Bowen, 1978, 1982; Gilligan et al., 2015; Scharp, 2019). We
+chose to adopt Gillian and colleagues’ definition to best capture
+the complexities in these relationships.
+In this paper, we use a prospective design in which data
+were collected in face-to-face semi-structured interviews with
+61 older mothers about their 274 adult children at two time
+points 7 years apart, as part of a larger random sample survey
+of mother-child relations in later life, the Within-Family Differences Study. Each mother had at least one child who was
+estranged at one or both time points; in the analyses we draw
+from mothers’ discussions of both their estranged children
+(n ¼ 74) and their other children who were never estranged
+(n ¼ 200). We address two specific questions: 1) to what extent
+do patterns of estrangement between mothers and their adult
+children change across time? and 2) what role do changes in
+older mothers’ and adult children’s lives play these processes
+across time?
+The Role of Changes in Mothers’ and
+Children’s Lives in Estrangement
+The life course perspective emphasizes change in individual
+and family development (Elder, 1985, 1994; Moen & Hernandez, 2009; Settersten, 2006). Life course scholars hold that
+family members’ lives are inextricably linked; therefore, life
+events experienced by one individual affect the lives and relationships of others in the family (Moen & Hernandez, 2009).
+The dynamic dimension of this conceptualization makes it
+especially well-suited to studying changes in family relations
+over time. In particular, the life course perspective suggests
+that alterations in estrangement between parents and adult children would most likely follow life events or transitions experienced by either role partner. In this paper, we consider how
+changes in both mothers’ and children’s lives affect patterns of
+estrangement.
+Changes in Older Mothers’ Lives
+Theory and empirical research on life course transitions have
+emphasized the ways in which salient life events alter both
+positive and negative dimensions of parent-adult child relations
+(Suitor et al., 2015) and thus are likely to be applicable to
+estrangement processes as well. Specifically, we consider two
+transitions that mothers are likely to experience in later life and
+that have been shown to change relationships within the family:
+1) widowhood; and 2) major health events for which mothers
+require care. By T2 of the Within-Family Differences Study the
+mothers in the sample were on average in their late 70s which is
+the age at which the risk of both widowhood and major health
+events increases significantly for older adults in the United
+States (Gurrentz & Mayol-Garcia, 2021; McGrath et al., 2019).
+To consider the roles of mothers’ widowhood and major
+health events in estrangement, we draw on Carstensen’s Socioemotional Selectivity Theory (Carstensen, 2019; Charles &
+Carstensen, 2010), which posits that when individuals experience events that lead them to perceive that their time to achieve
+goals is limited, they tend to enhance their focus on socioemotional goals and reduce their focus on instrumental goals.
+Socioemotional Selectivity Theory was originally developed
+to explain changes in individuals’ goals as they entered their
+later years; however, empirical tests of the theory have shown
+that such a shift in the salience of socioemotional and instrumental foci is also likely to occur under certain circumstances
+at other stages of the life course. In particular, individuals tend
+to increasingly emphasize socioemotional dimensions of their
+lives after experiencing “priming events” that shift their perspective regarding the time still available to them, regardless of
+their place in the life course (Fung & Carstensen, 2006).
+Although this argument is generally used when considering
+individuals’ perspectives regarding the finitude of their own
+lives (Carstensen, 2019; Charles & Carstensen, 2010), we suggest that the same principles can be applied to mothers and
+adult children following mothers’ widowhood and major health
+events. Thus, we draw from socioemotional selectivity theory
+to consider the role of mother’s widowhood and major health
+events in intergenerational estrangement across time.
+Widowhood. Widowhood is a major life transition that has been
+found to shape mothers’ relationships with their adult children
+in later life (Fuller-Thomson, 2000; Ha & Ingersoll-Dayton,
+2008; Khodyakov & Carr, 2009; Suitor et al., 2014) and that
+we propose may play a role in the process of intergenerational
+estrangement across time. Previous research has shown that
+married mothers are less likely to have estranged adult children
+than are mothers who are not married (Gilligan et al., 2015).
+This finding suggests that fathers may promote contact
+between older mothers and adult children. In addition, fathers
+may serve as a buffer to ease tensions between mothers and
+their adult children. As such, mother-child dyads that were
+already tense and strained prior to the death of a father may
+be more likely to become estranged following widowhood
+because fathers are no longer present to facilitate contact and
+mothers may choose to avoid relationships with adult children
+whom they have a previously problematic relationship. Alternatively, older mothers’ widowhood may promote reconciliation between older mothers and their adult children. Research
+has demonstrated that widowhood generally increases positive
+feelings between older parents and adult children
+(Hammersmith, 2019). In the first few years following
+2 Research on Aging XX(X)438 Research on Aging 44(5-6)
+widowhood, mothers and adult children report greater closeness, and children both increase support to their mothers and
+are more likely to respond to mothers’ preferences for care
+(Fuller-Thomson, 2000; Khodyakov & Carr, 2009; Suitor
+et al., 2014). Although research has not examined the role of
+widowhood in intergenerational estrangement, findings suggest
+that the first few years following widowhood may be a time
+that mother-child dyads are the most likely to resume contact
+because this major life event can increase both mothers’ and
+adult children’s awareness of life’s fragility and motivate them
+to make amends with one another.
+Recent major health events requiring care. A similar argument can
+be made regarding major health events for which mothers need
+assistance. Research on the role of mothers’ health in
+parent-adult relationship quality is limited, and the results of
+this research are mixed. Most reports from adult children suggest that declines in parents’ health often increase tension
+between mothers and their adult children (Allen et al., 2000;
+for an exception see Fingerman et al., 2007; Kaufman & Uhlenberg, 1998; Wilson et al., 2006). When mothers experience
+major health events, either mothers or their offspring might
+withdraw from the relationship to avoid the increased tension.
+However, studies based on mothers’ reports suggest an alternative expectation. In fact, most reports based on data collected
+from mothers found no changes in relationship quality when
+older mothers experienced worsened health (author citation;
+Fingerman et al., 2007; Hammersmith, 2019). Further, Fingerman and colleagues found that older mothers tended to focus on
+the positive aspects of their relationships with their adult children in the face of major health concerns (Fingerman et al.,
+2007). Thus, it is possible that mothers’ declining health may
+serve as a “priming event,” that increases both adult children’s
+and their mothers’ awareness that their time together is limited
+(Carstensen, 1992; Carstensen et al., 2003), resulting in the
+parent-child bond becoming increasingly salient.
+Changes in Adult Children’s Lives
+Theory and research suggest that characteristics and behaviors
+of adult children play an even more central role in stability and
+changes in intergenerational relationships than do mothers’
+characteristics, particularly in changes across time
+(Hammersmith, 2019; Rurka et al., 2018; Suitor et al., 2013;
+Swartz, 2009). The theoretical literature on interpersonal relations more generally, as well as on intergenerational relations,
+proposes that adult children’s social structural characteristics,
+both across time and at any single point, play an important role
+in relationship quality; however, the specific patterns have varied. For example, children’s job loss, even during the Great
+Recession in the 2000s, was found to have a detrimental effect
+on mother-adult child relationship quality (Gilligan et al.,
+2013). Similarly, adult children’s problematic marriages have
+been found to have a negative impact on parent-child relations
+(Dorrance Hall, 2017; Gilligan et al., 2015); however, children’s divorces have been found to have both negative and
+positive effects, depending on the circumstances surrounding
+the transition (Hammersmith, 2019; Suitor et al., 2015).
+The inconsistencies in the impact of changes in children’s
+lives may, in part, be explained by the fact that the effects of
+normative and nonnormative transitions experienced by offspring appear to be conditioned by mothers’ interpretations
+of those events (Gilligan et al., 2015). This particularly is the
+case when considering estrangement; Gilligan and colleagues’
+(2015) study revealed that life course transitions only affected
+patterns of estrangement when these events were perceived as
+violations of mothers’ expectations. Thus, for example,
+although becoming married is generally associated with a
+decrease in conflict and ambivalence (Pillemer et al., 2007,
+2012), children were more likely to become estranged when
+the mothers considered the new marital partners to be inappropriate choices. Similarly, Gilligan and colleagues found that
+divorce increased children’s risk of estrangement only when
+mothers viewed this transition as violating their values and
+expectations for their offspring. Based on this research, we
+anticipated that adult children’s transitions would increase the
+risk of becoming estranged across time only when mothers
+perceived that these changes violated their value expectations.
+A consequence of transitions in children’s lives may be that
+children’s values become less similar to those of their mothers.
+Classic theories of interpersonal relations proposed that similarity of values is highly salient to the stability and maintenance
+of both dyads and larger social groups (Feld, 1981; Homans,
+1950, 1961; Lazarsfeld & Merton, 1954; Merton & Merton,
+1968). Consistent with these theories, empirical research has
+shown that individuals tend to terminate relationships with
+associates who no longer share their core values and beliefs
+(Burt, 2000; Feld et al., 2007; Gilligan et al., 2015; Pillemer,
+2020). The applicability of principles of similarity to intergenerational relations is evidenced by the prominent role of value
+similarity as a core component of intergenerational solidarity
+(Bengtson, 2001; Silverstein & Bengtson, 1997). Both
+cross-sectional and panel studies have found perceived similarity to be one of the best predictors of the quality of
+parent-adult child relations using both between-family and
+within-family designs (Suitor et al., 2013, 2015). Most germane to the current study, research has shown that adult children whose mothers reported that they were more dissimilar to
+them were substantially more likely to become estranged than
+adult children whose mothers reported that they shared a similar outlook on life (Gilligan et al., 2015). Similarly, Scharp and
+Thomas’ (2016) examined estrangement narratives using communication analysis and uncovered value differences as a
+major factor in terminating contact.
+Based on this evidence, we expected that stability and
+changes in mothers’ perceptions of value similarity to their
+adult children would shape patterns of estrangement between
+T1 and T2. Specifically, we anticipated that adult children
+would be less likely to become estranged when mothers perceived them as remaining similar or becoming more similar to
+them across time, and adult children would be more likely to
+Gilligan et al. 3Gilligan et al. 439
+become estranged when mothers perceived them as becoming
+less similar to them between T1 and T2.
+The broader literature on deviance and family relations has
+shown that adult children’s violation of serious societal norms,
+particularly deviant behaviors that result in formal legal sanctions
+or place that child at risk for such sanctions, creates tension
+between role partners both within and between generations
+(Condry, 2007; Green et al., 2006; Greenfield & Marks, 2006).
+There are bases, however, upon which to argue that either new
+deviance or the continuation of deviance from earlier points in
+adult children’slives would affect changes in patterns of estrangement. Previous work has shown that children who engage in
+deviant behaviors in adolescence are more likely to become
+estranged from their parents in early adulthood than children who
+have not engaged in these types of behaviors (Kim, 2006).
+There is reason to expect that mothers may have even stronger negative reactions to middle-aged children’s deviant behaviors. In particular, deviant behaviors are far less common in
+middle age than young adulthood (Laub & Sampson, 2003;
+Moffitt, 1993) and are tolerated to a much lesser extent in society, making them more deviant both statistically and socially.
+There is also evidence that adult children’s termination of
+deviant behaviors in midlife improves intergenerational relations. Suitor and colleagues (2013) found that adult children
+who stopped engaging in deviant behaviors in adulthood were
+more likely to be named by their mothers as those to whom they
+were most emotionally close, even over offspring who had
+never engaged in such behaviors. Taken together, previous
+research suggests it is important to consider the role of adult
+children’s deviant behaviors in intergenerational estrangement
+processes across time.
+Based on this combination of theoretical arguments and
+empirical evidence, we examined two research questions:
+1) to what extent do patterns of intergenerational estrangement
+change across time? and 2) what role do transitions in older
+mothers’ and adult children’s lives play in processes of intergenerational estrangement across time. Specifically, we anticipated that transitions in mothers’ lives such as widowhood and
+major health problems would shape patterns of mother-adult
+child estrangement across time, as would transitions in adult
+children’s structural positions (e.g., employment and marital
+status), value similarity to their mothers, and deviant behaviors.
+Method
+The data used in the present analyses were collected as part of
+the Within-Family Differences Study. The design of the study
+involved selecting a sample of mothers 65 through 75 years of
+age with at least two living adult children and collecting data
+from mothers regarding each of their children. (For a more
+detailed description of the study design, see https://web.ics.pur
+due.edu/~jsuitor/within-familydifferences-study/.) The first
+wave of interviews took place with 566 women between
+2001 and 2003. The original study was expanded to include a
+second wave of data collection from 2008 through 2011. For
+the follow-up study, the survey team attempted to contact each
+mother who participated in the original study. At T2, 420 mothers were interviewed. Of the 146 mothers who participated at
+only T1, 78 had died between waves, 19 were too ill to be
+interviewed, 33 refused, and 16 could not be reached.
+For the present analysis, we used an analytic sample of
+families in which mothers were interviewed at both T1 and
+T2 and were estranged from at least one adult child at one or
+both time points. There were 74 mothers with at least one
+estranged child at T1, however, they were not included in this
+analysis because 20 of these mothers had died between waves
+and three of the mothers were not interviewed at T2. The final
+analytic sample consisted of 61 mothers and their reports on
+their relationships with each of their 274 adult children. Table 1
+presents the demographic characteristics of the 61 mothers and
+274 adult children included in the analytic sample.
+Data were collected from the mothers in face-to-face
+semi-structured interviews lasting 1–2 hours in which respondents were encouraged to talk in-depth about their relationships
+with each of their children, as well as respond to closed-ended
+questions regarding the quality of these relationships and structural characteristics of the mothers and adult children. The
+mothers’ interviews were audio-taped in almost all cases and
+were transcribed by a research team of nine students. In the few
+cases in which interviews were not taped, extensive field notes
+Table 1. Demographic Characteristics of the Analytic Sample at T2.
+Means, SD, %
+Mothers (n ¼ 61)
+Age in years (SD) 77.4 (3.1)
+Race/Ethnicity (in %)
+White 54
+Black 44
+Hispanic 2
+Marital Status (in %)
+Married 23.4
+Cohabiting 1.5
+Divorced/Separated 23.3
+Widowed 50
+Never Married 1.8
+Education (in %)
+Less Than High School 25.6
+High School Graduate 37
+Some College 17.2
+College Graduate 20.2
+Number of Children (SD) 5.37 (2.1)
+Adult Children (n ¼ 274)
+Age in years (SD) 49.8 (6.1)
+Daughters (in %) 53.3
+Married (in %) 51.5
+Parent (in %) 70.4
+Education (in %)
+Less Than High School 12.2
+High School Graduate 37.2
+Some College 9.3
+College Graduate 41.3
+4 Research on Aging XX(X)440 Research on Aging 44(5-6)
+were compiled by the interviewers and were used in place of
+transcripts.
+Analytic Plan
+The analyses focused on patterns of intergenerational estrangement, and processes involved in changes and stability in intergenerational estrangement across time. We classified
+estrangement based on a measure used by Gilligan et al.
+(2015). In that study, a holistic approach was taken to conceptualize and operationalize intergenerational estrangement,
+based on a combination of quantitative and qualitative assessments on a case-by-case basis taking into consideration both
+frequency of contact and relationship quality.
+Following Gilligan and colleagues’ lead, we began by classifying a child as estranged if he or she met either of the
+following criteria based on the mother’s reports that: a) She
+did not have contact with the child—either face-to-face or via
+the telephone—in the last year; or b) she had contact of any
+type with the child less than once a month and reported a score
+of 4 or lower in response to the question, “using any number
+from 1 to 7, where 1 is very distant and 7 is very close, what
+number would you use to describe the relationship between
+you and [child’s names] nowadays” (Rossi & Rossi, 1990).
+Although a score of 4 on this emotional closeness item may
+at first seem like a generous threshold of poor relationship
+quality, other studies that have used this item have shown that
+its distribution was highly skewed toward positive relationship
+quality (Suitor et al., 2011). In fact, in the full Within-Family
+Differences Study sample, only 12% of mother-child dyads
+reported scores between 1 and 4, even taking the children classified as estranged into consideration. Thus, cases in which
+mothers report such low levels of closeness to a child fall
+outside of the normative range.
+Next, also consistent with the approach taken by Gilligan and
+colleagues (2015), the first and second authors examined the
+complete transcripts of each the 61 mothers to determine the
+validity of our classification of cases based on the quantitative
+data. Interviews were completely transcribed including spontaneous comments mothers made to closed-ended questions. To
+validate our classification of estranged cases, we paid particularly
+close attention to mothers’ spontaneous comments regarding the
+amount of contact they had with each of their adult children.
+Mothers often provided additional information to explain
+why they had not had contact with a child in the last year
+(e.g. “This is very painful. I don’t know where he lives.
+I haven’t seen him in years.”). In other cases, mothers of children classified as estranged provided explanations for recent
+contact because they wanted to clarify that this contact was not
+typical with this particular child (e.g. “She called on Christmas
+and let her children thank me for the gifts but she did not speak
+to me.”). It is important to note that mothers were not asked
+directly if they were estranged from adult children. Based on
+mothers’ reports on all their adult children we categorized each
+child as: a) estranged at T1 only (n ¼ 23; 7%); b) estranged at
+T2 only (n ¼ 30; 9%); c) estranged at both T1 and T2 (n ¼ 21;
+6%); or d) was not estranged at either T1 or T2 (n ¼ 200; 78%).
+To examine the pattern and processes of intergenerational
+estrangement across time, the first and second authors
+employed the “immersion/crystallization” method to code the
+qualitative data (Borkan, 1999). We used a consensus approach
+based on the group interactive analysis component of Borkan’s
+(1999) immersion/crystallization method for analyzing qualitative data. Themes were developed as data preparation continued rather than established prior to the coding process. Any
+themes that were not consistent between the two authors were
+discussed until consensus could be reached. Saturation was
+reached when neither of the two authors identified any new
+themes (Saunders et al., 2018). We selected examples to illustrate these processes. All names used in the qualitative section
+are pseudonyms.
+We began by examining mothers’ complete transcripts at T1
+and T2, focusing on transitions in older mothers’ and adult
+children’s lives. Table 2 presents information regarding mothers’ and adult children’s life-course transitions from T1 to T2.
+Because no mothers became divorced or married between T1
+and T2, nor had substantial improvements in health, we conceptualized and operationalized these transitions in mothers’
+lives as becoming widowed and experiencing health declines.
+Table 2. Mothers’ and Adult Children’s Life-Couse Transitions
+T1–T2 (in %).
+Mothers (n ¼ 61)
+Changes in Marital Status
+No Change 93.1
+Became Widowed 6.9
+Change in Health Status
+No Change 36.9
+Experienced Major 63.1
+Health Event
+Adult Children (n ¼ 274)
+Changes in Marital Status
+No Change 80.3
+Became Married 10.9
+Divorced/Separated 8.8
+Changes in Parental Status
+Remained Childless 29.6
+Had Children T1&T2 68.2
+Had First Child Between T1–T2 2.2
+Changes in Deviant Behaviors
+Not Deviant at T1 or T2 77.7
+Deviant T1 Only 8.4
+Deviant T2 Only 3.3
+Deviant T1 & T2 9.1
+Don’t Know 1.5
+Changes in Employment
+Employed T1 & T2 58.4
+Unemployed T1 & T2 7.6
+Unemployed T1 Only 14.6
+Unemployed T2 Only 12.7
+Don’t Know 6.6
+Gilligan et al. 5Gilligan et al. 441
+We also considered changes in adult children’s marital status,
+parental status, employment and deviant behaviors. In some
+cases, mothers were not able to provide information regarding
+changes in their lives of their estranged adult children as indicated by the “don’t know” category in the table. However,
+when mothers responded “don’t know” to closed-ended questions they often also provided additional contextual information that we also considered (e.g. “He didn’t have a job the last
+time I talked to him but that was years ago.”).
+We also paid attention to a series of open-ended questions
+that were included to examine differences within families. The
+following are examples of these questions: In the same family,
+children’s personalities may differ. How would you describe
+the differences in your children’s personalities? Which of your
+children do you feel the most emotional closeness to? With
+which of your children do you have the most disagreements
+or arguments? Taking all things together, with which child
+have you been the most disappointed? In addition, at both
+waves mothers were also asked about problems or difficulties
+that their children may have experienced as children or adults
+(e.g., emotional or psychological problems, health concerns,
+problems with the law or police, problems in school or with
+friends). Mothers were also asked to describe any other major
+or events problems that their child experienced.
+Results
+Patterns and Processes of Intergenerational
+Estrangement Across Time
+In the following sections we examine the role of transitions in
+older mothers’ and adult children’s lives in the processes of
+estrangement across time. Below we present findings for the
+following three themes: 1) The Role of Transitions in Mothers’
+Lives, 2) The Role of Transitions in Adult Children’s Lives and
+3) The Role of Nuance in Understanding Changes in
+Estrangement.
+The Role of Transitions in Mothers’ Lives
+We had anticipated that transitions in mothers’ lives, such as
+having become widowed or having experienced a major health
+event, might play a role in processes of intergenerational
+estrangement across time. Consistent with previous research
+(Gilligan et al., 2015), the presence or absence of fathers played
+a role in changes in estrangement between mothers and their
+offspring. In some families, mothers became estranged from
+adult children following the death of fathers, but in these cases
+mothers reported a history of tension and strain in their relationships with these adult children prior to fathers’ deaths. For
+example, Mary, who became estranged from her daughter
+between T1 and T2 described the relationship between her
+husband and her daughter as separate from her relationship
+with her daughter. Mary described her husband as “very forgiving” and reported that her husband had forgiven their daughter before he died. In contrast, Mary stated “I personally have
+severed my relations with [my daughter] because of the pain
+she has caused, caused in the past. And that’s the way I feel.”
+Further, it appears that renewed contact between mothers
+and estranged children surrounding the deaths of fathers did not
+result in enduring reconciliation. For example, Diana, a mother
+of five children, was classified as estranged from her youngest
+son Robert at both T1 and T2. At T1, Diana described her
+relationship with Robert, as “more or less estranged.” When
+asked how often she gets together with Robert, she responded
+that this year was a bit unusual because Robert and his family
+attended the funeral for his deceased father but prior to the
+event she had not seen Robert for several years. Although
+Robert attended the funeral, at T2, Diana continued to define
+here relationship with her son as “estranged.”
+None of these mothers who had experienced a major illness
+or injury for which they needed help in the 2 years prior to the
+second interview reported having reached out to their estranged
+children for support. In contrast, these mothers relied on support from other children in the family with whom there was no
+history of estrangement. For example, in the case described
+above, at T2 Diana explained that her son Robert came to a
+family event during the previous year, but Diana described the
+interaction as very unpleasant. In the year between that event
+and the second interview, Diana developed health problems.
+She expressed that she appreciated her daughter Joyce’s constant support, “Especially since her dad passed away [ ... ] she
+does everything she can to help me out, everything.”
+At T1, Judy, a mother of three, was estranged from her
+oldest daughter, Allison. By T2, Judy had experienced an
+injury in the previous year for which she needed help. Judy
+and Allison had slightly more contact with one another, but
+Judy’s description of the relationship was far from reconciled.
+Judy reported receiving help from her middle child, Thomas,
+and she indicated that she preferred help from Thomas because
+he had provided help to her in the past. When asked if she
+thought that any of her children should have helped her more
+when she had her injury, Judy responded that she thought Allison should have helped more—but Judy had not shared these
+feelings with Allison. Thus, it appears that serious health issues
+did not typically lead to reconciliation; more often, mothers
+relied on the help of another child with whom they had a more
+positive relationship.
+The Role of Transitions in Adult Children’s Lives
+Next, we examined the role of transitions in adult children’s
+lives in the processes of intergenerational estrangement across
+time. Interviews with mothers whose children became
+estranged between T1 and T2 revealed serious concerns regarding their children’s life course transitions (e.g., martial transitions, educational, and career changes) at T1, even though these
+transitions did not result in estrangement until later points. For
+example, at T1, Donna, a mother of four, stated that she was
+disappointed that her son, Phil, did not finish college. She also
+felt that he had children too early and did not put enough effort
+6 Research on Aging XX(X)442 Research on Aging 44(5-6)
+into his marriage. Donna described Phil as, “Kind of shaky and
+irresponsible.”
+At T2, Donna’s expressed that she felt slightly less close to
+Phil than she had at T1, resulting in their relationship being
+classified as estranged. She said, “Phil is my stranger.” Donna’s responses indicated that she was still very upset by Phil’s
+previous failed achievements. In particular, when asked why
+she reported Phil as the child in whom she was the most disappointed, she explained, “I think because my son is very smart
+and capable but did not reach a level of personal success that he
+could have.” Further, she indicated that she was upset that his
+troubled marriage had ended in divorce.
+Our analysis revealed that life course transitions only influenced patterns of estrangement when these events were perceived as violations of the mothers’ values. Janet, a mother of
+two daughters, articulated clearly how important it was to her
+that her daughters had become parents; however, she also
+revealed that her daughters’ parenting styles were even more
+important than simply becoming mothers. At T1, Janet reported
+that she felt the most emotional closeness to her oldest daughter, Rebecca, because Rebecca had children—”I guess I can
+identify with her as a mother.” Janet explained that she did not
+live in close geographic proximity to Rebecca and therefore
+had in-person visits with her less than once a month, but talked
+with her on the phone at least two to three times a month. By
+T2, the amount of phone contact between Janet and Rebecca
+diminished to less than once a month. The decrease in emotional closeness between Janet and Rebecca was more notable
+than was the decrease in contact.
+By T2, Janet described her relationship with Rebecca as
+“difficult” and reported that she had disagreements with
+Rebecca regarding parenting. In fact, Janet described Rebecca’s children as having “horrendous problems.” According to
+Janet, “I think Rebecca’s life is full of a great deal of stress
+and it is hard for me to relate to that.” In contrast, by T2,
+Janet’s other daughter, Elizabeth, had also become a mother,
+but was managing parenthood in a manner that better reflected
+Janet’s value expectations. In fact, Janet stated that she was
+the proudest of Elizabeth because, “Elizabeth has handled her
+professional life and her family in a good balance.” Not surprisingly, given these changes in her evaluation of her daughters’ management of their lives, at T2 Janet explained that she
+“feels more [of an emotional] bond” with Elizabeth than
+Rebecca.
+We did not find any cases in which mothers reconciled
+with adult children following transitions in the adult children’s lives. Instead, many of the mothers described being
+upset by transitions children had made earlier in the life
+course, such as leaving school or becoming divorced. These
+life-course transitions were particularly upsetting when mothers perceived the transitions as violating their beliefs and
+expectations for their adult children. These issues continued
+to disturb the mothers many years later regardless of the time
+that had elapsed since they occurred, often because these
+events were irreversible.
+The Role of Nuance in Understanding Changes
+in Estrangement
+We found no evidence that transitions in either mothers’ or
+adult children’s lives played a role in whether ties moved in
+or out of estrangement. This led us to question whether changes
+are abruptly triggered by particular events, or instead are the
+result of subtle differences in mothers’ and children’s interaction or closeness that, albeit sufficient in magnitude to result in
+being reclassified, do not reflect major shifts in the quality of
+their relationships. Further analyses of these cases indicated
+that, in fact, this appears to be the case.
+For example, at T1, when Loretta, a mother of four
+described her relationship with her youngest daughter, she said
+that she had to choose her words carefully with Brenda and
+described her as “loud” and “quick to get angry.” Despite this
+tension in their relationship, at T1 Loretta talked with Brenda
+on the phone a few times a month and made sure to remind
+Brenda to take her medicine for a chronic condition. By T2,
+however, Loretta explained that she did not have any contact
+with Brenda:
+Brenda’s a monster. She’s a monster. She’s something else. I don’t
+see her. She don’t have a phone. She doesn’t come around me too
+much. So, me and her relationship is not too well. She don’t call
+me. I don’t call her. I don’t think she loves me. I don’t think she
+knows what love is. She’s mean to me, but I love her. I don’t love
+her ways, but I love her is my daughter. And how she love me, she
+might not love me, I don’t know.
+Although Loretta’s description indicates greater difficulty in
+her relationship with Brenda by T2, the shift is in intensity
+rather than the development of new tensions. Thus, although
+there was a clear reduction in contact, and the quality of the
+relationship had declined, it was at least somewhat tense at both
+times.
+Next, we turned our attention to mother-adult child dyads
+that moved out of estrangement between T1 and T2. These
+mothers reported increased contact with their children between
+T1 and T2, however, this contact was often irregular, tense, and
+even sometimes unwanted. Although technically these relationships could be classified as “reconciled,” the mothers’
+descriptions of these relationships at T2 do not appear to reflect
+a true reconciliation. For example, at T1, Rose, a 74-year-old
+widowed mother of five, had not had contact with her son,
+John, in several years and defined their relationship as very
+distant. When asked to describe the differences in her children’s personalities at T1, Rose responded that John was
+“really for himself.”
+By T2, Rose stated that although she now had infrequent
+contact with John, she still had not seen him in almost 20 years.
+John sent Rose cards on her birthday and sometimes called her
+on the telephone; however, Rose found this occasional contact
+more disruptive than comforting. In particular, Rose did not
+like it when John called her when he had been drinking because
+he became rude and hurtful. In fact, Rose was so offended by
+Gilligan et al. 7Gilligan et al. 443
+John’s behavior on the telephone that she often hung up on him
+during conversations:
+I don’t like when he calls if he’s been drinking. And he’s nasty
+when he’s drinking. I hang up. I know it’s not nice, but I can’t
+tolerate it. I think no matter what ... he just doesn’t think ... when
+you talk to your mother you show respect.
+Similar to Rose, who avoided contact with her son because
+she was so deeply offended by his behavior, several other
+mothers expressed anxiety when their children contacted them
+unexpectedly. In particular, mothers described feeling upset
+when children who lived in close proximity showed up at their
+house unannounced.
+In the case described above, at T1, Judy, rarely saw her
+daughter Allison despite the fact that they lived fairly close
+to one another. When asked to describe Allison’s personality,
+Judy said, “To me, she’s jealous. I don’t know why. All her
+downfalls, she blames me for them.”
+By T2, Judy and Allison had slightly more contact with one
+another, but Judy’s description of their relationship was far
+from fully reconciled. In fact, Judy reported less closeness in
+their relationship. Further, Judy described a conscious effort to
+maintain distance in her relationship with her daughter.
+According to Judy, “Allison is a very strange person. I just
+leave ...she doesn’t listen to me ...so I just leave her alone.”
+A few of the mothers of continuously estranged children
+described reaching out to their children. However, these attempts
+at contact were unsuccessful because the children did not reciprocate. At T1, Barbara, mother of two daughters, described very
+little contact with her oldest daughter, Sarah. According to Barbara, “Sarah will not communicate. If I call her on the phone, she
+hangs up. This has been going on for 10 years.” Barbara described
+the same pattern of contact with Sarah at T2. “If I call her on the
+phone, she hangs up on me, she has been doing this for years.”
+In summary, transitions in mothers’ and adult children’s lives
+played a smaller role in processes of estrangement across time
+than anticipated. When mothers needed support when experiencing widowhood or major health events, they often relied on
+other adult children with whom they had an established history
+of support. Mothers were often upset by adult children’s life
+course transitions that had occurred in young adulthood and
+early age, many of which led to events or circumstances that
+were essentially irreversible. It appears that mothers were upset
+by these life course transitions when they initially happened, and
+that this frustration only amplified across time. Further analyses
+revealed that movement in and out of estrangement reflected
+nuanced changes in contact and closeness over time rather than
+abrupt changes resulting from recent transitions in either mothers’ or children’s lives. Mothers with offspring who were
+estranged at either wave typically described tension in their
+relationships with these children at both time points; however,
+there were noticeable increases in tension across time. Finally, in
+almost all cases, either the mothers or the adult children would
+occasionally try to contact each other; however, this contact was
+not welcomed or reciprocated.
+Discussion
+In this paper, we drew from the life course perspective, which
+emphasizes the “linked lives” of family members in different
+generations to examine changes in intergenerational estrangement between older mothers and adult children across a 7-year
+period. We examined patterns of stability and change in intergenerational estrangement and identified movement in and out
+of estrangement across time. We also examined the role of
+life-course transitions in both mothers’ and children’s lives in
+processes of estrangement across time.
+Transitions in mothers’ lives such as becoming widowed
+and developing serious health problems played a smaller role
+in the processes of estrangement across time than we anticipated. The findings suggested that when mothers experienced
+widowhood or serious health events they typically did not
+reconcile with estranged children, and instead relied on support
+from adult children with whom they had a sustained history of
+exchanging support. This finding is consistent with other work
+that demonstrates that older mothers prefer assistance from
+adult children who have been reliable sources of support in the
+past (Suitor et al., 2013). Thus, later-life intergenerational
+estrangement may reduce the size of the potential network of
+family members to provide care to parents as they age, possibly
+increasing stress for other adult children in the family as well as
+increasing the risk for unmet needs for care.
+Transitions in adult children’s lives also appeared to play a
+small role in changes in estrangement across the period of the
+study. However, it was common that transitions had, in fact,
+precipitated estrangement when the offspring were in young
+adulthood and early middle age (e.g., martial transitions, poor
+decisions regarding their educations and careers). This finding
+is consistent with previous work that has shown that events in
+adolescents’ lives are predictive of intergenerational estrangement later in early adulthood (Kim, 2006). Further, the qualitative data revealed that adult children’s life course events and
+transitions played a role in patterns of estrangement only when
+these events violated mothers’ values and expectations. This
+finding is consistent with other research that has shown that
+mothers assess their children’s successes and failures based on
+their own personal beliefs and values (Gilligan et al., 2015;
+Ryff et al., 1996; Ryff et al., 1994).
+Previous research has shown that older mothers often
+express disappointment in adult children, however, this disappointment does not necessarily result in intergenerational
+estrangement. For example, Gilligan and colleagues found that
+older mothers were not more likely to become estranged from
+adult children who had engaged in deviant behaviors (e.g.
+problems with substance abuse or the law). Instead, these mothers often reached out to those adult children and provided them
+with additional support (Gilligan et al., 2015). Similarly, work
+by Suitor and colleagues showed that mothers sometimes
+favored reformed deviants over all of their other offspring.
+Further, a recent qualitative article from the same group
+(Kincaid et al., 2021) revealed such cases of “prodigal children” occurred only when adult children desisted from their
+8 Research on Aging XX(X)444 Research on Aging 44(5-6)
+deviant behaviors and showed appreciation for their mothers’
+support in helping them overcome these problems. However,
+mothers in the current study did not report such changes in their
+relationships with any of the offspring from whom they were
+estranged at T1.
+The findings revealed fluctuations in the levels of contact
+and emotional closeness in the mother-adult child dyads across
+the 7-year period; however, these fluctuations were quite
+nuanced. Although some contact may have resumed over time,
+it appeared that this was despite the continuing presence of
+issues that had troubled the relationships in the past. As such,
+family members may have emotionally distanced themselves
+from each other even when they engaged in contact. We did not
+uncover any cases in which the mothers felt they had achieved
+a full reconnection. Our findings suggests that the process of
+moving out of estrangement is unlikely to reflect the depth of
+reconciliation desired by many individuals experiencing
+estrangement (Agllias, 2017; Coleman, 2009; Pillemer,
+2020). Thus, family practitioners working with later-life families should be aware that reconciliation may not be the desired
+outcome for older mothers or their adult children.
+This study contributes to a growing literature showing the
+relative stability in parent-adult child relations across the middle and later years. Although research on parent-child relations
+when offspring are adolescents and young adults has shown
+substantial changes across time (De Goede et al., 2009;
+Lefkowitz, 2005), research on adulthood has demonstrated
+considerable continuity once children reach middle age and
+parents enter the later years (Rurka et al., 2018; Schenk &
+Dykstra, 2012; Suitor et al., 2013). Similarly, our findings suggest that despite some nuanced changes, there is a relatively
+high degree of stability in intergenerational estrangement in
+later-life families. Mothers often articulated a theme that the
+overall dynamics in their relationships with estranged children
+had continued for several years, and in many cases for decades.
+However, because the data were collected 7 years apart, we
+were not able to consider all the potential changes that may
+have taken place across these 7 years. Future research should
+collect data on intergenerational estrangement across multiple
+time points with brief lags to better capture the smaller changes
+that later-life families may experience.
+Further researchers should also consider intergenerational
+estrangement in the context of the larger family network. If a
+mother is estranged from one of her adult children, is that child
+also estranged other siblings in the family? Does having an
+estranged child in the family affect the pattern of relationships
+among the siblings, compared to families in which there is no
+estrangement? The current study examined estrangement in
+families with multiple children. Are the processes of estrangement different in families in which there is only one adult
+child? Further, this study explored estrangement between older
+mothers and their adult children. Future research should consider older fathers’ estrangement from their adult children.
+Finally, research has shown that there is substantial transmission of closeness and conflict between parents and adult
+children (Birditt et al., 2012). Research should explore whether
+there is also transmission of estrangement across generations.
+Future research should also examine estrangement from
+multiple family members’ perspectives. In particular, obtaining
+qualitative data from multiple family members would facilitate
+a deeper understanding of the processes underlying this complex phenomenon (Reczek, 2014). The current study identified
+mother-child relationships as estranged based primarily on the
+reports of the mothers. However, it is important for future
+research to consider whether other family members identify
+the relationship as estranged. Consistent with Bengtson and
+Kuypers’s (1971) classic work on the intergenerational stake,
+mothers’ and their adult children’s reports of their interaction
+patterns and relationship quality often differ (Suitor et al.,
+2006).
+In the Within-Family Differences Study mothers provided
+the contact information for their adult children; however, most
+mothers did not have this information for their estranged adult
+children. As a result, few of the estranged children in the present study were interviewed (approximately 10%), preventing
+us from confirming mothers’ reports of estrangement with very
+many of those offspring directly. It would be especially beneficial to examine whether adult children identify themselves as
+estranged and to seek their perceptions of the estrangement.
+The life course perspective emphasizes continuity and
+change in family relationships across time (Bengtson & Allen,
+1993). These findings from this article illustrate the processes
+embodied in the life course perspective on family relations by
+exploring the nuanced ways in which family relationships
+evolve across time. This study contributes to a growing body
+of scholarly literature on intergenerational estrangement
+between mothers and their adult children, revealing that these
+relationships reflect the continuity found in other studies of
+parent-child relations across time in later-life families (Rurka
+et al., 2018; Schenk & Dykstra, 2012; Suitor et al., 2013).
+Taken together, the findings from this work indicate that intergenerational estrangement is a complex phenomenon that warrants future research.
+Declaration of Conflicting Interests
+The author(s) declared no potential conflicts of interest with respect to
+the research, authorship, and/or publication of this article.
+Funding
+The author(s) disclosed receipt of the following financial support for
+the research, authorship, and/or publication of this article: This project
+was supported by grants from the National Institute on Aging (RO1
+AG18869-01 and 2RO1 AG18869-04; J. Jill Suitor and Karl Pillemer,
+Co-Principal Investigators).
+ORCID iDs
+Megan Gilligan https://orcid.org/0000-0001-5321-5097
+J. Jill Suitor https://orcid.org/0000-0002-2956-8084
+Gilligan et al. 9Gilligan et al. 445
+References
+Agllias, K. (2017). Family estrangement: A matter of perspective.
+Routledge.
+Allen, K. R., Blieszner, R., & Roberto, K. A. (2000). Families in the
+middle and later years: A review and critique of research in the
+1990s. Journal of Marriage and Family, 62(4), 911–926. https://
+doi.org/10.1111/j.1741-3737.2000.00911.x
+Antonucci, T., Akiyama, H., & Takahashi, K. (2004). Attachment and
+close relationships across the life span. Attachment & Human
+Development, 6(4), 353–370.
+Bengtson, V. L. (2001). Beyond the nuclear family: The increasing
+importance of multigenerational bonds. Journal of Marriage and the
+Family, 63, 1–16. https://doi.org/10.1111/j.1741-3737.2001.00001.x
+Bengtson, V. L., & Allen, K. R. (1993). The life course perspective
+applied to families over time. In P. G. Boss, W. J. Doherty, R.
+LaRossa, W. R. Schumm, & S. K. Steinmetz (Eds.), Sourcebook of
+family theories and methods: A contextual approach (pp. 469–504).
+Plenum Press.
+Bengtson, V. L., & Kuypers, J. A. (1971). Generational difference and
+the developmental stake. The International Journal of Aging and
+Human Development, 2(4), 249–260. https://doi.org/10.2190/
+AG.2.4.b
+Birditt, K. S., Tighe, L. A., Fingerman, K. L., & Zarit, S. H. (2012).
+Intergenerational relationship quality across three generations. The
+Journals of Gerontology, Series B: Psychological Sciences and
+Social Sciences, 67(5), 627–638. https://doi.org/10.1093/geronb/
+gbs050
+Blake, L. (2017). Parents and children who are estranged in adulthood:
+A review and discussion of the literature. Journal of Family Theory
+& Review, 9(4), 521–536.
+Borkan, J. (1999). Immersion/crystallization. In B. F. Crabtree &
+W. L. Miller (Eds.), Doing qualitative research (2nd ed.,
+pp. 179–194). Sage Publications.
+Bowen, M. (1978). Family therapy in clinical practice. Jason
+Aronson.
+Bowen, M. (1982). Family therapy in clinical practice (2nd ed.). Jason
+Aronson.
+Burt, R. S. (2000). Decay functions. Social Networks, 22, 1–28.
+https://doi.org/10.1016/S0378-8733(99)00015-5
+Carstensen, L. (1992). Social and emotional patterns in adulthood:
+Support socioemotional selectivity theory. Psychology and Aging,
+7(3), 331–338. https://doi.org/10.1037/0882-7974.7.3.331
+Carstensen, L. L. (2019). Integrating cognitive and emotion paradigms
+to address the paradox of aging. Cognition and Emotion, 33(1),
+119–125.
+Carstensen, L., Fung, H. H., & Charles, S. T. (2003). Socioemotional
+selectivity theory and the regulation of emotion in the second half
+of life. Motivation and Emotion, 27(2), 103–123. https://doi.org/
+10.1023/A:1024569803230
+Charles, S. T., & Carstensen, L. L. (2010). Social and emotional aging.
+Annual Review of Psychology, 61, 383–409. https://doi.org/
+10.1146/annurevpsych.093008.100448
+Coleman, J. (2009). When parents hurt. Harper Collins.
+Condry, R. (2007). Families shamed: The consequences of crime for
+relatives of serious offenders. Willan Publishing.
+De Goede, I. H. A., Branje, S. J. T., & Meeus, W. H. J. (2009).
+Developmental changes in adolescents’ perceptions of relationships with their parents. Journal of Youth and Adolescence,
+38(1), 75–88. https://doi.org/10.1007/s10964-008-9286-7
+Dorrance Hall, E. (2017). The process of family member marginalization: Turning pointsexperienced by “black sheep”. Personal Relationships, 24(3), 491–512. https://doi.org/10.1111/pere.12196
+Elder, G. H. Jr. (1994). Time, human agency, and social change:
+Perspectives on the life course. Social Psychology Quarterly,
+57(1), 4–15. https://doi.org/10.2307/2786971
+Elder, & G. H.Jr. (Ed.). (1985). Life course dynamics: Trajectories
+and transitions, 1968– 1980. Cornell University Press.
+Feld, S. L. (1981). The focused organization of social ties. American
+Journal of Sociology, 86(5), 1015–1035. https://doi.org/10.1086/
+227352
+Feld, S. L., Suitor, J. J., & Hoegh, J. G. (2007). Describing changes in
+personal networks over time. Field Methods, 19(2), 218–236.
+https://doi.org/10.1177/1525822X06299134
+Fingerman, K. L., Hay, E. L., Dush, C. M. K., Cichy, K. E., &
+Hosterman, S. J. (2007). Parents’ and offspring’s perceptions of
+change and continuity when parents experience the transition to old
+age. Advances in Life Course Research, 12, 275–306. https://
+doi.org/10.1016/S1040-2608(07)12010-4
+Fingerman, K. L., Huo, M., & Birditt, K. S. (2020). A decade of
+research on intergenerational ties: Technological, economic, political, and demographic changes. Journal of Marriage and Family,
+82(1), 383–403. https://doi.org/10.1111/jomf.12604
+Fuller-Thomson, E. (2000). Loss of the kin-keeper? Sibling conflict
+following parental death. Omega—Journal of Death and Dying,
+40(4), 547–559. https://doi.org/10.2190/J357-QF31-F0FC-PV4U
+Fung, H. H., & Carstensen, L. L. (2006). Goals change when life’s
+fragility is primed: Lessons learned from older adults, the September 11 attacks and SARS. Social Cognition, 24(3), 248–278.
+https://doi.org/10.1521/soco.2006.24.3.248
+Gilligan, M., Suitor, J. J., Nam, S., Routh, B., Rurka, M., & Con, G.
+(2017). Family networks and psychological well-being in midlife.
+Social Sciences, 6(3), 94–108. https://doi.org/10.3390/socsci6
+030094
+Gilligan, M., Suitor, J. J., & Pillemer, K. (2013). Recent economic
+distress in midlife: Consequences for adult children’s relationship
+quality with their mothers. In P. N. Claster & S. L. Blair (Eds.),
+Contemporary perspectives in family research: Visions of the 21st
+century family-transforming structures and identities (Vol. 7,
+pp. 159–184). Emerald Group Limited.
+Gilligan, M., Suitor, J. J., & Pillemer, K. (2015). Estrangement
+between mothers and adult children: The role of norms and values.
+Journal of Marriage and Family, 77(4), 908–920. https://doi.org/
+10.1111/jomf.12207
+Green, K. M., Ensminger, M. E., Robertson, J. A., & Juon, H. S.
+(2006). Impact of adult sons’ incarceration on African American
+mothers’ psychological distress. Journal of Marriage and Family,
+68(2), 430–441. https://doi.org/10.1111/j.1741-3737.2006.00262.x
+Greenfield, E. A., & Marks, N. F. (2006). Linked lives: Adult children’s problems and their parents’ psychological and relational
+well-being. Journal of Marriage and the Family, 68(2), 442–454.
+https://doi.org/10.1111/j.1741-3737.2006.00263.x
+10 Research on Aging XX(X)446 Research on Aging 44(5-6)
+Gurrentz, B., & Mayol-Garcia, Y. (2021). Marriage, divorce, widowhood remain prevalent among older populations. US Census.
+Retrieved June 21, 2021, from https://www.census.gov/library/stor
+ies/2021/04/love-and-loss-among-older-adults.html
+Ha, J. H., & Ingersoll-Dayton, B. (2008). The effect of widowhood on
+intergenerational ambivalence. The Journals of Gerontology Series
+B: Psychological Sciences and Social Sciences, 63(1), S49–S58.
+Hammersmith, A. M. (2019). Life interrupted: Parents’ positivity and
+negativity toward children following children’s and parents’ transitions later in life. The Gerontologist, 59(3), 519–527.
+Hartnett, C. S., Fingerman, K. L., & Birditt, K. S. (2018). Without the
+ties that bind: US young adults who lack active parental relationships. Advances in Life Course Research, 35, 103–113.
+Homans, G. C. (1950). The human group. Harcourt.
+Homans, G. C. (1961). Social behavior: Its elementary forms.
+Harcourt.
+Kaufman, G., & Uhlenberg, P. (1998). Effects of life course transitions
+on the quality of relationships between adult children and their
+parents. Journal of Marriage and the Family, 924–938.
+Khodyakov, D., & Carr, D. (2009). The impact of late-life parental
+death on adult sibling relationships: Do parents’ advance directives
+help or hurt? Research on Aging, 31(5), 495–518. https://doi.org/
+10.1177/0164027509337193
+Kim, K. J. (2006). Parent–adolescent conflict, negative emotion, and
+estrangement from the family of origin. Research in Human
+Development, 3(1), 45–58. https://doi.org/10.1207/s15427617rh
+d0301_5
+Kincaid, R., Rurka, M., Suitor, J. J., Gilligan, M., Pillemer, K.,
+Mohebbi, L., & Mundell, N. (2021). Prodigal children: Why older
+mothers favor their once-deviant adult children. The Journals of
+Gerontology: Series B. https://doi.org/10.1093/geronb/gbab075
+Laub, J. H., & Sampson, R. J. (2003). Shared beginnings, divergent
+lives: Delinquent boys to age seventy. Harvard University Press.
+Lazarsfeld, P. F., & Merton, R. K. (1954). Friendship as social
+process: A substantive and methodological analysis. In M.
+Berger, T. Abel, & C. H. Page (Eds.), Freedom and control in
+modern society (pp. 18–66). Van Nostrand.
+Lefkowitz, E. S. (2005). “Things have gotten better” Developmental
+changes among emerging adults after the transition to university.
+Journal of Adolescent Research, 20(1), 40–63. https://doi.org/
+10.1177/0743558404271236
+McGrath, R., Al Snih, S., Markides, K., Hall, O., & Peterson, M.
+(2019). The burden of health conditions for middle-aged and older
+adults in the United States: disability-adjusted life years. BMC
+Geriatrics, 19(1), 1–13.
+Merton, R. K., & Merton, R. C. (1968). Social theory and social
+structure. Simon and Schuster.
+Moen, P., & Hernandez, E. (2009). Social convoys: Studying linked
+lives in time, context, and motion. In G. H. ElderJr & J. Z. Giele
+(Eds.), The craft of life course research (pp. 258–279). The
+Guilford Press.
+Moffitt, T. E. (1993). Adolescence-limited and life-course-persistent
+antisocial behavior: A developmental taxonomy. Psychological
+review, 100(4), 674.
+Pillemer, K. (2020). Fault lines: Fractured families and how to mend
+them. Hodder & Stoughton.
+Pillemer, K., Munsch, C. L., Fuller-Rowell, T., Riffin, C., & Suitor, J. J.
+(2012). Ambivalence toward adult children: Differences between
+mothers and fathers. Journal of Marriage and Family, 74(5),
+1101–1113. https://doi.org/10.1111/j.1741-3737.2012.01004.x
+Pillemer, K., Suitor, J. J., Mock, S. E., Sabir, M., Pardo, T. B., &
+Sechrist, J. (2007). Capturing the complexity of intergenerational
+relations: Exploring ambivalence within later-life families.
+Journal of Social Issues, 63(4), 775–791. https://doi.org/10.1111/
+j.1540-4560.2007.00536.x
+Reczek, C. (2014). Conducting a multi family member interview
+study. Family Process, 53(2), 318–335. https://doi.org/10.1111/
+famp.12060
+Rossi, A. S., & Rossi, P. P. H. (1990). Of human bonding: Parent child
+relations across the life course. Aldine de Gruyter.
+Rurka,M., Suitor, J. J., Peng, S., Con, G., Gilligan, M., & Hou, Y. (2018).
+Continuity and change in adult children’s perceptions of maternal
+favoritism: Consequences for relationships with siblings in midlife.
+In S. L. Hart & N. A. Jones (Eds.), Psychology of emotions, motivations and actions (pp. 239–255). Nova Science Publishers.
+Ryff, C. D., Lee, Y. H., Essex, M. J., & Schmutte, P. S. (1994). My
+children and me: Midlife evaluations of grown children and of self.
+Psychology and Aging, 9(2), 195. https://doi.org/10.1037//0882-
+7974.9.2.195
+Ryff, C. D., Schmutte, P. S., & Lee, Y. H. (1996). How children turn
+out: Implications for parental self-evaluation. The parental experience in midlife, 383–422.
+Saunders, B., Sim, J., Kingstone, T., Baker, S., Waterfield, J., Bartlam,
+B., Burroughs, H., & Jinks, C. (2018). Saturation in qualitative
+research: Exploring its conceptualization and operationalization.
+Quality & Quantity, 52(4), 1893–1907. https://doi.org/10.1007/
+s11135-017-0574-8
+Scharp, K. M. (2019). “You’re Not Welcome Here”: A grounded
+theory of family distancing. Communication Research, 46(4),
+427–455. https://doi.org/10.1177/0093650217715542
+Scharp, K. M., & Thomas, L. J. (2016). Family “bonds”: Making
+meaning of parent–child relationships in estrangement narratives.
+Journal of Family Communication, 16(1), 32–50. https://doi.org/
+10.1080/15267431.2015.1111215
+Schenk, N., & Dykstra, P. A. (2012). Continuity and change in intergenerational family relationships: An examination of shifts in relationship type over a three-year period. Advances in Life Course Research,
+17(3), 121–132. https://doi.org/10.1016/j.alcr.2012.01.004
+Settersten, R. A. Jr. (2006). Aging and the life course. In R. Binstock
+& L. George (Eds.), Handbook of aging and the social sciences
+(6th ed., pp. 3–19). Academic.
+Silverstein, M., & Bengtson, V. L. (1997). Intergenerational solidarity
+and the structure of adult child-parent relationships in American
+families. American Journal of Sociology, 103(2), 429–460. https://
+doi.org/10.1086/231213
+Suitor, J. J., Gilligan, M., Johnson, K., & Pillemer, K. (2014). Caregiving, perceptions of maternal favoritism, and tension among
+siblings. The Gerontologist, 54(4), 580–588. https://doi.org/
+10.1093/geront/gnt065
+Suitor, J. J., Gilligan, M., & Pillemer, K. (2011). Conceptualizing and
+measuring intergenerational ambivalence in later life. The Journals
+Gilligan et al. 11Gilligan et al. 447
+of Gerontology, Series B: Psychological Sciences and Social
+Sciences, 66(6), 769–781. https://doi.org/10.1093/geronb/gbr108
+Suitor, J. J., Gilligan, M., & Pillemer, K. (2013). Continuity and
+change in mothers’ favoritism toward offspring in adulthood.
+Journal of Marriage and Family, 75(5), 1229–1247. https://
+doi.org/10.1111/jomf.12067
+Suitor, J. J., Gilligan, M., & Pillemer, K. (2015). Stability, change, and
+complexity in later life families. In L. K. George & K. F. Ferraro
+(Eds.), Handbook of aging and the social sciences (8th ed.,
+pp. 206–226). Elsevier/Academic.
+Suitor, J. J., Sechrist, J., Steinhour, M., & Pillemer, K. (2006). “I’m
+sure she chose me!” Accuracy of children’s reports of mothers’
+favoritism in later life families. Family Relations, 55(5), 526–538.
+https://doi.org/10.1111/j.1741-3729.2006.00423.x
+Swartz, T. T. (2009). Intergenerational family relations in adulthood:
+Patterns, variations, and implications in the contemporary United
+States. Annual Review of Sociology, 35, 191–212. https://doi.org/
+10.1146/annurevsoc.34.040507.134615
+Titelman, P. (2003). Emotional cutoff: Bowen family systems theory
+perspectives. Haworth Press.
+Willson, A. E., Shuey, K. M., Elder, G. H. Jr, & Wickrama, K. A. S.
+(2006). Ambivalence in mother-adult child relations: A dyadic analysis. Social Psychology Quarterly, 69(3), 235–252. https://doi.org/
+10.1177/019027250606900302
+Author Biographies
+Megan Gilligan, PhD, is an Associate Professor in the Department of
+Human Development and Family Studies and a Faculty Associate of
+the Gerontology Program at Iowa State University.
+J. Jill Suitor, PhD, is a Distinguished Professor of Sociology and a
+member of the Center on Aging and the Life Course at Purdue
+University.
+Karl Pillemer, PhD, is the Hazel E. Reid Professor of Human Development at Cornell University and Professor of Gerontology in Medicine at the Weill Cornell Medical College.
+12 Research on Aging XX(X)

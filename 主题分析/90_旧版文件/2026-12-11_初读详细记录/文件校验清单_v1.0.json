@@ -1,0 +1,177 @@
+[
+  {
+    "path": "00_任务与背景_v1.0.md",
+    "size": 2588,
+    "sha256": "43d748015e976bd23f67c34a3da28207580d4097c4b4db8c181ed03610d7ffdf"
+  },
+  {
+    "path": "01_分析底稿/A01_编号底稿_v1.0.txt",
+    "size": 16598,
+    "sha256": "21c11d5ed0879a9746da7a6febf00a68f1c537ba2a254178e16f68f4902c1819"
+  },
+  {
+    "path": "01_分析底稿/B04_编号底稿_v1.0.txt",
+    "size": 41184,
+    "sha256": "41e5079d741ce818b1b9eb7a3ffeb8ef5e844b6d10f820b613f0dbfd2cd4899a"
+  },
+  {
+    "path": "01_分析底稿/C01_编号底稿_v1.0.txt",
+    "size": 29416,
+    "sha256": "13157e8a2bcba33eac2c51b65815f0a4f1bd119e6bfcbb695db452c4f9eb1e7d"
+  },
+  {
+    "path": "01_分析底稿/C06_编号底稿_v1.0.txt",
+    "size": 22261,
+    "sha256": "55e8beb002c5eb76081e3e3eed6cc9691c1577f0b5510782700c15b0d54f20b2"
+  },
+  {
+    "path": "02_初稿/A01_个案备忘录_v0.1.md",
+    "size": 3242,
+    "sha256": "39bf95db164002743ab5ffd531d2bd20d8c5aa914c86549ae5ec6d3b9f0fae43"
+  },
+  {
+    "path": "02_初稿/B04_个案备忘录_v0.1.md",
+    "size": 3319,
+    "sha256": "653b691047467b437ff6bce3af4ab69176e7fdf85a8a4d797324ce9c1ef45dc9"
+  },
+  {
+    "path": "02_初稿/C01_个案备忘录_v0.1.md",
+    "size": 3102,
+    "sha256": "d32977ecc0af874216c379c1ff1561ea4639f20bee2983b1d8024fa9420725f6"
+  },
+  {
+    "path": "02_初稿/C06_个案备忘录_v0.1.md",
+    "size": 3356,
+    "sha256": "d2e41c37d704f74a987a3c60c2952d46f64b06f1e68a77fe0b7067a0ac0811d6"
+  },
+  {
+    "path": "03_复核稿/A01_个案备忘录_v1.0.md",
+    "size": 3293,
+    "sha256": "c410cf69da894db2e4230b626ecc0404ae980c816119b1df5467cec9b089defa"
+  },
+  {
+    "path": "03_复核稿/B04_个案备忘录_v1.0.md",
+    "size": 3460,
+    "sha256": "b77f79b4a897719d93ce53ce74f567c24102fc0f5ceecd4a3094357637c8ed03"
+  },
+  {
+    "path": "03_复核稿/C01_个案备忘录_v1.0.md",
+    "size": 3269,
+    "sha256": "9319d786202c5c9995ba94863b10d2b1039ceb63a92cd1b3ecf13a704a4a9ea2"
+  },
+  {
+    "path": "03_复核稿/C06_个案备忘录_v1.0.md",
+    "size": 3544,
+    "sha256": "904ce6b0f41f4a643126eca0e233a185fd38420f9b2dd154a3fe9713aeae3d5d"
+  },
+  {
+    "path": "04_过程记录/A01_v0.1至v1.0.diff",
+    "size": 2650,
+    "sha256": "82b3f5c4b241270ca01da93917cf0ff2547938c274036fd8730857d9afab3435"
+  },
+  {
+    "path": "04_过程记录/B04_v0.1至v1.0.diff",
+    "size": 1007,
+    "sha256": "ddd433809e7497c9bd2b20bf89cbf1546f5f41e1894f94fba6c505164db2326f"
+  },
+  {
+    "path": "04_过程记录/C01_v0.1至v1.0.diff",
+    "size": 2392,
+    "sha256": "b130547039d9258491671a579e245a26ce848291ac1753126884e0761b07866e"
+  },
+  {
+    "path": "04_过程记录/C06_v0.1至v1.0.diff",
+    "size": 2405,
+    "sha256": "4fb7c8261ba4de48a511b1c3aea7340c3a76740877cae25a0e6d24c53303a0df"
+  },
+  {
+    "path": "04_过程记录/修改记录_v1.0.json",
+    "size": 4683,
+    "sha256": "9fa9695f1afe75e8d790daea7301b7faa797846b8f6acaf7ae0510a2fbfac729"
+  },
+  {
+    "path": "04_过程记录/关系时间线与核查_v1.0.json",
+    "size": 7617,
+    "sha256": "d42f3940fe3349f9be653b10816af0547a5eefd5f17aae412b376c0cc38faac2"
+  },
+  {
+    "path": "04_过程记录/引文清单_v0.1.json",
+    "size": 9848,
+    "sha256": "73505826552563737a74c61e88ddb481440a079dca864cb97828d9e8412a767e"
+  },
+  {
+    "path": "04_过程记录/引文清单_v1.0.json",
+    "size": 21245,
+    "sha256": "58f7be9cbdb4759e108052fc2d4d97f2458b9e065f75afe9d84568a609168626"
+  },
+  {
+    "path": "04_过程记录/执行计划_本轮读取快照.txt",
+    "size": 3265,
+    "sha256": "0c9fe392829e7ef75d9e494a9a3c6c199a23ff491ae93c4127528371190275e0"
+  },
+  {
+    "path": "04_过程记录/来源清单_v1.0.json",
+    "size": 5054,
+    "sha256": "797c7d9be00c78c2ae52ca8f9cfff51cf1f6b168d495d963da60c07ceebe2599"
+  },
+  {
+    "path": "04_过程记录/核查结果_v1.0.json",
+    "size": 652,
+    "sha256": "94a29e3b7eac816de9e3f565676e64239c57bce83c1e44c40e6c517e831b7737"
+  },
+  {
+    "path": "04_过程记录/编号段落_v1.0.json",
+    "size": 172047,
+    "sha256": "1965453ffca7223f6f69262182a7ddd5e254af3c00b3983d8c53bfe3cce16cfe"
+  },
+  {
+    "path": "04_过程记录/脚本/build_round1.py",
+    "size": 10780,
+    "sha256": "14f082d991687650b292a29db507a009661239239add83bacc1279768ce51a1c"
+  },
+  {
+    "path": "04_过程记录/脚本/finalize_round1.py",
+    "size": 7232,
+    "sha256": "9269a18cc61fce5929a5e86b43f4dbec5a3df78aa651ccc59fa61dcb8868533d"
+  },
+  {
+    "path": "04_过程记录/脚本/prepare_round1.py",
+    "size": 2023,
+    "sha256": "fcb6fcd6872765f54ebc76d96d6a2b5b90195b913b03fb03cc474eacc293fd00"
+  },
+  {
+    "path": "04_过程记录/脚本/redact_b04.py",
+    "size": 2454,
+    "sha256": "63305a10d0ba01f7611446829cc5cf4b24f55a5cc1a423c2f7988e17b0618e51"
+  },
+  {
+    "path": "04_过程记录/脚本/revise_round1.py",
+    "size": 5876,
+    "sha256": "da691c07502847f53ecc90594a953937e264369c6ce7d4be0aa4c664ca63be01"
+  },
+  {
+    "path": "04_过程记录/运行记录.jsonl",
+    "size": 1542,
+    "sha256": "29f23ccdb2895616a7413978955375cac3e4e721f1cac4ebe08356f7a3c10c37"
+  },
+  {
+    "path": "第一轮_任务与保存说明_v1.0.docx",
+    "size": 38902,
+    "sha256": "062f65561059006246dad2a820c4a605802bcf10acb55b700be905700e63a32b"
+  },
+  {
+    "path": "第一轮_四份个案备忘录_v1.0.docx",
+    "size": 44861,
+    "sha256": "b346ba36c1cffa62ffe732b58b29d5e3a685cc47e6e2345160911d9cc3406d02"
+  },
+  {
+    "path": "第一轮_证据与过程记录_v1.0.xlsx",
+    "size": 32274,
+    "sha256": "618cc832dc3c58544653c8b3951ea3b330724451b1202dde6ed2e6ed64a41ca9"
+  },
+  {
+    "path": "阅读说明.md",
+    "size": 1055,
+    "sha256": "2fb2b9ac298cb4a4755e3afe80ca8bb29baa8b6cabdf93e506402744d128c43b"
+  }
+]

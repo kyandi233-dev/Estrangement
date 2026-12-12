@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-12",
+  "version": "v1.0",
+  "basis": [
+    {
+      "kind": "prior_report",
+      "id": "1enjd7yRbuAQKrgI1UEV3cMniodP_3ZtW",
+      "title": "亲子疏离、低接触、断联与重新连接访谈项目：方法重建、文献精读与初步分析框架.docx",
+      "url": "https://drive.google.com/file/d/1enjd7yRbuAQKrgI1UEV3cMniodP_3ZtW",
+      "modified": "2026-12-09T15:34:59.347Z"
+    },
+    {
+      "kind": "prior_report",
+      "id": "1N8iSLsuOPCPAHvkqVlez7tBv7K61QG-y",
+      "title": "主题分析与家庭疏离：文献精读及四份访谈的分析建议.docx",
+      "url": "https://drive.google.com/file/d/1N8iSLsuOPCPAHvkqVlez7tBv7K61QG-y",
+      "modified": "2026-12-10T14:38:26.915Z"
+    },
+    {
+      "kind": "prior_report",
+      "id": "14v94YVHDWUMVHo69LDKFHXzZ8KjOfazs",
+      "title": "四份亲子关系访谈的IPA与RTA分析方案及选择说明.docx",
+      "url": "https://drive.google.com/file/d/14v94YVHDWUMVHo69LDKFHXzZ8KjOfazs",
+      "modified": "2026-12-11T13:12:50.402Z"
+    },
+    {
+      "kind": "prior_report",
+      "id": "1eZ0UaiIE5c2JuytMSBzeVmHQvsF5A1uc",
+      "title": "四份亲子关系访谈AI辅助RTA研究计划（简明执行版）.docx",
+      "url": "https://drive.google.com/file/d/1eZ0UaiIE5c2JuytMSBzeVmHQvsF5A1uc",
+      "modified": "2026-12-11T12:24:29.929Z"
+    },
+    {
+      "kind": "project_document",
+      "id": "1GMSJqL1nQHLgZumPYyazX5iG0ERWEkvK",
+      "title": "1103-提交的访谈报告.docx",
+      "url": "https://drive.google.com/file/d/1GMSJqL1nQHLgZumPYyazX5iG0ERWEkvK",
+      "modified": "2026-11-23T13:38:32.193Z"
+    },
+    {
+      "kind": "project_document",
+      "id": "1otYGiIt5xgmvudha3zgLyhAqSasoVHLo",
+      "title": "1110-问卷结果整理.docx",
+      "url": "https://drive.google.com/file/d/1otYGiIt5xgmvudha3zgLyhAqSasoVHLo",
+      "modified": "2026-11-23T13:34:01.885Z"
+    },
+    {
+      "kind": "project_document",
+      "id": "1zAaSY5cMOR4CSJ_KpiMIaGI-3-u1mJU-",
+      "title": "1105-问卷修订版.docx",
+      "url": "https://drive.google.com/file/d/1zAaSY5cMOR4CSJ_KpiMIaGI-3-u1mJU-",
+      "modified": "2026-11-05T13:22:17.851Z"
+    }
+  ],
+  "changes": [
+    {
+      "from": "原提交报告关注联系状态的形成、维持、变化及影响",
+      "to": "保留经验范围，聚焦子女对关系的理解及相处选择和调整",
+      "why": "回应用户对主体性的明确要求，并衔接原提纲中的决定、行动、保留往来及未来期待。"
+    },
+    {
+      "from": "旧执行计划以前期借鉴IPA细读、随后RTA开展分析",
+      "to": "单独保存IPA个案分析，再在独立记录中开展RTA，以对照备忘录说明相互影响",
+      "why": "采用用户认可的两部分衔接安排，明确各自的方法工作和记录用途。"
+    },
+    {
+      "from": "第一轮已保存个案备忘录和精选引文",
+      "to": "后续新增全文锚定注释、初步主题、个案主题及修改轨迹",
+      "why": "补充用户要求的细读过程及个案内部联系。"
+    }
+  ],
+  "scope": "本次交付研究设计说明；下一轮分析任务为C01全文IPA个案分析。",
+  "formatting": "黑体三号标题；黑体小四一级标题；宋体五号正文及小标题；Times New Roman英文；纯黑全线表格。",
+  "generation": "文字方案由本次对话撰写；build_current_design.py仅将已撰写的Markdown排版为Word。",
+  "files": {
+    "word": "/workspace/主题分析/研究背景、研究问题与IPA—RTA分析流程（当前方案）.docx",
+    "source": "/workspace/主题分析/研究设计_2026-12-12/研究背景、研究问题与分析流程_v1.0.md",
+    "word_md5": "044350017a4b76c1eac88c6bd1eb6997"
+  }
+}

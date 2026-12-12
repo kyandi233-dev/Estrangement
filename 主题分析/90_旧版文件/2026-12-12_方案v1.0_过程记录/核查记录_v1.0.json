@@ -1,0 +1,67 @@
+{
+  "pages": 5,
+  "pages_text": [
+    {
+      "page": 1,
+      "chars": 1398,
+      "begin": "1\n亲子关系疏远中的相处选择\n研究背景、研究问题与IPA—RTA 分析流程\n2026 年12 月12 日｜当前研究设计\n",
+      "end": "表述、修改理由和涉及材料。Braun 与Clarke（2006，pp. 85–86）\n区分研究问题、访谈问题与分析中的问题，并讨论研究问题在分析过程中的发展。\n"
+    },
+    {
+      "page": 2,
+      "chars": 1473,
+      "begin": "2\n三、当前采用的方法及两部分的关系\n本项目采用以下安排：先按解释性现象学分析（Interpretative Pheno",
+      "end": "明片段与整体之间的理解循\n环；Smith 等（1999，“A Table of Themes”）提出多次经过分析阶段、调整主题。每轮保存初稿、修订\n稿及理由。\n"
+    },
+    {
+      "page": 3,
+      "chars": 1281,
+      "begin": "3\n五、原文批注、个案联系与反思怎样记录\n描述性注释关注这个人讲述的重要人物、事件、行动、感受及本人理解；语言性注释关注",
+      "end": "得更重要时，另开IPA 修订稿说明变化。已保\n存的版本继续保留。两种分析对同一片段的不同解释，可以进入研究者讨论和对照记录；讨论关注解\n释怎样成立、怎样深化。\n"
+    },
+    {
+      "page": 4,
+      "chars": 1342,
+      "begin": "4\n七、第二部分：RTA 怎样从编码走向主题\nRTA 第一轮在每份原文上记录与研究问题有关的经历、评价、行动、期待和处境",
+      "end": "对照及修订记录、\nRTA 主题分析稿和完整引文定位。下一轮实际任务从C01 全文IPA 个案分析开始，范围为阅读、探索\n性注释、初步主题、个案整合及回看修订。\n"
+    },
+    {
+      "page": 5,
+      "chars": 2472,
+      "begin": "5\n参考文献与项目材料\nAgllias, K. (2018). Missing family: The adult ch",
+      "end": "调整写入研究主问题；将旧执行计划中的“借鉴IPA 细读”展开为单独保存的IPA 个案分\n析，再以独立记录开展RTA。既有第一轮材料继续作为初读与来源记录保存。\n"
+    }
+  ],
+  "styles": {
+    "Title": {
+      "size": 16.0,
+      "bold": true,
+      "latin": "Times New Roman",
+      "chinese": "黑体"
+    },
+    "Heading 1": {
+      "size": 12.0,
+      "bold": true,
+      "latin": "Times New Roman",
+      "chinese": "黑体"
+    },
+    "Heading 2": {
+      "size": 10.5,
+      "bold": true,
+      "latin": "Times New Roman",
+      "chinese": "宋体"
+    },
+    "Normal": {
+      "size": 10.5,
+      "bold": false,
+      "latin": "Times New Roman",
+      "chinese": "宋体"
+    }
+  },
+  "tables": 3,
+  "table_borders_black": true,
+  "paragraph_borders": 0,
+  "word_md5": "044350017a4b76c1eac88c6bd1eb6997",
+  "source_sha256": "6540cc8ef8cba6f2d2c49daa85998a534d6f5960fba1318ed418003fd2b4c629",
+  "checked_on": "2026-12-12"
+}

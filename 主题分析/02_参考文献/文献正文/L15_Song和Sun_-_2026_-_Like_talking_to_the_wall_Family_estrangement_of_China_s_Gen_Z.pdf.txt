@@ -1,0 +1,733 @@
+RESEARCH
+“Like talking to the wall”: Family estrangement of
+China’s Gen Z
+Xia Song | Naijuan Sun
+College of Management Science and
+Engineering, China Jiliang University,
+Hangzhou, China
+Correspondence
+Naijuan Sun, College of Management Science
+and Engineering, China Jiliang University,
+258 Xueyuan Street, Qiantang District,
+Hangzhou, Zhejiang Province, China.
+Email: sunnaijuan@cjlu.edu.cn
+Funding information
+National Social Science Fund of China, Grant/
+Award Number: 23BGL254
+ABSTRACT
+Objective: This study employs a grounded theory
+approach to explore the experience of family estrangement
+among adult children of China’s Gen Z, aiming to uncover
+its underlying mechanisms and dynamic characteristics.
+Background: Despite its increasing prevalence, family
+estrangement remains insufficiently theorized and measured, particularly among China’s Gen Z, whose distinct
+experiences call for culturally sensitive frameworks and
+tools.
+Method: Using questionnaire screening, 60 Gen Z participants from different Chinese areas were selected for indepth interviews designed to explore the causes and manifestations of family estrangement.
+Results: Analysis identified six key dimensions of estrangement: (a) communication quality, (b) communication frequency, (c) physical and psychological distance,
+(d) negative events, (e) role reciprocity, and (f ) support
+from other family members. On the basis of these findings,
+the study proposes a conceptual framework to assess the
+severity of estrangement.
+Conclusion: The findings suggest that family estrangement
+among China’s Gen Z adult children is not a monolithic
+or linear phenomenon but rather a complex construct
+characterized by internal contradictions and multiple
+facets.
+Implications: This study contributes theoretical foundation
+for enhancing the understanding of family estrangement
+among Gen Z adult children. It also offers a multidimensional structure for assessing estrangement, thereby
+providing evidence-based support for interventions aimed
+at fostering healthier and more positive family
+relationships.
+Author note: This work was supported by the National Social Science Fund of China (Grant No. 23BGL254), which provides financial
+support for the data collection and the implementation of the study.
+Received: 6 May 2025 Revised: 17 January 2026 Accepted: 10 February 2026
+DOI: 10.1111/fare.70182
+© 2026 National Council on Family Relations.
+2972 wileyonlinelibrary.com/journal/fare Family Relations. 2026;75:2972–2989.KEYWORDS
+family estrangement, Gen Z, generation gap, grounded theory
+Contrary to the idealized notion of enduring family bonds (Scharp et al., 2021), research indicates that family estrangement is surprisingly common, potentially rivaling the prevalence of
+divorce (Conti, 2015). For instance, a random-sample survey revealed that approximately 32%
+of parents reported experiencing estrangement from their children (Gilligan et al., 2015).
+Gen Z, typically defined as those born in 1995 or later (Bassiouni & Hackley, 2014), has navigated rapid digitalization and significant cultural shifts, leading to patterns of estrangement that
+may differ from those of previous generations. However, a universally accepted definition of
+family estrangement is lacking in the existing literature, especially one tailored to the unique
+cultural context of China.
+Against this backdrop, there is a need to develop a theoretically grounded framework to better explain how family estrangement takes shape and is experienced. To this end, the present
+study draws on two complementary theoretical perspectives. Bowen’s(1993) family systems theory highlights estrangement as an inner relational process shaped by differentiation, emotional
+cutoff, and intergenerational emotional patterns, whereas Bronfenbrenner’s(1979;
+Bronfenbrenner & Morris, 2007) ecological perspective draws attention to the outer contextual
+environments surrounding family life, particularly the availability of microsystem support networks and their influence on how estrangement is experienced and managed. Together, these
+perspectives inform the conceptual orientation of the study, allowing estrangement to be examined as both a relational process and a contextually situated phenomenon. Guided by this orientation, the study addresses the following research questions: (a) How is family estrangement
+conceptualized and experienced by adult children of China’s Gen Z? (b) How can the degree of
+family estrangement within this demographic be effectively measured? (c) What strategies can
+be employed to address family estrangement among China’s Gen Z adult children effectively
+and foster positive, nurturing family relationships? Answering these questions is essential for
+deepening understanding of the family dynamics characterizing Gen Z in China.
+CHINESE SOCIOCULTURAL BACKGROUND AND FAMILY
+RELATIONSHIP
+For more than two millennia, Confucianism has been the moral and ideological foundation of
+Chinese society (Hofstede, 2001). Emphasizing collective responsibility and social order, it
+aligns closely with contemporary notions of collectivism (Chuang et al., 2018) and has profoundly shaped Chinese family structures and intergenerational relationships. In Confucian culture, family order is grounded in hierarchy, with clearly defined generational roles and an
+expectation of obedience to elders (Ho, 1981). Central to this system is filial piety, which reinforces parent-centered authority and positions children as subordinate (Ho, 1986). Sustained by
+social norms, this model endures over time, restricting flexibility in parent–child interactions
+and weakening emotional connectedness (Chou, 2011).
+Although parenting concepts have evolved, the traditional authoritarian model of filial piety
+continues to exert influence through prevailing social norms (Chou, 2011). Studies indicate that
+Chinese parents exercise stronger control over their children than Western parents, often by
+directing life choices, disregarding personal preferences, and imposing expectations (Luo
+et al., 2013; Shan, 2022). A 2024 survey by China Youth Daily reports that children most resent
+parental disregard for their opinions (63.3%) and authoritarian behavior (61.6%). Raised in
+more open, pluralistic environments, Generation Z exhibits stronger self-identity and clearer
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2973
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseemotional boundaries (Twenge, 2017). When faced with controlling parental communication,
+they frequently experience cognitive dissonance and emotional distancing. This tension between
+control and independence, obedience and autonomy, presents significant structural challenges
+to traditional parent–child relationships.
+THE CONCEPT OF FAMILY ESTRANGEMENT
+Family estrangement is recognized as a common phenomenon, yet it remains relatively
+underresearched, particularly within the sociology of family and personal life (Barnwell, 2024).
+Recent research often defines estrangement as a process involving the reduction of relational
+interdependence, where either parents or children voluntarily maintain distance by disengaging
+from the relationship (Scharp & Thomas, 2016). Alternatively, some studies characterize
+estrangement as a process of decreasing interdependence where distance is voluntarily
+maintained through negative relational dynamics (Blake, 2017). Research by Agllias (2017)
+highlighted the emotional distress faced by parents estranged from their adult children, whereas
+Scharp (2019) investigated the spontaneous emergence of distance in parent–child relationships.
+Both lines of research characterize estrangement as a painful experience, noting that individuals
+involved often struggle to comprehend the reasons behind the estrangement and its consequences (Agllias, 2013b; Scharp & Thomas, 2016).
+Drawing on this background, this study defines family estrangement among China’s
+Gen Z as a family structure or relational rupture resulting from negative interactions,
+characterized subjectively by weakened emotional bonds and increased psychological distance, and objectively by greater geographic separation and lack of contact among family
+members. Unlike Western cultural models in which familial detachment might be more
+readily framed by individual autonomy, intergenerational estrangement among China’s
+Gen Z appears to possess a unique dialectical quality. This phenomenon stems from the
+inherent tensions between traditional Confucian filial piety and the values of modern individualism, creating a complex and often ambivalent emotional landscape. Essentially, it
+involves a dynamic interplay between three core elements: adherence to ritualized obligations, a sense of intergenerational emotional debt, and the exercise of parental authority
+or governance.
+DIMENSIONAL FEATURES OF FAMILY ESTRANGEMENT
+Family estrangement typically manifests as both physical and emotional distance between family members (Scharp, 2017b). Physical distance encompasses the spatial and practical separation
+between family members, which can involve extended periods without communication, nonparticipation in family activities, or a complete cessation of contact (Scharp, 2017b). For Gen Z
+adult children, maintaining physical distance may function as a self-protective strategy against
+perceived parental verbal abuse or intrusive interference in their personal lives. While physical
+distancing might mitigate immediate conflict, it can concurrently weaken familial emotional
+bonds and impede future relationship repair. Emotional distance pertains to the psychological
+and affective barriers within families, manifesting as a lack of emotional support, strained interactions, and diminished trust (Agllias, 2016). Discrepancies in values and lifestyles between
+adult children and their parents frequently erect emotional communication barriers, potentially
+escalating into significant conflicts (Scharp et al., 2015). Furthermore, adult children who have
+experienced parental abuse or neglect may harbor negative feelings toward their parents, exacerbating emotional estrangement (Agllias, 2013a).
+2974 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseATTRIBUTIONS OF FAMILY ESTRANGEMENT
+The etiology of family estrangement is complex, involving a confluence of multiple structural
+and dynamic factors. Existing research identifies parental divorce, domestic violence, and significant disparities in values and behaviors between parents and children as key triggers for family
+estrangement (Agllias, 2015). These factors not only shape internal family interaction patterns
+but also profoundly influence the trajectory of parent–child relationships over time. Studies suggest that estrangement initiated by adult children is frequently linked to negative parental
+behaviors that erode trust and goodwill within the intergenerational relationship
+(Agllias, 2016). Such negative behaviors often fall into three broad categories: (a) abuse (emotional, physical, or neglect), (b) inappropriate communication or actions, and (c) marital infidelity or betrayal. Crucially, family estrangement is typically not precipitated by a single incident
+but rather develops cumulatively from multiple emotional disconnections or damaging experiences, often originating in childhood or adolescence (Agllias, 2016).
+THE EFFECTS OF FAMILY ESTRANGEMENT
+Family estrangement exerts profound effects on both the individuals involved and the broader
+family system. Parents experiencing estrangement often report significant emotional distress,
+social isolation, and a challenging loss of parental role identity (Agllias, 2013a). Concurrently,
+adult children experiencing estrangement frequently grapple with negative emotions, including
+anger, shock, and sadness (Agllias 2017). Many parents perceive estrangement from their adult
+children as a major life loss, contending not only with profound grief and suppressed sorrow
+but also potentially facing social stigma associated with the fractured relationship. Furthermore, adult children navigating estrangement often endure persistent feelings of loss and sadness, which can subsequently impair their capacity for trust and adversely affect their broader
+interpersonal relationships (Agllias, 2013b).
+ADDRESSING STRATEGIES OF FAMILY ESTRANGEMENT
+To address estrangement, prior studies have indicated that family members employ various
+strategies either to sustain the estranged relationship or to attempt to restore it. For instance,
+motivated by a desire to preserve connection, many parents continue to reach out to their adult
+children, such as by keeping in contact through letters, emails, or text messages
+(Agllias, 2013a). In contrast, adult children often gradually redirect their attention and emotional resources from the parent–child relationship to their own health and well-being, including
+formal education in psychology, counselling, and reading self-help literature (Agllias 2017).
+Notably, both parents and adult children might be able to ask for social support to better
+understand which aspects of the “estrangement continuum” should be adjusted or maintained
+(Scharp, 2017b).
+METHODOLOGY
+Grounded theory methodology based on field interviews is particularly well suited for
+uncovering underlying causal mechanisms and fostering the organic development of theory
+through systematic data analysis and conceptualization (Glaser et al., 1968). This characteristic
+aligns closely with the present study’s focus on the complex, dynamic, and theoretically underdeveloped phenomenon of family estrangement among adult children of China’s Generation
+Z. Accordingly, this research adopts a procedural grounded theory approach, to systematically
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2975
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseinvestigate the causal dynamics, progressive manifestations, and typological features of this
+phenomenon.
+Participants
+The sample comprised 60 Gen Z adult children (aged 18–29), recruited from 26 urban and
+17 rural areas across China. Given complex social context and marked cultural differences
+between urban and rural settings (Li et al., 2023), both groups were included for comparative
+analysis. The sample (27 female, 33 male) was selected through targeted questionnaire screening
+using predefined criteria: (a) current conflict with parents, poor relationship quality, and distress over the parent–child dynamic; (b) consideration or pursuit of distancing from parents;
+and (c) aged 18 to 29. For this study, individuals meeting these criteria were operationally
+defined as experiencing “estrangement” from their parents (see Table 1).
+Interview process
+Following Charmaz (2014), who recommends conducting practice interviews when studying
+sensitive topics to mitigate potential bias and methodological errors, this study incorporated a
+pilot phase. Adhering to this guidance, a pilot study was conducted with five Gen Z adult children who reported experiencing estrangement from their parents. The pilot aimed to assess participant responsiveness to the interview protocol and to inform preliminary data analysis
+strategies. Based on feedback from the pilot participants, the research team refined the interview guide to probe adult children’s perceptions of psychological distance more effectively and
+incorporate discussions on negative parenting styles and feelings of indebtedness toward
+parents.
+After sample selection, all participants meeting the inclusion criteria took part in
+semistructured, in-depth interviews (see Table 2). Each interview lasted approximately 10 to
+20 minutes, was audio-recorded with participant permission, and was subsequently transcribed
+verbatim. During transcription, all identifying participant information was anonymized or replaced with pseudonyms to ensure confidentiality. Recognizing the sensitive nature of family
+estrangement, researchers avoided using the explicit term estrangement during interviews to
+minimize potential psychological discomfort for participants. Instead, interviewers guided conversations using more neutral and indirect language. Furthermore, before interviews began,
+researchers explicitly informed participants of their right to pause or terminate the interview at
+any point, ensuring their autonomy and psychological well-being. Upon completion of the
+interview, each participant received 30 RMB as compensation for their time.
+Data analysis
+Employing procedural grounded theory coding framework (Charmaz, 2014), the interview transcripts from urban and rural participants were analyzed in four distinct stages. In the first stage,
+the research team developed an initial coding scheme informed by existing literature on the definitions and characteristics of family estrangement. Subsequently, building on Scharp’s(2017b)
+grounded theory framework on estrangement, dimensions capturing the specific features of
+family estrangement in the Chinese context were identified to enhance coding effectiveness.
+Concurrently, an initial coding was performed on a subset (10%) of the data, and these results
+were compared against the developing coding scheme. The coding scheme was refined based on
+this comparative analysis. In the second stage, coders independently coded the full dataset using
+2976 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseTABLE 1 Research participants and demographics.
+Pseudonym Age Gender Region Residential status Residential area Only child
+11 24–29 F Hangzhou Separate from parents Urban No
+185 24–29 M Hangzhou Separate from parents Urban No
+Chen 18–23 M Wuhan With parents Urban Yes
+SanmMeng 24–29 M Tangshan With parents Urban No
+Ms. Jia 24–29 F Hefei With parents Urban Yes
+wolfberry 24–29 M Hangzhou Separate from parents Urban No
+MiMihu 24–29 F Jiaxing Separate from parents Urban No
+U 18–23 F Nanjing With parents Urban Yes
+Luqi 24–29 M Hangzhou Separate from parents Urban No
+Linyi 18–23 F Suzhou With parents Urban Yes
+00 24–29 F Jiaxing With parents Urban No
+Lu 18–23 F Ningbo With parents Urban Yes
+Yang 24–29 F Hangzhou Separate from parents Urban Yes
+Shadows 24–29 M Tianjin Separate from parents Urban Yes
+Ms. Zhang 24–29 F Liaocheng With parents Urban No
+Yao 18–23 M Hangzhou With parents Urban No
+Ok 24–29 F Ningbo With parents Urban Yes
+Yabi 18–23 F Jinhua Separate from parents Urban No
+Wang 24–29 F Hangzhou With parents Urban No
+Bai 18–23 M Wenzhou Separate from parents Urban No
+Kaka 24–29 F Jiaxing With one parent Urban Yes
+Fang 18–23 F Foshan With parents Urban No
+Huang 18–23 M Guangzhou With parents Urban No
+Leaf 18–23 F Nanchang Separate from parents Urban Yes
+Wu 24–29 M Harbin Separate from parents Urban Yes
+Gu 24–29 M Bengbu With one parent Urban No
+Tian 24–29 F Jiujiang With parents Urban No
+Qiao 24–29 F Chengdu Separate from parents Urban Yes
+Wenwen 24–29 F Guangzhou Separate from parents Urban No
+Deng 18–23 F Hangzhou Separate from parents Urban Yes
+Cola 18–23 M Chengdu With parents Urban Yes
+Mobai 18–23 M Dongguan Separate from parents Urban No
+Yiming 18–23 M Jinan Separate from parents Urban No
+157 24–29 F Quanzhou Separate from parents Urban No
+Beautiful 24–29 F Nanjing With one parent Urban No
+Cai 18–23 F Shenzhen Separate from parents Urban No
+99 24–29 M Chaozhou With one parent Urban No
+Lee 24–29 M Yulin With one parent Urban Yes
+Jiaxing 18–23 F Hohhot Separate from parents Urban Yes
+Qin 18–23 F Chengdu Separate from parents Urban No
+Yue 18–23 F Chongqing Separate from parents Rural Yes
+Jia 24–29 M Chongqing Separate from parents Rural No
+(Continues)
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2977
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseNVivo 15. This involved line-by-line analysis of the transcripts, extracting statements pertinent
+to the concept of family estrangement, followed by intercoder reliability checks to ensure consistency and accuracy. The third stage involved axial coding, where the open codes generated previously were systematically related and organized, facilitated through collaborative discussions
+within the research team and expert consultations. Multiple rounds of discussion led to consensus on the emerging categories and their relationships, enhancing the reliability and validity of
+the coding structure. The fourth stage involved selective coding to synthesize and integrate the
+categories further to identify core theoretical concepts. The research team engaged in further indepth discussions until consensus was achieved, ultimately identifying two core categories:
+objective estrangement and subjective estrangement.
+Theoretical saturation was assessed by analyzing data from an additional five randomly
+selected participants to determine if new concepts or categories emerged. The analysis indicated
+that no new significant categories or relational patterns surfaced during this validation phase.
+Therefore, the developed theoretical model was deemed to have reached saturation, suggesting
+conceptual completeness based on the collected data.
+RESULTS
+Using a grounded theory approach, this study identified six dimensions of family estrangement
+among China’s Generation Z adult children, reflecting specific local cultural variations
+(Figure 1). These dimensions were grouped into two core categories: “subjective estrangement,”
+capturing personal experiences such as communication quality, role reciprocity, and family support, and “objective estrangement,” reflecting observable behaviors such as communication frequency, physical and psychological distance, and negative events. Although the dimensions
+themselves were consistent across urban and rural participants, the intensity of specific dimensions varied between these contexts. The study further found that within China’s familyTABLE 1 (Continued)
+Pseudonym Age Gender Region Residential status Residential area Only child
+Su 24–29 F Chongqing Separate from parents Rural No
+Zhang 24–29 M Heze With parents Rural Yes
+Ning 24–29 M Weifang Separate from parents Rural Yes
+Lee 18–23 M Luoyang With parents Rural No
+Mei 18–23 F Xining Separate from parents Rural No
+Cheng 18–23 M Guangzhou Separate from parents Rural Yes
+Ran 18–23 M Wuhan Separate from parents Rural Yes
+Lili 18–23 F Lüliang Separate from parents Rural No
+Bing 18–23 M Harbin With parents Rural Yes
+Lei 18–23 M Jinan Separate from parents Rural Yes
+NN 18–23 F Lüliang Separate from parents Rural No
+Ma 18–23 M Binzhou Separate from parents Rural No
+Song 18–23 F Chongqing With parents Rural No
+Chen 24–29 M Ziyang Separate from parents Rural Yes
+Zhou 18–23 M Foshan With parents Rural No
+Fei 24–29 F Guangzhou With parents Rural Yes
+Xiao 18–23 F Dongguan Separate from parents Rural No
+Lihua 18–23 M Zhaoqing With parents Rural Yes
+Note.F = female; M = male.
+2978 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensecentered cultural context, Generation Z’s family estrangement exhibits a dual nature: It both
+challenges parents’ strong controlling tendencies and seeks to maintain the emotional contract
+of intergenerational reciprocity.
+Dimension 1: Communication quality
+Sustaining communication
+The concept of sustaining communication describes a behavioral pattern in which Gen Z adult
+children maintain superficial interactions with their families. This pattern is deeply influenced
+TABLE 2 Interview guidelines.
+Questions
+• In the questionnaire, you mentioned that you had considered actively reducing contact with your parents or
+distancing yourself from them due to [reason]. Could you please elaborate on these reasons?
+• In the questionnaire, you indicated that you live separately from your parents. Could you tell me whether your
+current residence is located far from your parents’ home?
+If it is relatively far: Does this physical distance make you feel more comfortable and freer in your daily life?
+If it is relatively close: Has this proximity influenced the frequency of your interactions with your parents? In what
+specific ways?
+• When you first moved out from your parents’ home to live independently, did you experience any changes in your
+feelings?
+If yes: Could you describe these changes in more detail? You may consider aspects such as daily life adjustment and
+emotional experiences.
+If no: When you return to your parents’ home, do you feel a sense of “strangeness” or “familiarity”? Why do you
+think you feel this way?
+• Before you decided to create some distance from your parents, were there any specific events that played a key
+role in prompting this decision?
+If yes: Could you briefly share the details of these events and how they influenced your decision?
+If no: In your daily life, do your parents have any habits that might negatively affect family relationships, such as
+alcohol abuse, gambling, etc.? If so, how do you think these factors have impacted your relationship with them?
+• During your upbringing, did your parents ever use negative parenting approaches, such as verbal criticism or
+belittling behaviors, that made you feel uncomfortable?
+If yes: Could you briefly share these experiences and explain how they affected your emotional well-being or
+personal development?
+If no: How would you evaluate your parents’ parenting style? Do you think their approach was reasonable or worth
+learning from?
+• After you distanced yourself from your parents, has the way you communicate with them changed, for example,
+in terms of communication frequency?
+If yes: Do you feel that the reduced frequency of communication has made you feel more relaxed and at ease?
+If no: Do you still express your true thoughts and feelings to your parents? Would you say that your current
+communication still sustains a relatively deep level of interaction?
+• During your personal growth, it is inevitable to experience periods of high pressure or low mood. Looking back
+on these times, how would you evaluate your parents’ performance in providing emotional support?
+If you feel the support was sufficient: When facing major life challenges, do you tend to seek advice or help from
+your parents?
+If you feel the support was insufficient: Has this experience influenced the way you interact with your parents? For
+example, when you notice that your parents are also experiencing emotional lows, what kind of thoughts or
+reactions do you have?
+• In family life, financial support and assistance with daily living are often important topics. In certain situations, if
+you were unable to receive financial or practical support from your parents, were there other family members
+(such as grandparents, siblings, etc.) who actively offered help?
+If yes: Could you please describe in detail how they provided support and what impact this assistance had on you?
+If no: How did you cope with and address such needs when they arose?
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2979
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseby Chinese filial piety and traditional family ethics. Gen Z tends to maintain minimal interaction to meet familial expectations, in contrast to earlier generations that often terminated contact after escalated conflict (Scharp, 2017b). Among rural respondents, it is shaped by kinship
+obligation and caregiving responsibilities amid emotional estrangement, whereas among urban
+respondents, it manifests as emotionally muted, instrumental interaction. Overall, this dimension underscores that estrangement operates along a relational continuum rather than as a
+binary condition (Scharp, 2023). One rural participant noted, “I rarely keep in touch with my
+parents. I only call during holidays to ask about the fields, the cattle, the weather, or whether
+they need money. Sometimes they say, ‘You’ve become a stranger to us’” (Rural sample 3).
+According to an urban interviewee, “My calls with my parents mostly stick to health, weather,
+sending money, or reminding them to eat well. They say I don’t know how to talk about other
+things, and honestly, I don’t either” (Urban sample 21).
+Barrier-inducing communication
+Barrier-inducing communication describes structural difficulties in intergenerational interactions
+within Chinese Gen Z families. Specifically, when adult children attempt to initiate meaningful
+conversations, parents may employ defensive strategies, such as changing the subject or offering
+negative feedback (e.g., silence or formulaic responses), obstructing dialogue and leading to a
+“one-sided conversation dilemma.” Among those born in the earlier generations, parent–child
+communication was often maintained through compliance and conflict avoidance. By contrast,
+communication barriers are more pronounced in Gen Z families due to substantial intergenerational differences in information access channels, digital network embeddedness, and
+media reliance patterns (Fingerman et al., 2020). Specifically, rural families exhibit stronger
+structural tension due to conflicts in educational attainment and value orientations, whereas
+urban families are characterized more by ineffective dialogue despite shared living space, a pattern commonly described by participants as “talking to a wall.” A rural individual noted:
+My parents still hold traditional views—valuing face, endurance, and old ways.
+Our life experiences are worlds apart: They never went to school and spent their
+lives in the village, mostly talking with neighbors and hearing all the usual gossip,
+while I went to university and have seen more of the world. I used to try talking
+with them, but it always ended in arguments. (Rural sample 16)
+ High-frequency 
+communication
+ Low-frequency 
+communication
+Objective level of 
+estrangement
+Subjective level of 
+estrangement
+Family Estrangement from Adult Children of Generation Z
+Negative 
+events
+ Implicit Negative 
+Events
+ Explicit negative 
+events
+Physical and 
+Psychological 
+distance
+ Psychological 
+distance
+ Physical distance
+Quality of 
+communication
+ Sustaining 
+communication
+ Restorative 
+Communication
+ Barrier-inducing
+Communication
+Role reciprocity
+ Support for parents 
+by adult children
+ Parental support for 
+adult children
+Support from
+other family 
+members
+ Help from family 
+members
+ Loss of family 
+membersÿsupport 
+main category
+core category
+subcategory
+Frequency of 
+communication
+FIGURE 1 The multidimensional structure of family estrangement.
+2980 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseIn contrast, an urban participant reported, “I get my information online and back it up with
+data, but my parents trust TV or neighbors more. When I share online findings, they often dismiss them, saying, ‘Don’t overthink it’” (Urban sample 2).
+Restorative communication
+Restorative communication refers to efforts initiated by Gen Z to emotionally rebuild relationships, driven by two primary factors: (a) a proactive desire for repair based on personal emotional needs, often involving deep dialogue to reconstruct intergenerational understanding, and
+(b) a sense of moral obligation rooted in filial responsibility. Notably, this repair-oriented tendency contrasts with earlier generations’ more avoidance-based or interaction-terminating
+responses to familial conflict (Blake, 2017). It emphasizes situational empathy toward parental
+labor conditions in rural families and restrained, rationalized interaction in urban families.
+Overall, this dimension functions as an ethical–emotional mechanism that facilitates partial
+reconnection and low-conflict equilibrium within estrangement, rather than a full return to intimacy (Reiter, 2023). One participant recalled,
+After moving out, I began to understand the old ideas I once dismissed. Seeing my
+parents’ hard work in the fields, endless chores, and village life’s demands, I finally
+understood them. As I grew older, they eased up on control, and now our calls are
+calmer, focused on daily life without arguments. (Rural sample 19)
+Another said, “Living apart has helped me better understand my parents’ actions, and they’ve
+eased their control. Our calls haven’t become more frequent, but the tension is gone—
+conversations are now much calmer and peaceful” (Urban sample 25).
+Dimension 2: Frequency of communication
+Low-frequency communication
+Scharp (2017a) noted that decreased communication frequency is a common manifestation of
+family estrangement involving adult children. Earlier generations typically reduced interaction
+by avoiding shared family or social settings (Scharp, 2017b). However, among Gen Z, some
+respondents reported that a moderate reduction in contact actually helps alleviate tension, leading to more peaceful interactions and potentially contributing to relationship repair. In rural
+families, low-frequency interaction is typically organized around festival-based returns and episodic reunions, following a “distance–reunion” logic; in contrast, in urban families it more often
+manifests as the intentional curtailment of routine interaction. This dimension functions as a
+balancing regulatory mechanism that sustains the basic functioning of the family. As one rural
+participant described, “I rarely see or talk to my parents, usually only at the Spring Festival.
+When we are together, I’m more willing to talk, unlike before, when constant closeness—even
+the clanging of pots and pans—could spark arguments” (Rural sample 11). An urban participant noted the following:
+Keeping in touch with my parents less often affects our relationship. I sometimes
+miss them after long separations, but the distance also gives me space to reflect and
+communicate more openly during occasional reunions. Compared to the tension of
+constant contact, this distance helps improve our relationship. (Urban sample 18)
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2981
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseHigh-frequency communication
+This study identifies high-frequency communication as another dimension of family estrangement among Chinese Gen Z adult children, challenging the common assumption in
+estrangement theory that lower frequency inherently means greater estrangement (Agllias 2017;
+Scharp & Thomas, 2016). Within the Chinese context of “obligatory intimacy,” such communication functions primarily as a symbolic enactment of filial responsibility, with emotional
+restraint maintaining clear psychological boundaries. In rural families, frequent contact centers
+on practical information related to labor and everyday affairs, whereas in urban families, it is
+embedded in routine encounters and shared schedules. In both contexts, interaction remains
+surface-level and low in emotional involvement, indicating that high-frequency communication
+serves formal maintenance rather than emotional closeness. One rural participant noted,
+“Although my parents and I talk every day, our conversations stay on the surface—updates
+about farm work or the neighbors, with me replying briefly. We never get to what really matters” (Rural sample 12). An urban participant said, “My parents and I usually have dinner
+together after work, they share their day’s activities, I mention notable events at work. It keeps
+us informed about each other’s lives but remains a superficial exchange without real depth”
+(Urban sample 20).
+Dimension 3: Physical and psychological distance
+Physical distance
+Existing research (Goldscheider, 2019) indicates that achieving residential independence through
+relocation is a common way for earlier generations to establish self-identity, whereas among Gen
+Z adult children, a concept of “safe distance” is introduced—maintaining a geographic separation
+close enough to alleviate parental worry but far enough to prevent frequent, unannounced visits
+and maintain autonomy. Although its concrete forms vary across rural and urban contexts, the
+relational function remains largely consistent. In rural families, it takes the form of withdrawal
+from coresidence and shared intergenerational life worlds, whereas in urban families, it manifests
+as near-distance or semi-independent living. Across contexts, respondents reported comparable
+experiences of relief and autonomy, highlighting the buffering role of physical distance in Gen Z
+parent–child estrangement: “Since moving out to rent a place nearby, I’ve felt immense relief. No
+one nags or controls me, and the freedom to make my own decisions is something I never had at
+home” (Rural sample 7). Another participant noted, “After moving out, I felt unprecedented ease.
+My living conditions may be modest, but the independence and freedom I gained are priceless,
+and the fulfillment they bring is irreplaceable” (Urban sample 21).
+Psychological distance
+Unlike earlier cohorts, for whom physical and psychological separation typically coincided and
+moving out signaled weakened intimacy (Scharp, 2017b), some Gen Z adult children experience
+emotional estrangement while continuing to coreside with their parents. This highlights a contradictory reality in which practical cohabitation (institutional cohabitation) coexists with intentional emotional distancing (strategic estrangement). While cohabiting, these young adults often
+reduce the frequency of daily interactions and employ information filtering (e.g., concealing
+social media activity) to create a pattern of “cohabitation with limited interaction” (Kornrich &
+Furstenberg, 2013). Although expressed differently across contexts—taking the form of partial
+withdrawal from familial discipline and kinship pressures in rural families, and a temporary,
+2982 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenserole-based retreat during educational or employment transitions in urban families—both patterns indicate that coresidence does not necessarily imply relational closeness: “I work far from
+my parents and visit only a few times a year, mainly to escape their control and avoid interference so much in my life” (Rural sample 8). One urban participant said, “With graduation
+approaching, I’ve decided to become independent as soon as possible. I won’t disclose my
+actual location—perhaps even naming another city—to preserve my personal space and avoid
+excessive interference” (Urban sample 4).
+Dimension 4: Role reciprocity
+Parental support for adult children of Gen Z
+In the interviews, most respondents expressed feeling a lack of support from their parents. Under
+such conditions, individuals often come to view the family as an ineffective intergenerational support system (Conger & Little, 2010). Generational differences shape divergent understandings of
+“intergenerational support”: Those born in the 1970s and 1980s were socialized in more collectivist family contexts, where affection was conveyed implicitly rather than verbally (Chen &
+Zhou, 2019). By contrast, Gen Z adult children hold stronger expectations for emotional expression and interactive responsiveness and thus evaluate parental support primarily in terms of emotional attunement rather than material provision alone. Across contexts, perceived support
+deprivation follows distinct pathways—rooted in norms of self-reliance and familial obligation in
+rural settings and in efficiency and outcome-oriented communication under competitive pressure
+in urban ones. Despite these differences, sustained emotional lack leads individuals to ignore or
+suppress their own emotional needs, further deepening intergenerational estrangement:
+In high school, the homework pressure was intense, and my grades kept slipping,
+leaving me mentally exhausted. My parents had long since gone to work in the city,
+so we only spoke occasionally by phone. I wished they could understand my struggles and offer comfort, but they would just say, “Focus on your studies.” (Rural
+sample 5)
+An urban participant described the following: “My parents’ emotional support gave me security
+but didn’t help me act under pressure. In high school, despite hard work, my grades fell. When
+I confided in them, they couldn’t fully understand or empathize with me” (Urban sample 33).
+Support for parents by Gen Z adult children
+Many respondents reported that even if they do not receive parental support during personal
+difficulties, they actively offer support to their parents when they face trouble. Unlike earlier
+cohorts, for whom intergenerational support was tied to emotional engagement, Gen Z’s support practices are largely decoupled from affective quality and operate as an “obligatory practice” (Wu, 2022). In rural families, support is tightly bound to kinship identity and family
+ethics, rendering filial responsibility difficult to avoid even in the presence of emotional resistance or past conflict; by contrast, in urban families, this obligation is more situational, with
+individuals intervening selectively only when major risks or critical needs arise.
+I may keep my distance from my parents and feel some resentment from past conflicts, but they are still my parents. Even if we rarely talk, the bond and sense of
+responsibility as their child are impossible to ignore. (Rural sample 4)
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2983
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseIn contrast, an urban participant stated: “Despite past conflicts, I feel I would still help my parents if they truly needed it. The blood tie carries a sense of responsibility and obligation”
+(Urban sample 24).
+Dimension 5: Negative events
+Implicit negative events
+Implicit negative events primarily manifest as two unique forms of covert relational harm. The
+first is “debt-based parenting,” characterized by emphasizing the costs and sacrifices of childrearing, which fosters a persistent sense of guilt in the child (Zhang & Kline, 2009). The second
+is “denial-based communication,” where parental dismissal or demeaning evaluations suppress
+the child’s self-confidence and self-expression. Cultural psychology research suggests that this
+type of implicit harm has a cumulative effect, potentially increasing in destructive impact over
+time (Agllias, 2013a, 2015). Earlier cohorts typically responded through internalization or compliance rather than open confrontation (Scharp et al., 2015), whereas Gen Z adult children are
+more likely to interpret these experiences as structural and persistent, leading them to adopt
+“keeping a distance” as a strategy oriented toward personal growth (Blake, 2017). These processes vary by context, rooted in elder authority and family-centered living in rural families but
+enacted through parental monitoring and evaluative intervention in urban families. Yet these
+pathways through which parental influence and control produce covert relational harm.
+My parents worked in the city, so I lived with my grandparents. Whenever they returned, they would scold my grandmother for “spoiling” me, which made me feel
+terrible. No matter how well I behaved, I received no recognition, and my grandmother was blamed because of me. I often felt insignificant, unsupported, and
+lacked confidence in everything I did. (Rural sample 13)
+Growing up, my mother was supportive and encouraging without pressuring
+me. My father, however, was often absent and frequently criticized her parenting.
+When I didn’t meet his expectations, he blamed my mother’s “indulgence,” which
+left me feeling unrecognized, unsupported, and full of self-doubt. (Urban sample 8)
+Explicit negative events
+Explicit negative events encompass major family disruptions such as parental divorce, infidelity,
+or emotional abuse, which typically carry significant emotional weight. Such events can directly
+undermine the foundation of intergenerational trust (Bowen, 1993), which has been linked to
+increased depression and stress (Wilkins-Clark et al., 2024). Whereas earlier generations tended
+to sustain interaction and pursue repair after conflict (Agllias, 2016), many Gen Z adult children show lower tolerance for such events and respond by reducing contact or increasing psychological distance as forms of self-protection. Importantly, this distancing does not entail a
+complete withdrawal from the parent–child relationship but rather reconfigures interaction
+toward more sustaining or barrier-inducing patterns while preserving minimal moral obligation.
+In rural families, explicit negative events are more often rooted in rigid discipline and intensified
+blame, whereas in urban families they more commonly arise from remarriage and restructuring.
+One rural participant recalled, “After my parents’ divorce, my father became especially strict.
+He would punish me with a belt for low grades, and blame my mother for spoiling me. I felt
+2984 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licenseworthless and endured deep emotional pain” (Rural sample 6). In contrast, an urban interviewee described the following:
+Soon after my parents divorced, my dad remarried. I had hoped to stay close to
+him, but his new family never made me feel like I belonged—his wife always
+treated me as an “outsider.” My mother also changed, telling me, “You’re grown
+up now; you should be independent,” and stopped reaching out. I felt disoriented,
+as if my original family had vanished. (Urban sample 14)
+Dimension 6: Support from other family members
+Help from family members
+Approximately half of the respondents reported receiving emotional or material support from
+other relatives (e.g., grandparents, siblings). This support can reduce the systemic anxiety
+embedded in cutoff dynamics, which stems from unresolved emotional processes in the family
+of origin. Unlike earlier cohorts that treated kin support as a routine function of the extended
+family (Barnwell, 2024; Scharp et al., 2015), Gen Z tends to interpret such support within
+nuclear-family boundaries. Assistance from relatives is thus viewed as an external supplement
+to perceived deficits in parental emotional support. In this regard, rural respondents more often
+receive practical and material aid, whereas urban respondents more frequently report emotional
+affirmation and psychological support:
+My grandma has always looked out for me. She would go without good food to
+save something for me, even hiding a piece of candy. When I was in school, she
+would secretly slip a few coins into my backpack as pocket money. (Rural
+sample 12)
+An urban resident said, “My sister usually supports me unconditionally. Whatever decision I
+make or say, she firmly expresses her support, often saying, “I support you, sister, go for it!”
+This unconditional support provides a sense of family security” (Urban sample 26).
+Loss of help from family members
+Conversely, some interviewees indicated they lacked support from other relatives, citing differing values or practical limitations. Those from the 1970s–1980s cohorts tend to maintain ritualized and symbolic kin interactions to preserve face and emotional order, whereas Gen Z is more
+inclined to lower expectations for support and gradually disengage from kin relationships. This
+aligns with ecological systems theory (Bronfenbrenner, 1979), which posits that microsystems,
+including family support networks, are crucial for individual development. The absence of this
+support may lead individuals to lessen their reliance on external familial help or seek alternative
+support systems. Consequently, a lack of support from relatives might reinforce estrangement
+behaviors, potentially creating a self-perpetuating cycle. Specifically, in rural contexts, loss of
+kin support is often entangled with status disparities and evaluative pressure, making family
+networks not only ineffective but emotionally burdensome; in urban contexts, it more often
+appears as weakened ties characterized by polite but largely nonsubstantive interaction. A rural
+participant noted: “Our family hasn’t kept in touch with relatives since I was little—some even
+looked down on us and mocked us. After my parents went to work in the city, they offered no
+help and gossiped behind our backs” (Rural sample 9). In contrast, and urban respondent
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2985
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensedescribed the following: “My relationships with siblings and other relatives are distant, with little mutual support. Value differences make deep conversation difficult, and our interactions are
+mostly limited to occasional gatherings and superficial check-ins” (Urban sample 33).
+DISCUSSION
+Amid social transformations and shifting generational values, the gap between Chinese Gen Z
+adult children and their parents has deepened, revealing multidimensional structural characteristics. Synthesizing existing literature within the Chinese context, this study defines family
+estrangement among Gen Z adult children as relational alienation within the parent–child system, marked by weakened emotional bonds and increased psychological distance stemming
+from intergenerational value conflicts or the persistent impact of negative events.
+Employing a procedural grounded theory approach, this study constructs a theoretical
+framework for family estrangement among Chinese Gen Z adult children, identifying two core
+dimensions: objective estrangement and subjective estrangement. This distinction captures both
+the external manifestations (observable characteristics) and the internal, subjective experience
+of estrangement at the psychological level. Building on this, the study further delineates
+estrangement into six specific dimensions. Objective estrangement comprises communication
+frequency, physical and psychological distance, and negative events. Subjective estrangement
+encompasses role reciprocity, support from other relatives, and communication quality. Each
+dimension includes subdimensions, offering a more comprehensive portrayal of various
+estrangement types and their dynamic evolution.
+Implications
+By systematically refining the concept and integrating characteristics of Chinese family interactions, this study offers a definition of family estrangement more attuned to the Chinese cultural
+context. Due to unique aspects of traditional Chinese culture, the causes and expressions of
+estrangement among Gen Z adult children differ significantly from Western societies, limiting
+the direct applicability of some existing Western research findings. Employing a procedural
+grounded theory approach based on in-depth interviews, we developed a multidimensional
+framework for understanding family estrangement of China’s Gen Z. Our findings highlight the
+dynamic, continuous (spectrum-based), and often paradoxical nature of estrangement within
+this demographic. Specifically, while dimensions such as communication quality, communication
+frequency, and role reciprocity align with findings by Scharp (2017b), suggesting cross-cultural
+relevance, dimensions such as negative events, psychological and physical distance, and support
+from other relatives particularly reflect the nuances of family estrangement among
+China’s Gen Z.
+Previous research indicates a close link between family estrangement and mental health,
+with prolonged estrangement potentially contributing to depression, anxiety, and other psychological issues (Agllias, 2015). The multidimensional framework developed here can help assess
+estrangement severity and understand its psychological impacts, including potential links to
+depression and anxiety, thereby informing mental health considerations. This framework could
+serve as a useful tool for clinical assessment and evaluation. In counseling, understanding the
+continuous nature of estrangement—recognizing it exists on a spectrum of emotional distance
+rather than as a binary “connected–disconnected” state—is crucial. Family estrangement is a
+dynamic process shaped by personal experiences and environmental factors. Applying this multidimensional perspective allows counselors to better assess clients’ specific estrangement experiences and tailor intervention strategies. It is vital to emphasize that estrangement does not
+2986 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons Licensealways signify a complete relationship breakdown but rather varying degrees of emotional
+and/or physical distance. Therefore, counselors should assess the client’s position on the
+estrangement continuum and explore potential pathways, which may include reconciliation or
+managing the existing distance healthily.
+This study’s focus on estrangement actively initiated by Gen Z adult children makes its findings particularly relevant for understanding this group’s experiences. Within Chinese culture,
+traditional filial piety emphasizes family unity, while modern societal shifts toward individualism create tension for Gen Z adult children navigating between family obligations and personal
+autonomy (Yeh & Bedford, 2003). Consequently, they often face the challenge of balancing personal needs with familial and societal expectations. The culturally contextualized understanding
+of estrangement developed here can help Chinese Gen Z individuals better comprehend their
+own experiences. Furthermore, the multidimensional framework provides a lens through which
+they can assess and understand their desired level of relational distance, aiding in the management and adjustment of family relationships.
+Limitations and future research direction
+Although this study enhances validity and representativeness by drawing on both urban and
+rural samples and examining their internal variations in detail, Generation Z remains a highly
+diverse and internally differentiated group, comprising multiple subcultural and niche communities (Katz et al., 2021). Future research may further extend this inquiry by incorporating samples from additional social and cultural contexts to examine whether similar or distinct patterns
+of estrangement emerge across different Gen Z subcultural groups.
+In addition, socioeconomic status and regional subcultures are likely to shape family communication patterns and relationship quality. Economic strain, for instance, may foster parenting styles such as authoritarianism, thereby intensifying conflict and increasing the risk of
+estrangement (Conger & Little, 2010). Further, China’s pronounced regional diversity suggests
+meaningful variation in family cultures (e.g., between northern and southern regions) that warrants systematic examination. Future research should investigate how socioeconomic status and
+subcultural contexts condition family estrangement processes and produce heterogeneous
+mechanisms.
+Finally, existing research has focused predominantly on adult children’s perspectives, largely
+overlooking parental experiences and responses to estrangement (Scharp, 2016), yet parents’
+attitudes and behaviors play a central role in shaping relational dynamics. Incorporating the
+parental perspective—particularly their interpretations of estrangement, emotional reactions,
+and coping strategies—would yield a more comprehensive theoretical account of family
+estrangement.
+DATA AVAILABILITY STATEMENT
+The data that support the findings of this study are available on request from the corresponding
+author. The data are not publicly available due to privacy or ethical restrictions.
+ORCID
+Xia Song https://orcid.org/0009-0003-1557-2650
+REFERENCES
+Agllias, K. (2013a). The gendered experience of family estrangement in later life. Affilia, 28(3), 309–321. https://doi.org/
+10.1177/0886109913495727
+Agllias, K. (2013b). Secrets and lies: The ethical implications of family estrangement. In L. Green & M. Carey (Eds.),
+Practical social work ethics (pp. 55–74). https://doi.org/10.4324/9781315246222-10
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2987
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseAgllias, K. (2015). Difference, choice, and punishment: Parental beliefs and understandings about adult child estrangement. Australian Social Work, 68(1), 115–129. https://doi.org/10.1080/0312407X.2014.927897
+Agllias, K. (2016). Disconnection and decision-making: Adult children explain their reasons for estranging from parents. Australian Social Work, 69(1), 92–104. https://doi.org/10.1080/0312407X.2015.1004355
+Agllias, K. (2017). Missing family: The adult child’s experience of parental estrangement. Journal of Social Work Practice, 32(1), 59–72. https://doi.org/10.1080/02650533.2017.1326471
+Barnwell, A. (2024). Family estrangement and the unseen work of not doing family. Sociology, 58(6), 1416–1431.
+https://doi.org/10.1177/00380385241247252
+Bassiouni, D. H., & Hackley, C. (2014). “Generation Z” children’s adaptation to digital consumer culture: A critical literature review. Journal of Customer Behaviour, 13(2), 113–133. https://doi.org/10.1362/
+147539214X14024779483591
+Blake, L. (2017). Parents and children who are estranged in adulthood: A review and discussion of the literature. Journal
+of Family Theory & Review, 9(4), 521–536. https://doi.org/10.1111/jftr.12216
+Bowen, M. (1993). Family therapy in clinical practice. Jason Aronson.
+Bronfenbrenner, U. (1979). The ecology of human development: Experiments by nature and design. Harvard University
+Press.
+Bronfenbrenner, U., & Morris, P. A. (2007). The bioecological model of human development. In W. Damon & R. M.
+Lerner (Ed.), Handbook of child psychology: Volume I. Theoretical models of human development (6th ed., pp. 793–
+828). John Wiley & Sons, Inc. https://doi.org/10.1002/9780470147658.chpsy0114
+Charmaz, K. (2014). Constructing grounded theory. Sage Publications, Inc.
+Chen, S. H., & Zhou, Q. (2019). Longitudinal relations of cultural orientation and emotional expressivity in Chinese
+American immigrant parents: Sociocultural influences on emotional development in adulthood. Developmental
+Psychology, 55(5), 1111–1123. https://doi.org/10.1037/dev0000681
+Chou, R. J.-A. (2011). Filial piety by contract? The emergence, implementation, and implications of the “family support
+agreement” in China. The Gerontologist, 51(1), 3–16. https://doi.org/10.1093/geront/gnq059
+Chuang, S. S., Glozman, J., Green, D. S., & Rasmi, S. (2018). Parenting and family relationships in Chinese families: A
+critical ecological approach. Journal of Family Theory & Review, 10(2), 367–383. https://doi.org/10.1111/jftr.12257
+Conger, K. J., & Little, W. M. (2010). Sibling relationships during the transition to adulthood. Child development perspectives, 4(2), 87–94. https://doi.org/10.1111/j.1750-8606.2010.00123.x
+Conti, R. P. (2015). Family estrangement: Establishing a prevalence rate. Journal of Psychology and Behavioral Science,
+3(2), 28–35. https://doi.org/10.15640/jpbs.v3n2a4
+Fingerman, K. L., Huo, M., & Birditt, K. S. (2020). A decade of research on intergenerational ties: Technological, economic, political, and demographic changes. Journal of Marriage and Family, 82(1), 383–403. https://doi.org/10.
+1111/jomf.12604
+Gilligan, M., Suitor, J. J., & Pillemer, K. (2015). Estrangement between mothers and adult children: The role of norms
+and values. Journal of Marriage and Family, 77(4), 908–920. https://doi.org/10.1111/jomf.12207
+Glaser, B. G., Strauss, A. L., & Strutzel, E. (1968). The discovery of grounded theory; strategies for qualitative research.
+Routledge.
+Goldscheider, C. (2019). Israel’s changing society: Population, ethnicity, and development. Routledge/Taylor & Francis.
+Ho, D. Y. (1981). Traditional patterns of socialization in Chinese society. Acta Psychologica Taiwanica. Acta
+Psychologica Taiwanica, 23(2), 81–95.
+Ho, D. Y. (1986). Chinese patterns of socialization: A critical review. In M. H. Bond (Ed.), The psychology of the Chinese people (pp. 1–37). Oxford University Press.
+Hofstede, G. (2001). Culture’s consequences: Comparing values, behaviors, institutions and organizations across nations.
+Sage Publications, Inc.
+Katz, R., Ogilvie, S., Shaw, J., & Woodhead, L. (2021). Gen Z, explained: The art of living in a digital age. University of
+Chicago Press.
+Kornrich, S., & Furstenberg, F. (2013). Investing in children: Changes in parental spending on children, 1972–2007.
+Demography, 50(1), 1–23. https://doi.org/10.1007/s13524-012-0146-4
+Li, Z., Mirko, C., D’Agostino, M. T., & Jin, J. (2023). Comparative analysis of the influence of Chinese urban and rural
+family cultures on household financial asset allocation. Frontiers in Psychology, 14, Article 1119258. https://doi.
+org/10.3389/fpsyg.2023.1119258
+Luo, R., Tamis-LeMonda, C. S., & Song, L. (2013). Chinese parents’ goals and practices in early childhood. Early
+Childhood Research Quarterly, 28(4), 843–857. https://doi.org/10.1016/j.ecresq.2013.08.001
+Reiter, M. D. (2023). Family therapy: The basics. Routledge/Taylor & Francis Group.
+Scharp, K. M. (2016). Family estrangement. In Encyclopedia of family studies (pp. 1–4). https://doi.org/10.1002/
+9781119085621.wbefs458
+Scharp, K. M. (2017a). Parent–child estrangement: Conditions for disclosure and perceived social network member
+reactions. Family Relations, 65(5), 688–700. https://doi.org/10.1111/fare.12219
+Scharp, K. M. (2017b). “You’re not welcome here”: A grounded theory of family distancing. Communication Research,
+46(4), 427–455. https://doi.org/10.1177/0093650217715542
+2988 FAMILY RELATIONS
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseScharp, K. M. (2019). Taking sides and feeling caught: Communicative complications for immediate family members of
+estranged parent–child dyads. Journal of Social and Personal Relationships, 37(4), 1053–1072. https://doi.org/10.
+1177/0265407519886360
+Scharp, K. M. (2023). Estrangement and impact on family communication. In Oxford research encyclopedia of communication. Online publication. https://doi.org/10.1093/acrefore/9780190228613.013.1454
+Scharp, K. M., Hansen, R., Kubler, K. F., & Wang, T. R. (2021). Making meaning of parenting from the perspective
+of alienated parents. Personal Relationships, 28(1), 169–189. https://doi.org/10.1111/pere.12356
+Scharp, K. M., & Thomas, L. J. (2016). Family “bonds”: Making meaning of parent–child relationships in estrangement
+narratives. Journal of Family Communication, 16(1), 32–50. https://doi.org/10.1080/15267431.2015.1111215
+Scharp, K. M., Thomas, L. J., & Paxman, C. G. (2015). “It was the straw that broke the camel’s back”: Exploring the
+distancing processes communicatively constructed in parent–child estrangement backstories. Journal of Family
+Communication, 15(4), 330–348. https://doi.org/10.1080/15267431.2015.1076422
+Shan, Z. Y. (2022). “Mom and Dad are doing this for your own good” … Parents who love to say these kinds of phrases,
+take note! [in Chinese]. https://www.toutiao.com/article/7176181389568508474/?upstream_biz=doubao&source=
+m_redirect
+Twenge, J. (2017). iGen: Why today’s super-connected kids are growing up less rebellious, more tolerant, less happy–and
+completely unprepared for adulthood. Atria Books.
+Wilkins-Clark, R. E., Wu, Z., & Markham, M. S. (2024). Experiences of post-divorce parentification and parental affection: Implications for emerging adults’ well-being. Family Relations, 73(4), 2690–2708. https://doi.org/10.1111/fare.
+13013
+Wu, F. (2022). Intergenerational support and life satisfaction of older parents in China: A rural–urban divide. Social
+Indicators Research, 160(2), 1071–1098. https://doi.org/10.1007/s11205-021-02672-0
+Yeh, K. H., & Bedford, O. (2003). A test of the dual filial piety model. Asian Journal of Social Psychology, 6(3), 215–
+228. https://doi.org/10.1046/j.1467-839X.2003.00122.x
+Zhang, S., & Kline, S. L. (2009). Can I make my own decision? A cross-cultural study of perceived social network influence in mate selection. Journal of Cross-Cultural Psychology, 40(1), 3–23. https://doi.org/10.1177/
+0022022108326192
+How to cite this article: Song, X., & Sun, N. (2026). “Like talking to the wall”: Family
+estrangement of China’s Gen Z. Family Relations, 75(4), 2972–2989. https://doi.org/10.
+1111/fare.70182
+FAMILY ESTRANGEMENT OF CHINA’S GEN Z 2989
+ 17413729, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/fare.70182 by Beijing Normal University, Wiley Online Library on [12/10/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
